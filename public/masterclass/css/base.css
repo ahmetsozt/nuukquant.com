@@ -36,7 +36,8 @@ h1, h2, h3 {
 .light-dim { color: var(--c-body); }
 .center { text-align: center; }
 
-.accent { font-family: var(--f-accent); font-style: italic; font-weight: 400; letter-spacing: -0.01em; padding-right: 0.04em; color: var(--c-blue); }
+/* Hallmark polish: an accent phrase reads in the heading's own face, weight and colour (no italic or coloured word inside a roman head). */
+.accent { font: inherit; letter-spacing: inherit; color: inherit; }
 
 .h-xxl { font-size: var(--t-xxl); }
 .h-xl { font-size: var(--t-xl); }
@@ -51,8 +52,7 @@ h1, h2, h3 {
 .skip:focus { left: 1rem; top: 1rem; z-index: 100; background: var(--c-ink); color: #fff; padding: 0.5rem 1rem; border-radius: var(--r-sm); }
 :focus-visible { outline: 2px solid var(--c-blue); outline-offset: 3px; border-radius: 4px; }
 
-.eyebrow { display: block; margin-bottom: 1rem; color: var(--c-muted); font: 500 0.75rem var(--f-mono); letter-spacing: 0.1em; text-transform: uppercase; }
-.eyebrow::before { content: ''; display: inline-block; width: 6px; height: 6px; margin-right: 0.55rem; border-radius: 50%; background: var(--c-blue); vertical-align: 0.1em; }
+.eyebrow { display: block; margin-bottom: 0.75rem; color: var(--c-muted); font: 500 0.9375rem/1.4 var(--f-sans); letter-spacing: 0; text-transform: none; }
 
 .pill { display: inline-block; padding: 0.15rem 0.55rem; border: 1px solid var(--c-line-2); border-radius: var(--r-pill); color: var(--c-body); font: 500 0.7rem/1.5 var(--f-mono); vertical-align: middle; }
 .pill-blue { border-color: transparent; background: var(--c-tint); color: var(--c-blue-dark); }

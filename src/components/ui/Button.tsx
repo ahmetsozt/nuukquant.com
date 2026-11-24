@@ -5,7 +5,7 @@ type Variant = "primary" | "cyan" | "outline" | "outline-dark" | "ghost" | "head
 type Size = "md" | "sm";
 
 const base =
-  "btn inline-flex items-center justify-center gap-2 rounded-[10px] font-medium whitespace-nowrap transition-[background-color,border-color,color,box-shadow] duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50";
+  "btn inline-flex items-center justify-center gap-2 rounded-[10px] font-medium whitespace-nowrap transition-[background-color,border-color,color,box-shadow] duration-200";
 
 const sizes: Record<Size, string> = {
   md: "px-6 py-4 text-[16px] leading-none",

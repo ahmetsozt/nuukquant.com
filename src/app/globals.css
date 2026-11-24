@@ -21,15 +21,19 @@
   --color-line: #d4d4d4;
 
   --color-body: #525252;
-  --color-muted: #767676; /* 4.5:1 on white */
+  --color-muted: #6b6b6b; /* 4.6:1 on tint, 4.9:1 on fog; dark surfaces reset it below */
   --color-soft: #d4d4d4; /* light text on dark */
   --color-fog: #f5f5f5;
   --color-fog-2: #fafafa;
   --color-paper: #f5f5f5;
   --color-beige: #f59e0b; /* warning accent */
 
-  --color-up: #12a37f;
-  --color-down: #e5484d;
+  /* Light-surface values (4.5:1 or better on white, fog and tint). No single green,
+     red or grey clears 4.5:1 on both white and #0a0a0a, so dark surfaces swap in
+     their own values below. */
+  --color-up: #0b7a5e;
+  --color-down: #c4282e;
+  --color-focus: #0165fa;
 
   --radius-card: 1rem;
   --radius-card-sm: 0.75rem;
@@ -97,6 +101,26 @@
   ::selection {
     background: var(--color-primary);
     color: #fff;
+  }
+
+  /* Status colours follow the surface they sit on: the nearest painted ancestor wins. */
+  :where(.bg-hero, .bg-ink, .bg-navy, .bg-navy-2, .bg-navy-3, .bg-black) {
+    --color-up: #12a37f;
+    --color-down: #e5484d;
+    --color-muted: #8f8f8f;
+    --color-focus: #6ea8ff;
+  }
+  :where(.bg-white, .bg-fog, .bg-fog-2, .bg-paper, .bg-tint) {
+    --color-up: #0b7a5e;
+    --color-down: #c4282e;
+    --color-muted: #6b6b6b;
+    --color-focus: #0165fa;
+  }
+
+  /* One visible focus ring for every control, shown at once (no transition). */
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
   }
 }
 

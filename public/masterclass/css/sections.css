@@ -18,7 +18,7 @@
 /* Grafik penceresi: açık sayfada tek koyu öğe (ilk sürümdeki terminal görünümü) */
 .hero-panel { margin: clamp(3rem, 2rem + 3vw, 4.5rem) 0 0; border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 1.5rem; background: linear-gradient(180deg, #151515, #0d0d0d); box-shadow: 0 40px 120px -40px rgba(1, 101, 250, 0.55); overflow: hidden; }
 .panel-bar { display: flex; align-items: center; gap: 1rem; padding: 0.8rem 1.1rem; border-bottom: 1px solid rgba(255, 255, 255, 0.09); color: #d4d4d4; font-size: 0.8rem; }
-.dots { display: inline-flex; gap: 6px; }
+.dots { display: none; }
 .dots i { width: 10px; height: 10px; border-radius: 50%; background: #2a2a2a; }
 .hero-panel .dots i:first-child { background: var(--c-down); opacity: 0.8; }
 .panel-tags { display: flex; gap: 0.4rem; margin-left: auto; flex-wrap: wrap; }
@@ -171,7 +171,7 @@ details[open] .m-toggle { transform: rotate(45deg); }
 /* Kapanış: nuukquant.com hero'su gibi siyah zemin, alttan mavi ışık */
 .final { padding-block: clamp(5rem, 4rem + 5vw, 9rem); background: radial-gradient(55% 70% at 50% 100%, rgba(1, 101, 250, 0.45), transparent 70%), #0a0a0a; text-align: center; }
 .final h2 { margin-bottom: 2rem; color: #fff; }
-.final .accent { color: var(--c-cyan); }
+.final .accent { color: inherit; }
 .final .hero-meta { color: #a3a3a3; }
 
 .footer { padding-block: 2.5rem; border-top: 1px solid var(--c-line); background: var(--c-paper); color: var(--c-muted); font-size: 0.82rem; }
@@ -221,7 +221,7 @@ details[open] .m-toggle { transform: rotate(45deg); }
 .sample-form .eyebrow, .sample-success .eyebrow { margin-bottom: 0.2rem; }
 .sample-lead { margin-bottom: 0.6rem; font-size: 0.92rem; }
 .sample-form label:not(.consent) { margin-top: 0.4rem; color: var(--c-ink); font-size: 0.85rem; font-weight: 600; }
-.sample-form input[type='text'], .sample-form input[type='email'], .sample-form input[type='tel'] { width: 100%; padding: 0.75rem 0.9rem; border: 1px solid var(--c-line-2); border-radius: var(--r-sm); background: var(--c-bg); color: var(--c-ink); font: inherit; transition: border-color var(--d-fast), box-shadow var(--d-fast); }
+.sample-form input[type='text'], .sample-form input[type='email'], .sample-form input[type='tel'] { width: 100%; padding: 0.75rem 0.9rem; border: 1px solid var(--c-field); border-radius: var(--r-sm); background: var(--c-bg); color: var(--c-ink); font: inherit; transition: border-color var(--d-fast), box-shadow var(--d-fast); }
 .sample-form input:focus { outline: none; border-color: var(--c-blue); box-shadow: 0 0 0 3px var(--c-tint); }
 .sample-form input[aria-invalid='true'] { border-color: var(--c-down); }
 .field-hint { color: var(--c-muted); font-size: 0.78rem; }

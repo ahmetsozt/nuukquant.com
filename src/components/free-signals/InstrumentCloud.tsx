@@ -10,7 +10,7 @@ type Instrument = { code: string; name: string };
 const SLOTS = [
   { pos: "left-[6%] top-[8%]", size: "size-[26%]", bg: "bg-primary", text: "text-white", delay: "0s" },
   { pos: "right-[4%] top-[2%]", size: "size-[23%]", bg: "bg-white", text: "text-ink", delay: "0.6s" },
-  { pos: "right-[10%] top-[44%]", size: "size-[21%]", bg: "bg-[#c99a2e]", text: "text-white", delay: "1.2s" },
+  { pos: "right-[10%] top-[44%]", size: "size-[21%]", bg: "bg-[#c99a2e]", text: "text-ink", delay: "1.2s" },
   { pos: "left-[2%] bottom-[10%]", size: "size-[22%]", bg: "bg-navy-2 ring-1 ring-white/15", text: "text-white", delay: "1.8s" },
   { pos: "right-[26%] bottom-[2%]", size: "size-[24%]", bg: "bg-cyan", text: "text-navy-deep", delay: "2.4s" },
 ];

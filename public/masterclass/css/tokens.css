@@ -6,9 +6,10 @@
   --c-paper: #f7f7f5;
   --c-ink: #111111;
   --c-body: #555555;
-  --c-muted: #8a8a8a;
+  --c-muted: #6b6b6b;
   --c-line: #e6e6e3;
   --c-line-2: #d6d6d2;
+  --c-field: #8a8a8a; /* field edges: 3.4:1 on white */
 
   --c-blue: #0165fa;
   --c-blue-dark: #0052d6;

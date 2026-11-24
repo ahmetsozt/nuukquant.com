@@ -29,7 +29,7 @@
 .gann-copy .lead { margin-top: 1rem; }
 .gann-form { margin-top: 2rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.45rem; }
 .gann-form label { color: var(--c-ink); font-size: 0.85rem; font-weight: 600; }
-.gann-input { display: flex; gap: 0.4rem; padding: 0.3rem; border: 1px solid var(--c-line-2); border-radius: var(--r-pill); background: var(--c-bg); transition: border-color var(--d-fast); }
+.gann-input { display: flex; gap: 0.4rem; padding: 0.3rem; border: 1px solid var(--c-field); border-radius: var(--r-pill); background: var(--c-bg); transition: border-color var(--d-fast); }
 .gann-input:focus-within { border-color: var(--c-ink); }
 .gann-input input { flex: 1; min-width: 0; width: 100%; padding: 0.45rem 0.85rem; border: 0; background: transparent; color: var(--c-ink); font: 500 1.1rem var(--f-mono); outline: none; }
 .gann-input input[aria-invalid='true'] { color: var(--c-down); }

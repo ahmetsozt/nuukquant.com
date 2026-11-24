@@ -75,8 +75,12 @@ export function localeFromPath(pathname: string): Locale {
   const first = pathname.split("/").filter(Boolean)[0] ?? "";
   if (isLocale(first)) return first;
   const normalised = `/${pathname.split("/").filter(Boolean).join("/")}/`;
-  return aliasTarget(normalised) ? "tr" : (gameLocale(normalised) ?? defaultLocale);
+  if (aliasTarget(normalised) || trRootPages.has(normalised)) return "tr";
+  return gameLocale(normalised) ?? defaultLocale;
 }
+
+/** Turkish pages served at a root URL that is not an alias of an English path. */
+const trRootPages: ReadonlySet<string> = new Set(["/free-signals/"]);
 
 /** Swap the locale segment of a pathname (used by the language switcher). */
 export function switchLocale(pathname: string, to: Locale): string {

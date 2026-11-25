@@ -115,7 +115,7 @@ export const fr: ContentOverride = {
       kicker: "Société de trading pilotée par l'IA · DIFC, Dubaï",
       title: "Des systèmes de trading IA, d'abord engagés sur notre propre capital",
       lead:
-        "NUUK conçoit des systèmes de trading pilotés par l'IA, les exploite d'abord sur son propre capital, gère des comptes d'investisseurs et apprend aux investisseurs à trader par eux-mêmes. Chaque chiffre de ce site indique sa source et sa méthode.",
+        "Nous gérons aussi des comptes d'investisseurs et leur apprenons à trader seuls.",
       primary: { label: "Rejoindre le groupe WhatsApp" },
       secondary: { label: "Réserver un appel" },
       trustLine: ["Notre capital dans chaque système", "Basé au DIFC, à Dubaï"],

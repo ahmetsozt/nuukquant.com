@@ -164,7 +164,7 @@ export const tr: ContentOverride = {
       "visualAlt": "Karanlık stüdyoda NUUK renklerinde Formula 1 aracı",
       "kicker": "Yapay zekâ destekli yatırım kuruluşu · DIFC, Dubai",
       "title": "Yapay zekâ sistemlerimiz önce kendi sermayemizle işlem yapar",
-      "lead": "NUUK, yapay zekâ destekli sistematik işlem stratejileri geliştirir; bunları önce kendi sermayesiyle çalıştırır, yatırımcı portföylerini yönetir ve yatırımcılara kendi başlarına işlem yapmayı öğretir. Sitedeki her rakam kaynağını ve yöntemini belirtir.",
+      "lead": "Yatırımcı portföylerini de yönetiyor, yatırımcılara kendi başlarına işlem yapmayı öğretiyoruz.",
       "primary": {
         "label": "WhatsApp grubuna katıl"
       },
@@ -817,11 +817,11 @@ export const tr: ContentOverride = {
       "Ücretsiz NUUK WhatsApp sinyal grubuna katıl ya da NUUK Premium'a (aylık 99 USD) başvur: anlık sinyaller, tüm analizler ve NUUK uygulaması. Ödemeler şimdilik yalnızca kripto ile alınır.",
     kicker: "NUUK üyelik",
     title: "NUUK Masa'yı takip etmenin iki yolu",
-    lead: "WhatsApp grubumuzda ücretsiz başla ya da anlık sinyaller, tüm analizler ve NUUK uygulaması için Premium'a geç. Planını seç, kısa formu doldur, gerisini biz halledelim.",
+    lead: "Ücretsiz WhatsApp grubuyla başla ya da anlık sinyaller için Premium'a geç.",
     heroCta: { label: "Planını seç" },
     freeCta: "Ücretsiz gruba katıl",
     plansTitle: "Planını seç",
-    plansLead: "İkisi de aynı kısa formla başlar. Premium aylık, ABD doları üzerinden; ödemeleri şimdilik yalnızca kripto para ile kabul ediyoruz.",
+    plansLead: "İkisi de aynı kısa formla başlar. Premium aylık 99 USD.",
     recommended: "Önerilen",
     promo: "Ekim'e özel ilk ay 49 $",
     selected: "Seçtiğin plan",

@@ -75,7 +75,6 @@ export default function MembershipPage({ c, locale }: { c: SiteContent; locale: 
     <>
       <PageIntro
         tone="dark"
-        kicker={m.kicker}
         title={m.title}
         body={m.lead}
         cta={{ label: m.heroCta.label, href: m.heroCta.target }}

@@ -113,7 +113,7 @@ export const es: ContentOverride = {
       kicker: "Empresa de trading basada en IA · DIFC, Dubái",
       title: "Sistemas de trading con IA, probados primero con capital propio",
       lead:
-        "NUUK diseña sistemas de trading basados en IA, los opera primero con su propio capital, gestiona cuentas de inversores y enseña a los inversores a operar de forma autónoma. Cada cifra de este sitio indica su fuente y su método.",
+        "También gestionamos cuentas de inversores y les enseñamos a operar por sí mismos.",
       primary: { label: "Unirse al grupo de WhatsApp" },
       secondary: { label: "Reservar una llamada" },
       trustLine: ["Capital propio en cada sistema", "Con sede en el DIFC, Dubái"],

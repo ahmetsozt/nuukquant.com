@@ -203,10 +203,10 @@ const en: TrainerStrings = {
     pastResults: "Past results do not indicate future results.",
   },
   ladder: {
-    target: { name: "Target", note: "When price gets here, the trade closes on its own." },
-    entry: { name: "Entry", note: "When the pattern locks, in its direction." },
-    stop: { name: "Stop", note: "It really triggers. The loss is the risk known from the start." },
-    caption: "R is a multiple of the risk you took on that trade. The result is written in R, not in money.",
+    target: { name: "Target", note: "Closes the trade on its own." },
+    entry: { name: "Entry", note: "When the pattern locks." },
+    stop: { name: "Stop", note: "Triggers for real. The loss is the risk you set." },
+    caption: "Scored in R, the multiple of the risk you took, and in discipline. Not in money.",
   },
   page: {
     meta: {
@@ -257,8 +257,8 @@ const en: TrainerStrings = {
   teaser: {
     kicker: "NUUK Game · educational simulation",
     heading: "You know the rule. Can you follow it for 60 seconds?",
-    body: "A real historical chart runs. Enter when the pattern locks, respect the stop, wait for the target. At the end of the round you see your result and your discipline score.",
-    points: ["60 seconds, a real historical chart", "The score is not PnL: R and a discipline score", "Free, no membership needed"],
+    body: "A real historical chart runs. Enter, respect the stop, wait for the target.",
+    points: ["Free, no membership needed"],
     cta: "Start the game",
     disclaimer: "Educational simulation; no real trades are placed. Not investment advice.",
   },
@@ -351,10 +351,10 @@ const tr: TrainerStrings = {
     pastResults: "Geçmiş sonuçlar geleceği göstermez.",
   },
   ladder: {
-    target: { name: "Hedef", note: "Fiyat buraya gelince işlem kendiliğinden kapanır." },
-    entry: { name: "Giriş", note: "Formasyon kilitlenince, kendi yönünde." },
-    stop: { name: "Stop", note: "Gerçekten çalışır. Zarar, baştan belli olan risktir." },
-    caption: "R, o işlemde aldığın riskin katıdır. Sonuç para ile değil R ile yazılır.",
+    target: { name: "Hedef", note: "İşlemi kendiliğinden kapatır." },
+    entry: { name: "Giriş", note: "Formasyon kilitlenince." },
+    stop: { name: "Stop", note: "Gerçekten çalışır. Zarar, baştan koyduğun risktir." },
+    caption: "Puan para ile değil, R (aldığın riskin katı) ve disiplinle ölçülür.",
   },
   page: {
     meta: {
@@ -405,8 +405,8 @@ const tr: TrainerStrings = {
   teaser: {
     kicker: "NUUK Game · eğitim simülasyonu",
     heading: "Kuralı biliyorsun. 60 saniye uygulayabiliyor musun?",
-    body: "Gerçek geçmiş grafik akar. Formasyon kilitlenince gir, stop'a sadık kal, hedefe sabret. Tur sonunda sonucunu ve disiplin puanını görürsün.",
-    points: ["60 saniye, gerçek geçmiş grafik", "Skor PnL değil: R ve disiplin puanı", "Ücretsiz, üyelik yok"],
+    body: "Gerçek geçmiş grafik akar. Gir, stop'a sadık kal, hedefe sabret.",
+    points: ["Ücretsiz, üyelik yok"],
     cta: "Oyuna başla",
     disclaimer: "Eğitim simülasyonudur, gerçek işlem yapılmaz. Yatırım tavsiyesi değildir.",
   },

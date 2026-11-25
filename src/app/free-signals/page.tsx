@@ -40,9 +40,8 @@ export default function FreeSignalsRecordPage() {
     <Shell locale="tr">
       <PageIntro
         tone="dark"
-        kicker={p.brandLine}
         title="Ücretsiz sinyaller, sonuçlarıyla birlikte."
-        body="NUUK AI'ın WhatsApp grubunda yayınladığı her sinyal bu sayfada: giriş, zarar kes (SL), hedef (TP) ve sinyalin nasıl kapandığı. Yeni sinyal önce grupta yayınlanır."
+        body="Her sinyal önce WhatsApp grubuna düşer, sonra buraya: giriş, SL, TP ve sonucuyla."
         cta={{ label: "WhatsApp grubuna katıl", href: group }}
         secondary={{ label: "Sinyaller nasıl üretiliyor", href: "/tr/free-signals/" }}
         visual={<InstrumentCloud instruments={p.instruments} />}

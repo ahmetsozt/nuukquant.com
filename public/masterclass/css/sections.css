@@ -95,13 +95,12 @@ details[open] .m-toggle { transform: rotate(45deg); }
 .module-capstone .pill { margin-left: 0.4rem; }
 @media (max-width: 720px) {
   .module summary { grid-template-columns: 2.5rem 1fr auto; gap: 0.8rem; }
-  .m-hours { display: none; }
+  .m-hours { grid-column: 2; grid-row: 2; margin-top: -0.5rem; }
   .m-body { padding-left: 3.3rem; }
   .lessons { grid-template-columns: 1fr; }
 }
 
 /* Yol haritası */
-.roadmap { margin-top: clamp(3rem, 2rem + 3vw, 4.5rem); }
 .road { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin-top: 1.4rem; border-top: 1px solid var(--c-line-2); }
 .road li { display: grid; gap: 0.1rem; padding: 1rem 0.75rem 0 0; }
 .road span { font-size: 0.72rem; color: var(--c-muted); }

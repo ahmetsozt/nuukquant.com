@@ -12,8 +12,7 @@ export default function HeroPerson({ c, locale }: { c: SiteContent; locale: Loca
     <section className="relative overflow-hidden bg-hero text-white" aria-labelledby="hero-heading">
       <div className="container-x relative grid gap-12 pt-14 pb-14 lg:grid-cols-12 lg:items-center lg:gap-8 lg:pt-24 lg:pb-24">
         <div className="lg:col-span-6">
-          <p className="kicker text-cyan">{h.kicker}</p>
-          <h1 id="hero-heading" className="h1-display mt-5 max-w-[640px] text-white">
+          <h1 id="hero-heading" className="h1-display max-w-[640px] text-white">
             <Fill text={noDot(h.title)} />
           </h1>
           <p className="mt-6 max-w-[520px] text-[17px] leading-[1.55] text-white/80">

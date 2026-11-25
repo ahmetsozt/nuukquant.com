@@ -11,6 +11,7 @@ import SystemsPreview from "@/components/home/SystemsPreview";
 import SignalPreview from "@/components/home/SignalPreview";
 import EducationPreview from "@/components/home/EducationPreview";
 import GameTeaser from "@/components/home/GameTeaser";
+import LatestPosts from "@/components/home/LatestPosts";
 import CtaBand from "@/components/sections/CtaBand";
 
 export default function HomeSections({ c, locale }: { c: SiteContent; locale: Locale }) {
@@ -28,7 +29,7 @@ export default function HomeSections({ c, locale }: { c: SiteContent; locale: Lo
       <EducationPreview c={c} />
       {/* NUUK Game exists in English and Turkish only, so only those home pages link to it. */}
       {(locale === "en" || locale === "tr") && <GameTeaser lang={locale} />}
-      {/* LatestPosts is off the home page until the insights list has posts newer than September 2026 (stale-content rule). */}
+      <LatestPosts c={c} />
       <CtaBand c={c} />
     </>
   );

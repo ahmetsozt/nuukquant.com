@@ -1103,6 +1103,29 @@ export const tr: ContentOverride = {
     kicker: "Analizler",
     title: "İşlem masasından notlar",
     tabs: ["Tümü", "Makro", "FX", "Emtia", "Endeksler", "Kripto", "Yapay zekâ"],
+    // Index-wise override of the first EN posts; category stays English for the filter.
+    posts: [
+      {
+        "title": "22 ücretsiz sinyal, 12'si girişe gelmedi: kaydımız ne gösteriyor",
+        "excerpt": "21 Ekim'den bu yana 6 hedef, 4 stop; 12 sinyal giriş seviyesine hiç gelmedi. Tetiklenen sinyallerde isabet %60, toplamda +5,15R. Kaçanları da yayınlıyoruz."
+      },
+      {
+        "title": "Piyasa Aralık'ta Fed'in faiz artırmasını bekliyor",
+        "excerpt": "Ekim'de tarım dışı istihdam 65 bin beklentiye karşı 165 bin geldi, çekirdek enflasyon %0,3 arttı. Tutanaklara göre bazı üyeler artışı Ekim'de istemişti; Waller 50 baz puanı dillendirdi."
+      },
+      {
+        "title": "Altın iki haftada 600 dolar kaybetti",
+        "excerpt": "9 Kasım'da 4.134 dolardı, bugün 3.530 dolar civarında. Güçlenen dolar ve Aralık'ta faiz artışı beklentisi altını 14 ayın dibine itti. Masanın şimdi izlediği seviyeler."
+      },
+      {
+        "title": "Avustralya doları: faiz artışı zayıflayan ekonomiyi taşımıyor",
+        "excerpt": "RBA faizi 6–3 oyla %4,85'e çıkardı. Ardından işsizlik %4,9'a sıçradı, enflasyon %4,9'a yükseldi. Avustralya doları bir ayda %6,5 değer kaybetti."
+      },
+      {
+        "title": "Bitcoin 59 bin dolar civarında: saldırı, faiz ve yapay zekâ satışı",
+        "excerpt": "Ay, Binance'teki 6,3 milyar dolarlık saldırıyla açıldı. Fed'in faiz artırma ihtimali ve yapay zekâ hisselerindeki satış, bitcoini 21 Kasım'da iki yılı aşkın sürenin en düşüğüne indirdi."
+      },
+    ],
   },
 
   "calendar": {

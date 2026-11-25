@@ -1006,6 +1006,46 @@ export const en = {
     tabs: ["All", "Macro", "FX", "Commodities", "Indices", "Crypto", "AI"],
     posts: [
       {
+        "title": "22 free signals, 12 never triggered: what our record shows",
+        "excerpt": "Since 21 October: 6 targets, 4 stops and 12 entries never reached. A 60% hit rate on triggered signals and +5.15R in total. We publish the misses too.",
+        "category": "AI",
+        "date": "2026-11-25",
+        "tone": "crypto",
+        "href": "/free-signals/"
+      },
+      {
+        "title": "A December Fed hike is priced in. The minutes explain why",
+        "excerpt": "October payrolls came in at 165K against 65K expected and core CPI rose 0.3%. The minutes show some officials already wanted a hike, and Waller floated 50 bp.",
+        "category": "Macro",
+        "date": "2026-11-25",
+        "tone": "stocks",
+        "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
+      },
+      {
+        "title": "Gold gives back $600 in two weeks",
+        "excerpt": "From $4,134 on 9 November to near $3,530: a stronger dollar and December hike bets pushed gold to 14-month lows. The levels the desk is watching now.",
+        "category": "Commodities",
+        "date": "2026-11-25",
+        "tone": "metals",
+        "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
+      },
+      {
+        "title": "AUD: rate hikes cannot hold up a weakening economy",
+        "excerpt": "The RBA lifted rates to 4.85% on a 6–3 vote. Then unemployment jumped to 4.9% and inflation hit 4.9%. The Aussie has lost 6.5% in a month.",
+        "category": "FX",
+        "date": "2026-11-25",
+        "tone": "currencies",
+        "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
+      },
+      {
+        "title": "Bitcoin near $59K: a hack, a hike and an AI selloff",
+        "excerpt": "The month opened with a $6.3B Binance hack. Fed hike bets and the AI-stock selloff then took bitcoin to its lowest level in more than two years on 21 November.",
+        "category": "Crypto",
+        "date": "2026-11-25",
+        "tone": "crypto",
+        "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
+      },
+      {
         "title": "September hikes: what a Fed move means for gold and the dollar",
         "excerpt": "Markets price hikes from the Fed, RBA and BoJ this month. Where the surprise risk sits and how the desk positions ahead of CPI.",
         "category": "Macro",

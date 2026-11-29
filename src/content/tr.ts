@@ -119,6 +119,7 @@ export const tr: ContentOverride = {
       "label": "Performans"
     },
     { "label": "Masterclass", "href": "https://www.nuukquant.com/masterclass/" },
+    { "label": "Göstergeler", "href": "https://www.nuukquant.com/indicators/" },
     {
       "label": "Analizler",
       "items": [

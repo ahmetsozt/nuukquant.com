@@ -87,6 +87,7 @@ export const ru: ContentOverride = {
     },
     { label: "Трек-рекорд" },
     { label: "Мастер-класс" },
+    { label: "Индикаторы" },
     { label: "Аналитика", items: [{ label: "Заметки о рынке" }, { label: "Экономический календарь" }] },
     {
       label: "Обо мне",

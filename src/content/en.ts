@@ -180,6 +180,7 @@ export const en = {
     },
     { label: "Track record", href: "/track-record/", items: [] },
     { label: "Masterclass", href: "https://www.nuukquant.com/masterclass/en/", items: [] },
+    { label: "Indicators", href: "https://www.nuukquant.com/indicators/en/", items: [] },
     {
       label: "Insights",
       href: "/insights/",

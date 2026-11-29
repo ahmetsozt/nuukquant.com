@@ -32,6 +32,8 @@ const PAGES = [
 /** One entry per page and locale; English lives at / for the home page and /en/ elsewhere, Turkish membership pages at their root aliases. */
 /** Static NUUK Masterclass pages copied into public/masterclass/ (source: NUUK Trader apps/masterclass). */
 const MASTERCLASS = { tr: `${SITE}/masterclass/`, en: `${SITE}/masterclass/en/` } as const;
+/** Static NUUK indicator pages copied into public/indicators/ (source: NUUK Trader apps/indicators); x-default EN, 4 of 6 locales link there. */
+const INDICATORS = { tr: `${SITE}/indicators/`, en: `${SITE}/indicators/en/` } as const;
 /** Turkish free-signals record at the short URL (src/app/free-signals/). */
 const FREE_SIGNALS_RECORD = `${SITE}/free-signals/`;
 /** NUUK Game: English at /game/ (src/app/game/), Turkish at /antrenman/ (src/app/antrenman/). */
@@ -47,6 +49,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
     alternates: { languages: { tr: MASTERCLASS.tr, en: MASTERCLASS.en, "x-default": MASTERCLASS.tr } },
   }));
+  const indicators = (["tr", "en"] as const).map((lang) => ({
+    url: INDICATORS[lang],
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+    alternates: { languages: { tr: INDICATORS.tr, en: INDICATORS.en, "x-default": INDICATORS.en } },
+  }));
   const record = { url: FREE_SIGNALS_RECORD, lastModified: now, changeFrequency: "daily" as const, priority: 0.8 };
   const game = (["en", "tr"] as const).map((lang) => ({
     url: GAME[lang],
@@ -55,7 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
     alternates: { languages: { en: GAME.en, tr: GAME.tr, "x-default": GAME.en } },
   }));
-  return [record, ...game, ...masterclass, ...PAGES.flatMap((page) =>
+  return [record, ...game, ...masterclass, ...indicators, ...PAGES.flatMap((page) =>
     // Untranslated copies (English fallback) canonicalise to English, so they stay out.
     locales.filter((locale) => hasPage(locale, page)).map((locale) => ({
       url: url(locale, page),

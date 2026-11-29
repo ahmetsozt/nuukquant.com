@@ -87,6 +87,7 @@ export const es: ContentOverride = {
     },
     { label: "Historial de resultados" },
     { label: "Masterclass" },
+    { label: "Indicadores" },
     { label: "Análisis", items: [{ label: "Notas de mercado" }, { label: "Calendario económico" }] },
     {
       label: "Sobre mí",

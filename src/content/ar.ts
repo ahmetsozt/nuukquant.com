@@ -95,6 +95,7 @@ export const ar: ContentOverride = {
     },
     { label: "سجل الأداء" },
     { label: "ماستركلاس" },
+    { label: "المؤشرات" },
     { label: "رؤى", items: [{ label: "ملاحظات السوق" }, { label: "التقويم الاقتصادي" }] },
     {
       label: "عني",

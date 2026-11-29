@@ -11,7 +11,7 @@ import { join, relative, sep } from "node:path";
 const LOCALES = ["en", "tr", "ar", "ru", "fr", "es"];
 const TR_ROOTS = ["uyelik", "abonelik-sartlari", "free-signals", "antrenman"];
 /** Copied as-is from public/; they set their own lang. */
-const SKIP = ["card", "masterclass"];
+const SKIP = ["card", "masterclass", "indicators"];
 
 /** "ar/about/index.html" → "ar"; "uyelik/odeme/index.html" → "tr"; anything else → "en". */
 export function langFor(file) {

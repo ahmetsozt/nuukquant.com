@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { en } from "@/content/en";
 import { gamePaths, locales } from "@/i18n";
-import { pageUrl, SITE } from "@/lib/seo";
+import { hasPage, pageUrl, SITE } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -56,12 +56,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     alternates: { languages: { en: GAME.en, tr: GAME.tr, "x-default": GAME.en } },
   }));
   return [record, ...game, ...masterclass, ...PAGES.flatMap((page) =>
-    locales.map((locale) => ({
+    // Untranslated copies (English fallback) canonicalise to English, so they stay out.
+    locales.filter((locale) => hasPage(locale, page)).map((locale) => ({
       url: url(locale, page),
       lastModified: now,
       changeFrequency: page === "" || page === "insights/" ? ("weekly" as const) : ("monthly" as const),
       priority: page === "" ? 1 : page.startsWith("legal/") ? 0.3 : 0.7,
-      alternates: { languages: { ...Object.fromEntries(locales.map((l) => [l, url(l, page)])), "x-default": url("en", page) } },
+      alternates: { languages: { ...Object.fromEntries(locales.filter((l) => hasPage(l, page)).map((l) => [l, url(l, page)])), "x-default": url("en", page) } },
     })),
   )];
 }

@@ -9,7 +9,7 @@ import MembershipPlans from "@/components/membership/MembershipPlans";
 import { getContent, type Locale } from "@/i18n";
 import { hubBaseUrl, PREMIUM_FEATURES, PREMIUM_PRICE_USD } from "@/lib/membership";
 import { membershipProductsSchema } from "@/lib/schema";
-import { pageUrl, seo } from "@/lib/seo";
+import { canonicalUrl, seo } from "@/lib/seo";
 import type { SiteContent } from "@/content/en";
 
 const PATH = "membership/";
@@ -81,7 +81,7 @@ export default function MembershipPage({ c, locale }: { c: SiteContent; locale: 
         secondary={{ label: m.freeCta, href: "#plans" }}
         crumbs={[{ label: c.ui.home, href: localeHome }, { label: m.kicker }]}
       />
-      <JsonLd data={membershipProductsSchema(pageUrl(locale, PATH), paid)} />
+      <JsonLd data={membershipProductsSchema(canonicalUrl(locale, PATH), paid)} />
 
       <MembershipPlans m={m} locale={locale} hub={hubBaseUrl()} />
 

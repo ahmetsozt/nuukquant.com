@@ -128,6 +128,21 @@ function prefixHrefs<T>(value: T, locale: Locale, key?: string): T {
 }
 
 const overrides: Record<Locale, ContentOverride> = { en: {}, tr, ar, ru, fr, es };
+
+/**
+ * True when the locale's content file overrides this section, i.e. the page is
+ * not an English fallback. Only presence is checked: add a translated section
+ * whole, or a partly translated page comes back into the index.
+ */
+export function isTranslated(locale: Locale, keys: readonly string[]): boolean {
+  if (locale === "en") return true;
+  let node: unknown = overrides[locale];
+  for (const k of keys) {
+    if (!isPlain(node) || !(k in node)) return false;
+    node = node[k];
+  }
+  return true;
+}
 const GAME_NAV_LABEL = "NUUK Game";
 
 /**

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { locales, trRootAliases, type Locale } from "@/i18n";
+import { isTranslated, locales, trRootAliases, type Locale } from "@/i18n";
 
 export const SITE = "https://www.nuukquant.com";
 
@@ -21,17 +21,45 @@ export function pageUrl(locale: Locale, path: string): string {
 }
 
 /**
+ * Content section behind pages that some locales have not translated yet; there
+ * the page renders the English fallback (SEO audit Y3). Unlisted paths count as
+ * translated. noindex pages (portal, membership payment and thank-you) are left
+ * out on purpose: a cross-page canonical next to noindex is a mixed signal.
+ */
+const SECTION: Record<string, readonly string[]> = {
+  "free-signals/": ["freeSignals"],
+  "apply/": ["apply"],
+  "membership/": ["membership"],
+  "legal/subscription-terms/": ["legal", "subscription-terms"],
+};
+
+/** False when this locale's copy of the page is the English fallback. */
+export function hasPage(locale: Locale, path: string): boolean {
+  const keys = SECTION[path];
+  return !keys || isTranslated(locale, keys);
+}
+
+/** Canonical URL: the page in its own locale, or the English page for an untranslated copy. */
+export function canonicalUrl(locale: Locale, path: string): string {
+  return pageUrl(hasPage(locale, path) ? locale : "en", path);
+}
+
+/**
  * Canonical URL, hreflang alternates (plus x-default) and Open Graph locale
  * for a single page. Spread into every page's generateMetadata, otherwise the
  * page inherits the locale layout's canonical and points at the home page.
  */
 export function seo(locale: Locale, path: string, image = "/og.png"): Metadata {
-  const languages: Record<string, string> = Object.fromEntries(locales.map((l) => [l, pageUrl(l, path)]));
-  languages["x-default"] = pageUrl("en", path);
+  const live = locales.filter((l) => hasPage(l, path));
+  const own = hasPage(locale, path) ? locale : "en";
+  // An untranslated copy canonicalises to English and carries no hreflang set of its own.
+  const languages: Record<string, string> | undefined = own === locale
+    ? { ...Object.fromEntries(live.map((l) => [l, pageUrl(l, path)])), "x-default": pageUrl("en", path) }
+    : undefined;
   return {
     alternates: {
-      canonical: pageUrl(locale, path),
-      languages,
+      canonical: canonicalUrl(locale, path),
+      ...(languages && { languages }),
       types: { "application/rss+xml": `${SITE}/feed.xml` },
     },
     openGraph: {
@@ -39,9 +67,9 @@ export function seo(locale: Locale, path: string, image = "/og.png"): Metadata {
       // type and image have to be repeated here or social cards lose them.
       type: "website",
       siteName: "NUUK",
-      url: pageUrl(locale, path),
-      locale: OG_LOCALE[locale],
-      alternateLocale: locales.filter((l) => l !== locale).map((l) => OG_LOCALE[l]),
+      url: canonicalUrl(locale, path),
+      locale: OG_LOCALE[own],
+      alternateLocale: live.filter((l) => l !== own).map((l) => OG_LOCALE[l]),
       images: [{ url: `${SITE}${image}`, width: 1200, height: 630, alt: "NUUK — algorithmic trading and portfolio management, DIFC Dubai" }],
     },
   };

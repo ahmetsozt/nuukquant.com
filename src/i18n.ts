@@ -70,7 +70,7 @@ export function localePath(locale: Locale, href: string): string {
   return `/${locale}${href === "/" ? "/" : href}`;
 }
 
-/** Locale of a pathname, counting the Turkish root aliases as Turkish and each NUUK Game URL as its own language. */
+/** Locale of a pathname (scripts/set-html-lang.mjs repeats this rule for the exported HTML), counting the Turkish root aliases as Turkish and each NUUK Game URL as its own language. */
 export function localeFromPath(pathname: string): Locale {
   const first = pathname.split("/").filter(Boolean)[0] ?? "";
   if (isLocale(first)) return first;

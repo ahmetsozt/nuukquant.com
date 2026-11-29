@@ -1,0 +1,88 @@
+/* Masterclass'tan alınan ortak bölüm kuralları (sections.css'ten) + gösterge sayfasına özel düzen. */
+.section { padding-block: var(--space-section); border-top: 1px solid var(--c-line); }
+.paper, .ink { background: var(--c-paper); }
+.dark { background: var(--c-bg); }
+.section-head { margin-bottom: clamp(2.5rem, 2rem + 2vw, 3.5rem); }
+.section-head .lead { margin-top: 1rem; }
+.section-head.center { text-align: center; }
+.hero { background: radial-gradient(60% 55% at 50% 0%, var(--c-tint), transparent 75%); padding: clamp(4.5rem, 3rem + 5vw, 8rem) 0 clamp(4rem, 3rem + 4vw, 6rem); }
+.hero-grid { display: none; }
+.hero-inner { text-align: center; }
+.hero-title { font-size: var(--t-xxl); line-height: 1.02; letter-spacing: -0.045em; }
+.hero-lead { margin: 1.5rem auto 0; max-width: 38rem; font-size: var(--t-lead); }
+.hero-cta { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; margin-top: 2rem; }
+.hero-meta { margin-top: 1rem; color: var(--c-muted); font-size: 0.82rem; }
+.price-was { color: var(--c-muted); }
+.faq { border-top: 1px solid var(--c-line); }
+.faq details { border-bottom: 1px solid var(--c-line); }
+.faq summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.15rem 0; color: var(--c-ink); font-weight: 600; cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; flex: none; color: var(--c-muted); font-size: 1.2rem; transition: transform var(--d-normal) var(--ease-out-expo); }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { padding: 0 0 1.2rem; max-width: 42rem; }
+.footer { padding-block: 2.5rem; border-top: 1px solid var(--c-line); background: var(--c-paper); color: var(--c-muted); font-size: 0.82rem; }
+.footer-inner { display: grid; gap: 1rem; }
+.risk { max-width: 50rem; line-height: 1.7; }
+.risk b { color: var(--c-body); }
+.footer-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; }
+.footer-links a { color: var(--c-body); text-decoration: none; }
+.footer-links a:hover { color: var(--c-blue); text-decoration: underline; }
+.hero-title .accent { font-family: var(--f-accent); font-weight: 400; font-style: italic; color: var(--c-blue); letter-spacing: -0.02em; }
+.hero-meta b { color: var(--c-ink); }
+.lead { max-width: 44rem; }
+
+/* Ürün ızgarası: ilk kart (en yüksek puan) iki sütun kaplar, ritim kırılsın */
+.ind-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.ind { display: flex; flex-direction: column; gap: 1rem; padding: 1.4rem; border: 1px solid var(--c-line); border-radius: var(--r-md); background: var(--c-bg); transition: border-color var(--d-fast), transform var(--d-normal) var(--ease-out-expo), box-shadow var(--d-normal); }
+.ind:hover, .ind:focus-within { border-color: var(--c-blue); transform: translateY(-2px); box-shadow: 0 18px 40px -28px rgba(1, 101, 250, 0.45); }
+.ind:first-child, .ind:last-child { grid-column: span 2; }
+.ind:first-child { background: linear-gradient(160deg, var(--c-tint), var(--c-bg) 60%); }
+.ind-meta { color: var(--c-muted); font-size: 0.72rem; }
+.ind-name { margin-top: 0.35rem; font-size: var(--t-md); letter-spacing: -0.02em; }
+.ind-tag { margin-top: 0.3rem; color: var(--c-body); }
+.ind-list { display: grid; gap: 0.45rem; padding: 0; list-style: none; font-size: 0.92rem; }
+.ind-list li { position: relative; padding-left: 1.1rem; }
+.ind-list li::before { content: ''; position: absolute; left: 0; top: 0.6em; width: 0.45rem; height: 1px; background: var(--c-blue); }
+.ind-foot { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--c-line); }
+.ind-price { color: var(--c-ink); font-size: 1.35rem; font-weight: 600; }
+.ind-price.big { font-size: clamp(2rem, 1.5rem + 2vw, 2.8rem); }
+
+.bundle { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; margin-top: 1.5rem; padding: clamp(1.5rem, 1rem + 2vw, 2.5rem); border-radius: 1.2rem; background: #0d0d0d; color: #d4d4d4; }
+.bundle .h-md { color: #fff; }
+.bundle-price { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.2rem; }
+.bundle .ind-price { color: #fff; }
+.bundle .price-was { color: #9a9a9a; }
+.bundle .price-was s { text-decoration-thickness: 1px; }
+
+/* Topluluk listesi */
+.comm-list { display: grid; gap: 0; padding: 0; list-style: none; border-top: 1px solid var(--c-line-2); }
+.comm { display: grid; grid-template-columns: 3rem 1fr auto; gap: 1rem; align-items: start; padding: 1.2rem 0; border-bottom: 1px solid var(--c-line-2); }
+.comm-rank { color: var(--c-blue); font-size: 0.85rem; padding-top: 0.2rem; }
+.comm-title { font-size: 1.05rem; letter-spacing: -0.01em; }
+.comm-by { margin-top: 0.2rem; color: var(--c-muted); font-size: 0.85rem; }
+.comm-sum { margin-top: 0.45rem; font-size: 0.92rem; max-width: 44rem; }
+.comm-link { white-space: nowrap; color: var(--c-blue); font-size: 0.88rem; font-weight: 600; text-decoration: none; }
+.comm-link:hover, .comm-link:focus-visible { text-decoration: underline; }
+.note { margin-top: 1.5rem; max-width: 44rem; color: var(--c-muted); font-size: 0.85rem; }
+
+/* Satın alma */
+.steps { display: grid; gap: 1rem; margin-top: 2rem; padding: 0; list-style: none; }
+.steps li { display: grid; grid-template-columns: 2.4rem 1fr; gap: 1rem; padding: 1.2rem; border: 1px solid var(--c-line); border-radius: var(--r-md); }
+.steps li > .mono { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--c-tint); color: var(--c-blue); font-weight: 600; }
+.steps h3 { font-size: 1rem; }
+.steps p { margin-top: 0.3rem; font-size: 0.92rem; }
+.email-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem; margin-top: 1.5rem; }
+.email-row .mono { color: var(--c-ink); font-size: 1.05rem; }
+.terms { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.5rem; font-size: 0.9rem; }
+.terms h3 { font-size: 1rem; margin-bottom: 0.4rem; }
+.faq { margin-top: 2rem; }
+.copy a { color: inherit; }
+
+@media (max-width: 960px) { .ind-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) {
+  .ind-grid, .terms { grid-template-columns: 1fr; }
+  .ind:first-child, .ind:last-child { grid-column: auto; }
+  .comm { grid-template-columns: 2rem 1fr; }
+  .comm-link { grid-column: 2; }
+}
+@media (prefers-reduced-motion: reduce) { .ind, .ind:hover { transition: none; transform: none; } }

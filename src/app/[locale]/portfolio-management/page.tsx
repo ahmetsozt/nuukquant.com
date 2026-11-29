@@ -6,6 +6,7 @@ import Fill from "@/components/ui/Fill";
 import Icon from "@/components/ui/Icon";
 import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
 import { resolve, type LocaleParams } from "@/lib/page";
+import { whatsappGroup } from "@/i18n";
 import { seo } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: LocaleParams }): Promise<Metadata> {
@@ -58,7 +59,7 @@ export default async function ManagedPage({ params }: { params: LocaleParams }) 
                 </dl>
                 <div className="mt-auto pt-7">
                 <a
-                  href={`https://wa.me/971586884464?text=${encodeURIComponent(t.joinText)}`}
+                  href={whatsappGroup(locale)}
                   target="_blank"
                   rel="noopener noreferrer"
                   data-event="whatsapp_click"

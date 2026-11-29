@@ -15,7 +15,8 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  alternates: { canonical: URL, languages: { tr: URL, en: `${SITE}/en/free-signals/` } },
+  // No hreflang: this TR-only record page is not a translation; the free-signals hreflang set is /{locale}/free-signals/ (SEO audit Y2).
+  alternates: { canonical: URL },
   openGraph: {
     type: "website",
     siteName: "NUUK",

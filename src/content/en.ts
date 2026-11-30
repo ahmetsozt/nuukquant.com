@@ -797,7 +797,7 @@ export const en = {
     heroCta: { label: "Choose a plan", target: "#plans" },
     freeCta: "Join the free group",
     plansTitle: "Choose your plan",
-    plansLead: "Both start with the same short form. Premium is 99 USD a month.",
+    plansLead: "Both start with the same short form.",
     recommended: "Recommended",
     promo: "October only: first month $49",
     selected: "Selected",

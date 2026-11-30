@@ -775,7 +775,7 @@ export const tr: ContentOverride = {
     heroCta: { label: "Planını seç" },
     freeCta: "Ücretsiz gruba katıl",
     plansTitle: "Planını seç",
-    plansLead: "İkisi de aynı kısa formla başlar. Premium aylık 99 USD.",
+    plansLead: "İkisi de aynı kısa formla başlar.",
     recommended: "Önerilen",
     promo: "Ekim'e özel ilk ay 49 $",
     selected: "Seçtiğin plan",

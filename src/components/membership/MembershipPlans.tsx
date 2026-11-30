@@ -5,7 +5,7 @@ import type { SiteContent } from "@/content/en";
 import { buttonClass } from "@/components/ui/Button";
 import Icon from "@/components/ui/Icon";
 import dynamic from "next/dynamic";
-import { PREMIUM_FEATURES, PREMIUM_PRICE_USD, isPromoActive, priceAmount, sitePlanFrom, type SitePlan } from "@/lib/membership";
+import { PREMIUM_FEATURES, isPromoActive, sitePlanFrom, type SitePlan } from "@/lib/membership";
 
 type Copy = SiteContent["membership"];
 
@@ -53,8 +53,8 @@ function PlanCard({
   badge?: string;
   name: string;
   tagline: string;
-  price: string;
-  priceNote: string;
+  price?: string;
+  priceNote?: string;
   promo?: string;
   lead?: string;
   features: string[];
@@ -72,10 +72,12 @@ function PlanCard({
         {badge && <span className="rounded-md bg-cyan px-3 py-1 text-[12px] font-semibold text-navy-deep">{badge}</span>}
       </div>
       <p className={`mt-1 text-[14.5px] ${dark ? "text-soft" : "text-body"}`}>{tagline}</p>
-      <p className="mt-6 flex items-baseline gap-2">
-        <span className={`num text-[44px] leading-none font-semibold ${dark ? "text-white" : "text-ink"}`}>{price}</span>
-        <span className={`text-[13px] ${dark ? "text-soft" : "text-muted"}`}>{priceNote}</span>
-      </p>
+      {price && (
+        <p className="mt-6 flex items-baseline gap-2">
+          <span className={`num text-[44px] leading-none font-semibold ${dark ? "text-white" : "text-ink"}`}>{price}</span>
+          <span className={`text-[13px] ${dark ? "text-soft" : "text-muted"}`}>{priceNote}</span>
+        </p>
+      )}
       {promo && (
         <p className={`mt-4 inline-flex self-start items-center gap-2 rounded-md px-3.5 py-1.5 text-[13.5px] font-semibold ${dark ? "bg-cyan text-navy-deep" : "bg-tint text-primary"}`}>
           <Icon name="calendar" size={15} className="flex-none" />
@@ -148,8 +150,6 @@ export default function MembershipPlans({ m, locale, hub }: { m: Copy; locale: s
             badge={m.recommended}
             name={m.plans.premium.name}
             tagline={m.plans.premium.tagline}
-            price={priceAmount(locale, { priceUsd: PREMIUM_PRICE_USD }) ?? ""}
-            priceNote={m.perMonth}
             promo={promoActive ? m.promo : undefined}
             lead={m.plans.premium.everything}
             features={PREMIUM_FEATURES.map((f) => m.features[f])}

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { isTranslated, locales, trRootAliases, type Locale } from "@/i18n";
+import { articleBody } from "@/content/articles";
 
 export const SITE = "https://www.nuukquant.com";
 
@@ -35,6 +36,8 @@ const SECTION: Record<string, readonly string[]> = {
 
 /** False when this locale's copy of the page is the English fallback. */
 export function hasPage(locale: Locale, path: string): boolean {
+  const article = /^insights\/([^/]+)\/$/.exec(path);
+  if (article) return articleBody(article[1], locale) !== undefined;
   const keys = SECTION[path];
   return !keys || isTranslated(locale, keys);
 }

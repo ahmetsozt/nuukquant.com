@@ -1,4 +1,4 @@
-import { en } from "@/content/en";
+import { getContent } from "@/i18n";
 import { SITE } from "@/lib/seo";
 
 export const dynamic = "force-static";
@@ -7,7 +7,8 @@ const escape = (value: string) => value.replace(/&/g, "&amp;").replace(/</g, "&l
 
 /** RSS 2.0 feed of desk notes so aggregators and readers can follow the site. */
 export function GET() {
-  const posts = en.insights.posts;
+  const ins = getContent("en").insights;
+  const posts = ins.posts;
   const items = posts
     .map((p) => {
       const link = p.href.startsWith("http") ? p.href : `${SITE}${p.href}`;
@@ -15,7 +16,8 @@ export function GET() {
         "    <item>",
         `      <title>${escape(p.title)}</title>`,
         `      <link>${escape(link)}</link>`,
-        `      <guid isPermaLink="false">${escape(`${p.date}-${p.title}`)}</guid>`,
+        `      <guid isPermaLink="true">${escape(link)}</guid>`,
+        `      <dc:creator>${escape(ins.author.name)}</dc:creator>`,
         `      <pubDate>${new Date(p.date).toUTCString()}</pubDate>`,
         `      <category>${escape(p.category)}</category>`,
         `      <description>${escape(p.excerpt)}</description>`,
@@ -24,12 +26,12 @@ export function GET() {
     })
     .join("\n");
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>NUUK — Market notes</title>
-    <link>${SITE}/insights/</link>
+    <link>${SITE}/en/insights/</link>
     <atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml" />
-    <description>${escape(en.insights.metaDescription)}</description>
+    <description>${escape(ins.metaDescription)}</description>
     <language>en</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${items}

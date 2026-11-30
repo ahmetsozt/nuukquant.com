@@ -1104,27 +1104,43 @@ export const tr: ContentOverride = {
     kicker: "Analizler",
     title: "İşlem masasından notlar",
     tabs: ["Tümü", "Makro", "FX", "Emtia", "Endeksler", "Kripto", "Yapay zekâ"],
-    // Index-wise override of the first EN posts; category stays English for the filter.
+    author: {
+      role: "NUUK kurucusu",
+      bio: "Ahmet Öztürk, yapay zekâ işlem sistemlerini ve model portföyünü geliştiren Dubai merkezli NUUK'un kurucusu; masa notlarını o yazıyor.",
+    },
+    published: "Yayın",
+    updated: "Güncelleme",
+    sourcesTitle: "Kaynaklar",
+    relatedTitle: "Sitede",
+    backLabel: "Bütün masa notları",
+    articleNote: "Genel piyasa yorumudur, yatırım tavsiyesi değildir. NUUK ve kurucusu yazıda geçen enstrümanlarda pozisyon taşıyor olabilir. Geçmiş fiyat hareketleri gelecekteki sonuçların göstergesi değildir.",
+    riskLinkLabel: "Risk bildirimi",
+    // Index-wise override of the EN posts; slug must match the EN post at the same index (checked in src/content/articles.ts).
     posts: [
       {
+        "slug": "",
         "title": "22 ücretsiz sinyal, 12'si girişe gelmedi: kaydımız ne gösteriyor",
         "excerpt": "21 Ekim'den bu yana 6 hedef, 4 stop; 12 sinyal giriş seviyesine hiç gelmedi. Tetiklenen sinyallerde isabet %60, toplamda +5,15R. Kaçanları da yayınlıyoruz."
       },
       {
+        "slug": "fed-december-hike-minutes",
         "title": "Piyasa Aralık'ta Fed'in faiz artırmasını bekliyor",
-        "excerpt": "Ekim'de tarım dışı istihdam 65 bin beklentiye karşı 165 bin geldi, çekirdek enflasyon %0,3 arttı. Tutanaklara göre bazı üyeler artışı Ekim'de istemişti; Waller 50 baz puanı dillendirdi."
+        "excerpt": "Ekim'de tarım dışı istihdam 65 bin beklentiye karşı 165 bin geldi, çekirdek enflasyon %0,3 arttı. Tutanaklara göre iki üye artışı Ekim'de istemişti; Waller 50 baz puanı dile getirdi."
       },
       {
+        "slug": "gold-gives-back-600",
         "title": "Altın iki haftada 600 dolar kaybetti",
-        "excerpt": "9 Kasım'da 4.134 dolardı, bugün 3.530 dolar civarında. Güçlenen dolar ve Aralık'ta faiz artışı beklentisi altını 14 ayın dibine itti. Masanın şimdi izlediği seviyeler."
+        "excerpt": "9 Kasım'da 4.120 dolar civarındaydı, 25 Kasım'da 3.530 dolara indi. Güçlenen dolar ve Aralık'ta faiz artışı beklentisi altını bir yılı aşkın sürenin en düşük seviyesine itti. Masanın şimdi izlediği seviyeler."
       },
       {
+        "slug": "aud-rba-hikes-weak-economy",
         "title": "Avustralya doları: faiz artışı zayıflayan ekonomiyi taşımıyor",
-        "excerpt": "RBA faizi 6–3 oyla %4,85'e çıkardı. Ardından işsizlik %4,9'a sıçradı, enflasyon %4,9'a yükseldi. Avustralya doları bir ayda %6,5 değer kaybetti."
+        "excerpt": "RBA faizi 6–3 oyla %4,85'e çıkardı. Ardından işsizlik %4,9'a sıçradı, enflasyon %4,9'a yükseldi. Avustralya doları Ekim zirvesinden bu yana %6'dan fazla değer kaybetti."
       },
       {
+        "slug": "bitcoin-hack-hike-ai-selloff",
         "title": "Bitcoin 59 bin dolar civarında: saldırı, faiz ve yapay zekâ satışı",
-        "excerpt": "Ay, Binance'teki 6,3 milyar dolarlık saldırıyla açıldı. Fed'in faiz artırma ihtimali ve yapay zekâ hisselerindeki satış, bitcoini 21 Kasım'da iki yılı aşkın sürenin en düşüğüne indirdi."
+        "excerpt": "29 Ekim'deki 6,3 milyar dolarlık Binance saldırısı havayı belirledi. Ardından Fed'in faiz artırma ihtimali ve yapay zekâ hisselerindeki satış, bitcoini 21 Kasım'da 55.200 dolar civarına, Eylül 2024'ten bu yana en düşük seviyesine indirdi."
       },
     ],
   },

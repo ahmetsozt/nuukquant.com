@@ -126,6 +126,40 @@ export function itemListSchema(name: string, items: { name: string; url: string 
   };
 }
 
+/** One desk-note article, tied to the site organization as publisher. */
+export function blogPostingSchema(a: {
+  url: string;
+  headline: string;
+  description: string;
+  datePublished: string;
+  dateModified: string;
+  inLanguage: string;
+  author: { name: string; href: string; role: string };
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: a.headline,
+    description: a.description,
+    datePublished: a.datePublished,
+    dateModified: a.dateModified,
+    inLanguage: a.inLanguage,
+    url: a.url,
+    mainEntityOfPage: a.url,
+    image: `${SITE}/og/insights.png`,
+    author: {
+      "@type": "Person",
+      name: a.author.name,
+      alternateName: "Ahmet S. Ozturk",
+      url: a.author.href,
+      jobTitle: a.author.role,
+      sameAs: ["https://www.linkedin.com/in/ahmetsozturk/"],
+      worksFor: { "@id": ORG_ID },
+    },
+    publisher: { "@id": ORG_ID },
+  };
+}
+
 /**
  * NUUK app paid plans as Product + monthly Offer, one node per plan. Prices come
  * from the static plan list the page is built with.

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { en } from "@/content/en";
+import { articles } from "@/content/articles";
 import { gamePaths, locales } from "@/i18n";
 import { hasPage, pageUrl, SITE } from "@/lib/seo";
 
@@ -64,7 +65,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
     alternates: { languages: { en: GAME.en, tr: GAME.tr, "x-default": GAME.en } },
   }));
-  return [record, ...game, ...masterclass, ...indicators, ...PAGES.flatMap((page) =>
+  const articlePages = en.insights.posts.filter((p) => p.slug).flatMap((p) => {
+    const page = `insights/${p.slug}/`;
+    const live = locales.filter((l) => hasPage(l, page));
+    return live.map((locale) => ({
+      url: url(locale, page),
+      lastModified: new Date(articles[p.slug].updated),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+      alternates: { languages: { ...Object.fromEntries(live.map((l) => [l, url(l, page)])), "x-default": url("en", page) } },
+    }));
+  });
+  return [record, ...game, ...masterclass, ...indicators, ...articlePages, ...PAGES.flatMap((page) =>
     // Untranslated copies (English fallback) canonicalise to English, so they stay out.
     locales.filter((locale) => hasPage(locale, page)).map((locale) => ({
       url: url(locale, page),

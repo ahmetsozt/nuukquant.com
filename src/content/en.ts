@@ -1005,6 +1005,20 @@ export const en = {
     kicker: "Insights",
     title: "Notes from the desk",
     tabs: ["All", "Macro", "FX", "Commodities", "Indices", "Crypto", "AI"],
+    // Article pages (/insights/<slug>/); bodies live in src/content/articles.ts so they stay out of every page's payload.
+    author: {
+      name: "Ahmet Öztürk",
+      role: "Founder, NUUK",
+      href: "https://ahmetsozturk.com/",
+      bio: "Ahmet Öztürk founded NUUK, the Dubai-based firm behind its AI trading systems and model portfolio, and writes the desk notes.",
+    },
+    published: "Published",
+    updated: "Updated",
+    sourcesTitle: "Sources",
+    relatedTitle: "On the site",
+    backLabel: "All desk notes",
+    articleNote: "General market commentary, not investment advice. NUUK and its founder may hold positions in the instruments discussed. Past price moves do not indicate future results.",
+    riskLinkLabel: "Risk disclosure",
     posts: [
       {
         "title": "22 free signals, 12 never triggered: what our record shows",
@@ -1012,71 +1026,44 @@ export const en = {
         "category": "AI",
         "date": "2026-11-25",
         "tone": "crypto",
-        "href": "/free-signals/"
+        "href": "/free-signals/",
+        "slug": ""
       },
       {
         "title": "A December Fed hike is priced in. The minutes explain why",
-        "excerpt": "October payrolls came in at 165K against 65K expected and core CPI rose 0.3%. The minutes show some officials already wanted a hike, and Waller floated 50 bp.",
+        "excerpt": "October payrolls came in at 165K against 65K expected and core CPI rose 0.3%. The minutes show two officials already wanted a hike, and Waller floated 50 bp.",
         "category": "Macro",
         "date": "2026-11-25",
         "tone": "stocks",
-        "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
+        "href": "/insights/fed-december-hike-minutes/",
+        "slug": "fed-december-hike-minutes"
       },
       {
         "title": "Gold gives back $600 in two weeks",
-        "excerpt": "From $4,134 on 9 November to near $3,530: a stronger dollar and December hike bets pushed gold to 14-month lows. The levels the desk is watching now.",
+        "excerpt": "From about $4,120 on 9 November to near $3,530: a stronger dollar and December hike bets pushed gold to its lowest level in more than a year. The levels the desk is watching now.",
         "category": "Commodities",
         "date": "2026-11-25",
         "tone": "metals",
-        "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
+        "href": "/insights/gold-gives-back-600/",
+        "slug": "gold-gives-back-600"
       },
       {
         "title": "AUD: rate hikes cannot hold up a weakening economy",
-        "excerpt": "The RBA lifted rates to 4.85% on a 6–3 vote. Then unemployment jumped to 4.9% and inflation hit 4.9%. The Aussie has lost 6.5% in a month.",
+        "excerpt": "The RBA lifted rates to 4.85% on a 6–3 vote. Then unemployment jumped to 4.9% and inflation hit 4.9%. The Aussie has lost more than 6% from its October high.",
         "category": "FX",
         "date": "2026-11-25",
         "tone": "currencies",
-        "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
+        "href": "/insights/aud-rba-hikes-weak-economy/",
+        "slug": "aud-rba-hikes-weak-economy"
       },
       {
         "title": "Bitcoin near $59K: a hack, a hike and an AI selloff",
-        "excerpt": "The month opened with a $6.3B Binance hack. Fed hike bets and the AI-stock selloff then took bitcoin to its lowest level in more than two years on 21 November.",
+        "excerpt": "A $6.3B Binance hack on 29 October set the tone. Fed hike bets and the AI-stock selloff then took bitcoin to about $55,200 on 21 November, its lowest level since September 2024.",
         "category": "Crypto",
         "date": "2026-11-25",
         "tone": "crypto",
-        "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
-      },
-      {
-        "title": "September hikes: what a Fed move means for gold and the dollar",
-        "excerpt": "Markets price hikes from the Fed, RBA and BoJ this month. Where the surprise risk sits and how the desk positions ahead of CPI.",
-        "category": "Macro",
-        "date": "2026-09-07",
-        "tone": "stocks",
-        "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
-      },
-      {
-        "title": "Gold at 4,400: the level that decides the next leg",
-        "excerpt": "Payrolls capped the bounce. Why 4,400 is the line between bulls and bears, and the two data prints that settle it.",
-        "category": "Commodities",
-        "date": "2026-09-06",
-        "tone": "metals",
-        "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
-      },
-      {
-        "title": "AUD strength in 2026: carry, copper and the RBA",
-        "excerpt": "The Australian dollar is the strongest G10 currency this year. What is driving it and where the trade still has room.",
-        "category": "FX",
-        "date": "2026-09-04",
-        "tone": "currencies",
-        "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
-      },
-      {
-        "title": "Why our intraday ensemble stays in paper mode",
-        "excerpt": "Hourly bars, retail costs, no edge. The walk-forward result behind the decision to keep intraday systems off live capital.",
-        "category": "AI",
-        "date": "2026-09-02",
-        "tone": "crypto",
-        "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
+        "href": "/insights/bitcoin-hack-hike-ai-selloff/",
+        "slug": "bitcoin-hack-hike-ai-selloff"
       }
     ],
   },

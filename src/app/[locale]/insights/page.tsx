@@ -9,7 +9,7 @@ const TIMELINE = "https://s3.tradingview.com/external-embedding/embed-widget-tim
 const TECH = "https://s3.tradingview.com/external-embedding/embed-widget-technical-analysis.js";
 const TECH_SYMBOLS = ["TVC:GOLD", "FX:EURUSD", "SP:SPX", "BITSTAMP:BTCUSD"];
 import { resolve, type LocaleParams } from "@/lib/page";
-import { seo } from "@/lib/seo";
+import { canonicalUrl, seo } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
 import { itemListSchema } from "@/lib/schema";
 
@@ -25,7 +25,7 @@ export default async function InsightsPage({ params }: { params: LocaleParams })
   return (
     <>
       <PageIntro tone="light" kicker={p.kicker} title={p.title} crumbs={[{ label: c.ui.home, href: localeHome }, { label: p.kicker }]} />
-      <JsonLd data={itemListSchema(c.insights.metaTitle, c.insights.posts.map((post) => ({ name: post.title, url: post.href })))} />
+      <JsonLd data={itemListSchema(c.insights.metaTitle, c.insights.posts.map((post) => ({ name: post.title, url: post.slug ? canonicalUrl(locale, `insights/${post.slug}/`) : post.href })))} />
       <section className="section-pad bg-white" aria-label={p.newsTitle}>
         <div className="container-x">
           <SectionHead title={p.newsTitle} lead={p.newsLead} />

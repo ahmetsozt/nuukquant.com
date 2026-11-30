@@ -171,6 +171,9 @@ export default function FunnelHome({ c, locale }: { c: SiteContent; locale: Loca
                 <span dir="ltr">{netR}</span>
               </div>
               <p>{fill(t.proof.signals, vars)}</p>
+              <a className={s.tl} href={t.proof.journal.href}>
+                {t.proof.journal.label} <span className="inline-block rtl:rotate-180">→</span>
+              </a>
             </div>
             <p className={s.fine}>{t.proof.fine}</p>
           </div>

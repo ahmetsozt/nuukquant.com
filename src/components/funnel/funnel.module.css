@@ -338,7 +338,7 @@
 }
 .proof2 {
   display: grid;
-  grid-template-columns: auto 1fr;
+  grid-template-columns: auto 1fr auto;
   gap: 22px;
   align-items: center;
   margin-top: 16px;
@@ -354,6 +354,17 @@
 }
 .proof2 p {
   font-size: 14px;
+}
+.tl {
+  font-weight: 600;
+  color: #fff;
+  border-bottom: 1px solid #555;
+  padding-bottom: 2px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.tl:hover {
+  border-color: #fff;
 }
 .fine {
   font-size: 12px;
@@ -407,7 +418,7 @@
 }
 .extras {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 12px;
   margin-top: 16px;
 }

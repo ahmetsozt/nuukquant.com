@@ -4,7 +4,7 @@ import { hasPage, pageUrl, SITE } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
-// The site is sales-only since 2026-11-30: the funnel, the purchase pages and the legal pages.
+// The site is sales-only since 2026-11-30: the funnel, the track record, the purchase pages and the legal pages.
 const PAGES = [
   "",
   "free-signals/",
@@ -15,6 +15,7 @@ const PAGES = [
   "legal/terms/",
   "legal/subscription-terms/",
   "membership/",
+  "track-record/",
 ];
 
 /** One entry per page and locale; English lives at / for the home page and /en/ elsewhere, Turkish membership pages at their root aliases. */

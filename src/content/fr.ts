@@ -1091,6 +1091,7 @@ export const fr: ContentOverride = {
       daysLabel: "{days} jours de bourse : {green} positifs, {red} négatifs",
       daysMid: "Jours positifs / négatifs : {green} / {red}",
       signals: "Depuis le {since}, {published} signaux gratuits : {tp} objectifs atteints, {sl} stops touchés et {cancelled} jamais déclenchés. Nous publions aussi ceux qui ratent.",
+      journal: { label: "Ouvrir le journal du desk" },
       fine: "Portefeuille modèle. La courbe reprend les clôtures quotidiennes du journal du desk. Les performances passées ne préjugent pas des résultats futurs.",
     },
     free: {
@@ -1108,6 +1109,7 @@ export const fr: ContentOverride = {
       groupCta: "Rejoindre le groupe",
       extras: [
         { tag: "Registre ouvert", title: "Signaux gratuits", body: "Objectifs, stops et signaux jamais déclenchés" },
+        { tag: "Historique complet", title: "Historique de performance", body: "Chaque chiffre avec sa source et sa méthode" },
         { tag: "TradingView", title: "Indicateurs NUUK", body: "10 indicateurs · licence à vie" },
       ],
     },

@@ -7,6 +7,7 @@ export const dynamic = "force-static";
 /** Pages worth reading, in the order a new reader should meet them. */
 const GUIDE: { path: string; label: string; note: string }[] = [
   { path: "", label: "Home", note: "Home: the desk's evidence, the free WhatsApp group and the three ways to work with NUUK (indicators, Premium, portfolio management)." },
+  { path: "track-record/", label: "Track record", note: "Performance of every system with the source and method of each figure." },
   { path: "free-signals/", label: "Free AI forex signals", note: "Free daily AI-generated forex, index and commodity signals on WhatsApp, with entry, target and stop on every idea." },
   { path: "membership/", label: "NUUK app membership", note: "NUUK mobile app plans (Free, Pro, Premium) with monthly USD prices; paid plans are bought on the website and unlock in the app with the same e-mail." },
   { path: "apply/", label: "Apply for membership", note: "Membership application form." },

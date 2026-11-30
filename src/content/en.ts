@@ -316,6 +316,7 @@ export const en = {
       daysLabel: "{days} trading days: {green} green, {red} red",
       daysMid: "Green / red days: {green} / {red}",
       signals: "Since {since}, {published} free signals: {tp} hit target, {sl} stopped out and {cancelled} never reached entry. We publish the misses too.",
+      journal: { label: "Open the desk journal", href: "/track-record/" },
       fine: "Model portfolio. The curve is drawn from the desk journal's daily closes. Past performance is not indicative of future results.",
     },
     free: {
@@ -333,6 +334,7 @@ export const en = {
       groupCta: "Join the group",
       extras: [
         { tag: "Open record", title: "Free signals", body: "Targets, stops and the ones that never triggered", href: "/free-signals/" },
+        { tag: "Full history", title: "Track record", body: "Every figure with its source and method", href: "/track-record/" },
         { tag: "TradingView", title: "NUUK Indicators", body: "10 indicators · lifetime licence", href: "https://www.nuukquant.com/indicators/en/" },
       ],
     },
@@ -736,7 +738,7 @@ export const en = {
     servicesTitle: "What we offer",
     services: ["AI-generated signals for forex, indices and commodities", "Systematic algo trading systems with a published track record", "Guidance for reading market trends and managing risk"],
     aboutClose: "We do not believe in shortcuts; we believe in discipline, risk management and a patient learning process. Our aim is to give you the knowledge and the community you need to make your own informed decisions in the forex market.",
-    aboutCta: { label: "See the evidence", href: "/#s1" },
+    aboutCta: { label: "See the track record", href: "/track-record/" },
     faqTitle: "Frequently asked questions",
     faq: [
       { q: "What is forex?", a: "Forex is the global market where currency pairs are bought and sold. Traders aim to benefit from moves in exchange rates. As with every kind of trading, there is a risk of loss." },

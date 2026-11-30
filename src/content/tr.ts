@@ -672,7 +672,7 @@ export const tr: ContentOverride = {
     "servicesTitle": "Sunduğumuz hizmetler",
     "services": ["Forex, endeks ve emtia için yapay zekâ üretimi sinyaller", "Yayınlanmış performans kaydıyla sistemli algoritmik işlem sistemleri", "Piyasa trendlerini okurken ve riski yönetirken yol gösteren rehberlik"],
     "aboutClose": "Kısayollara değil; disipline, risk yönetimine ve sabırlı bir öğrenme sürecine inanıyoruz. Amacımız, forex piyasasında kendi kararlarınızı bilinçli şekilde verebilmeniz için gereken bilgiyi ve topluluğu size sunmak.",
-    "aboutCta": { "label": "Kanıtı inceleyin" },
+    "aboutCta": { "label": "Performans kaydını görün" },
     "faqTitle": "Sıkça sorulan sorular",
     "faq": [
       { "q": "Forex nedir?", "a": "Forex, döviz paritelerinin alınıp satıldığı küresel piyasadır. Yatırımcılar kurlardaki hareketlerden yararlanmayı hedefler. Her işlem türünde olduğu gibi burada da kayıp riski vardır." },
@@ -1904,6 +1904,7 @@ export const tr: ContentOverride = {
       daysLabel: "{days} işlem günü: {green} yeşil, {red} kırmızı",
       daysMid: "Yeşil / kırmızı gün: {green} / {red}",
       signals: "{since} tarihinden bu yana {published} ücretsiz sinyal: {tp} hedef, {sl} stop; {cancelled} sinyal girişe gelmedi. Kaçanları da yayınlıyoruz.",
+      journal: { label: "Masa günlüğünü aç" },
       fine: "Model portföy. Eğri masa günlüğünün günlük kapanışlarından çizilir. Geçmiş performans gelecekteki sonuçların göstergesi değildir.",
     },
     free: {
@@ -1921,6 +1922,7 @@ export const tr: ContentOverride = {
       groupCta: "Gruba katıl",
       extras: [
         { tag: "Açık kayıt", title: "Ücretsiz sinyaller", body: "Hedefler, stoplar ve girişe gelmeyenler" },
+        { tag: "Tüm geçmiş", title: "Performans kaydı", body: "Her rakam kaynağı ve yöntemiyle" },
         { tag: "TradingView", title: "NUUK Göstergeler", body: "10 gösterge · tek seferlik lisans", href: "https://www.nuukquant.com/indicators/" },
       ],
     },

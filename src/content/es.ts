@@ -1094,6 +1094,7 @@ export const es: ContentOverride = {
       daysLabel: "{days} días de mercado: {green} en verde, {red} en rojo",
       daysMid: "Días en verde / en rojo: {green} / {red}",
       signals: "Desde el {since}, {published} señales gratuitas: {tp} alcanzaron objetivo, {sl} tocaron stop y {cancelled} nunca llegaron a la entrada. También publicamos las que fallan.",
+      journal: { label: "Abrir el diario de la mesa" },
       fine: "Cartera modelo. La curva se traza con los cierres diarios del diario de la mesa. La rentabilidad pasada no garantiza resultados futuros.",
     },
     free: {
@@ -1111,6 +1112,7 @@ export const es: ContentOverride = {
       groupCta: "Unirme al grupo",
       extras: [
         { tag: "Registro abierto", title: "Señales gratuitas", body: "Objetivos, stops y las que nunca se activaron" },
+        { tag: "Historial completo", title: "Historial de resultados", body: "Cada cifra con su fuente y su método" },
         { tag: "TradingView", title: "Indicadores NUUK", body: "10 indicadores · licencia de por vida" },
       ],
     },

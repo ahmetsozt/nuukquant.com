@@ -21,7 +21,8 @@ export function GET() {
     "",
     "## Services",
     "",
-    ...en.about.activities.map((a) => `### ${clean(a.title)}\n\n${clean(a.body)}\n`),
+    // Investor education was retired with the Masterclass on 2026-11-30.
+    ...en.about.activities.filter((a) => a.title !== "Investor education").map((a) => `### ${clean(a.title)}\n\n${clean(a.body)}\n`),
     "## Company timeline",
     "",
     ...en.about.timeline.map((t) => `- ${clean(t.year)} — ${clean(t.title)}: ${clean(t.body)}`),

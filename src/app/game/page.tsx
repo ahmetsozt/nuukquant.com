@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
-import TrainerPageView, { trainerMetadata } from "@/components/trainer/TrainerPageView";
+import Shell from "@/components/layout/Shell";
+import MovedPage, { movedMetadata } from "@/components/layout/MovedPage";
 
-export const metadata: Metadata = trainerMetadata("en");
+// Retired 2026-11-30: the site is sales-only. NUUK Game (EN) points to the English home page.
+export const metadata: Metadata = movedMetadata("en", "/");
 
-/** NUUK Game in English at nuukquant.com/game/. The Turkish page is /antrenman/. */
-export default function GamePage() {
-  return <TrainerPageView lang="en" />;
+export default function GameMoved() {
+  return (
+    <Shell locale="en">
+      <MovedPage locale="en" target="/" />
+    </Shell>
+  );
 }

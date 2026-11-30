@@ -29,7 +29,7 @@ export const tr: ContentOverride = {
     "contactToOpen": "Bizimle hesap açın",
     "scrollDown": "Aşağı kaydır",
     "contact": "İletişim",
-    "getStarted": "Görüşme Talep Edin",
+    "getStarted": "Premium'a katıl",
     "contactUs": "İletişim",
     "learnMore": "Ayrıntılı bilgi",
     "language": "Dil",
@@ -93,50 +93,10 @@ export const tr: ContentOverride = {
     },
   },
   nav: [
-    {
-      "label": "Hizmetler",
-      "items": [
-        {
-          "label": "Algoritmik İşlem Sistemleri"
-        },
-        {
-          "label": "Performans Kaydı"
-        },
-        {
-          "label": "Portföy Yönetimi"
-        },
-        { "label": "Ücretsiz AI Sinyaller", "href": "/free-signals/" },
-        { "label": "NUUK Uygulaması ve Üyelik" }
-      ]
-    },
-    {
-      "label": "Performans"
-    },
-    { "label": "Masterclass", "href": "https://www.nuukquant.com/masterclass/" },
-    { "label": "Göstergeler", "href": "https://www.nuukquant.com/indicators/" },
-    {
-      "label": "Analizler",
-      "items": [
-        { "label": "Piyasa Notları" },
-        { "label": "Ekonomik Takvim" }
-      ]
-    },
-    {
-      "label": "Kurumsal",
-      "items": [
-        {
-          "label": "Hakkında"
-        },
-        { "label": "Nasıl Para Kazanıyoruz" },
-        {
-          "label": "İletişim"
-        },
-        {
-          "label": "Risk Bildirimi"
-        },
-        { "label": "Yatırımcı Portalı" },
-      ]
-    }
+    { label: "Ücretsiz sinyaller" },
+    { label: "Göstergeler", href: "https://www.nuukquant.com/indicators/" },
+    { label: "Premium" },
+    { label: "Sorular" },
   ],
   legalLinks: [
     {
@@ -281,8 +241,7 @@ export const tr: ContentOverride = {
       "kicker": "Yatırımcı eğitimi",
       "title": "Yaklaşan canlı oturum",
       "cta": {
-        "label": "Tüm etkinlikler",
-        "href": "https://www.nuukquant.com/masterclass/"
+        "label": "Tüm etkinlikler"
       }
     },
     "testimonialsTitle": "Yatırımcı görüşleri",
@@ -652,7 +611,7 @@ export const tr: ContentOverride = {
     "title": "Daha bilinçli işlemler için ücretsiz günlük yapay zekâ forex sinyalleri",
     "lead": "Döviz pariteleri, endeksler ve emtialar NUUK'un algoritmik sistemleri tarafından taranır ve WhatsApp grubumuzda ücretsiz paylaşılır. Her fikirde giriş, hedef ve zarar durdur seviyesi bulunur; böylece işlemi kendi planınıza göre değerlendirebilirsiniz.",
     "cta": { "label": "Ücretsiz Gruba Katıl" },
-    "secondary": { "label": "Algoritmalar nasıl çalışır?" },
+    "secondary": { "label": "Premium'u inceleyin" },
     "instruments": [
       { "name": "EUR/USD" },
       { "name": "ABD Doları" },
@@ -713,7 +672,7 @@ export const tr: ContentOverride = {
     "servicesTitle": "Sunduğumuz hizmetler",
     "services": ["Forex, endeks ve emtia için yapay zekâ üretimi sinyaller", "Yayınlanmış performans kaydıyla sistemli algoritmik işlem sistemleri", "Piyasa trendlerini okurken ve riski yönetirken yol gösteren rehberlik"],
     "aboutClose": "Kısayollara değil; disipline, risk yönetimine ve sabırlı bir öğrenme sürecine inanıyoruz. Amacımız, forex piyasasında kendi kararlarınızı bilinçli şekilde verebilmeniz için gereken bilgiyi ve topluluğu size sunmak.",
-    "aboutCta": { "label": "Performans kaydını görün" },
+    "aboutCta": { "label": "Kanıtı inceleyin" },
     "faqTitle": "Sıkça sorulan sorular",
     "faq": [
       { "q": "Forex nedir?", "a": "Forex, döviz paritelerinin alınıp satıldığı küresel piyasadır. Yatırımcılar kurlardaki hareketlerden yararlanmayı hedefler. Her işlem türünde olduğu gibi burada da kayıp riski vardır." },
@@ -1945,7 +1904,6 @@ export const tr: ContentOverride = {
       daysLabel: "{days} işlem günü: {green} yeşil, {red} kırmızı",
       daysMid: "Yeşil / kırmızı gün: {green} / {red}",
       signals: "{since} tarihinden bu yana {published} ücretsiz sinyal: {tp} hedef, {sl} stop; {cancelled} sinyal girişe gelmedi. Kaçanları da yayınlıyoruz.",
-      journal: { label: "Masa günlüğünü aç" },
       fine: "Model portföy. Eğri masa günlüğünün günlük kapanışlarından çizilir. Geçmiş performans gelecekteki sonuçların göstergesi değildir.",
     },
     free: {
@@ -1956,44 +1914,24 @@ export const tr: ContentOverride = {
         { tag: "Her sabah · 16:00", title: "Piyasa nabzı", body: "Altın, gümüş, majör pariteler ve DXY canlı fiyatla." },
         { tag: "Her sabah", title: "Ekonomik takvim", body: "Günün verileri, saatleri ve beklentileri tek kartta." },
         { tag: "Gün sonu", title: "Masanın günü", body: "Model portföyün sonucu, kârda da zararda da." },
-        { tag: "İstediğiniz zaman", title: "NUUK Game", body: "Gerçek geçmiş grafikte 60 saniyede kuralına sadık kal." },
+        { tag: "Seans kapanışı", title: "Seans notları", body: "Her seans kapanırken masadan kısa bir not." },
       ],
       group: "NUUK. | Groups (TR)",
       groupNote: "Ücretsiz · istediğiniz an çıkarsınız",
       groupCta: "Gruba katıl",
       extras: [
-        { tag: "Ücretsiz örnek", title: "Sistematik Trader'ın Saha Rehberi", body: "Kitabın ilk bölümü, PDF", href: "https://www.nuukquant.com/masterclass/" },
         { tag: "Açık kayıt", title: "Ücretsiz sinyaller", body: "Hedefler, stoplar ve girişe gelmeyenler" },
-        { tag: "Tüm geçmiş", title: "Performans kaydı", body: "Her rakam kaynağı ve yöntemiyle" },
-      ],
-      notesTitle: "Masadan son notlar",
-      notesAll: { label: "Tüm analizler" },
-    },
-    academy: {
-      eyebrow: "Ayrı platform",
-      title: "NUUK Academy",
-      lead: "Yöntemi adım adım öğrenmek isteyenler için NUUK'un eğitim platformu. Kendi adresinde, kendi hızınızda.",
-      cta: "Akademi'ye git",
-      href: "https://www.nuukquant.com/masterclass/#top",
-      list: [
-        { title: "Finansın Temelleri", body: "Piyasanın nasıl işlediği ve fiyatı neyin hareket ettirdiği" },
-        { title: "Risk ve Pozisyon Yönetimi", body: "Önce sermayeni korumak" },
-        { title: "Algoritmik Trading", body: "Fikirden kurala, koddan teste" },
-        { title: "Gann Lab", body: "Square of 9 ve verilerle sınama" },
-        { title: "Yapay Zekâyla Kodlama", body: "Claude Code ve Cursor ile kendi aracını yaz" },
-        { title: "Kendi Sistemin", body: "Bitirme projesi" },
+        { tag: "TradingView", title: "NUUK Göstergeler", body: "10 gösterge · tek seferlik lisans", href: "https://www.nuukquant.com/indicators/" },
       ],
     },
     plans: {
       eyebrow: "Sektör 3 · Planını seç",
       title: "Hazır olduğunuzda bir vites yukarı",
-      lead: "Beş yol, ucuzdan derine. Hangisinde olursanız olun, sermayeniz sizin hesabınızda kalır.",
+      lead: "Üç yol var, göstergeden portföy yönetimine. Hangisini seçerseniz seçin, sermayeniz sizin hesabınızda kalır.",
       items: [
-        { name: "Kitap: Sistematik Trader'ın Saha Rehberi", for: "Türkçe ve İngilizce baskı birlikte · PDF", price: "29,99 $", note: "tek seferlik", cta: "İncele", href: "https://www.nuukquant.com/masterclass/" },
         { name: "NUUK Göstergeler", for: "TradingView için 10 gösterge · tek seferlik lisans", price: "59–199 $", note: "10'lu paket 449 $", cta: "İncele", href: "https://www.nuukquant.com/indicators/" },
         { name: "Premium", for: "Gerekçeli işlem fikirleri ve haftalık rapor", price: `${prices.premium.monthlyUsd} $`, note: "aylık · USDT", cta: "Başvur" },
-        { name: "Masterclass", for: "Yöntemi baştan sona, kendi sistemini kur", price: "499 $", note: "tek seferlik", cta: "Programa bak", href: "https://www.nuukquant.com/masterclass/" },
-        { name: "Portföy yönetimi", for: "Kendi aracı kurum hesabınızda · yazılı risk mandası", price: "Görüşmeyle", note: "HWM üzeri %25", cta: "Görüşme iste" },
+        { name: "Portföy yönetimi", for: "Kendi aracı kurum hesabınızda · yazılı risk mandası", price: "Görüşmeyle", note: "HWM üzeri %25", cta: "WhatsApp'tan bize yazın" },
       ],
     },
     faq: {
@@ -2012,7 +1950,7 @@ export const tr: ContentOverride = {
       body: "Gruba katılın, masayı birkaç hafta izleyin, sonra karar verin.",
       cta: "WhatsApp grubuna katıl",
       sub: "Büyük portföy mü?",
-      subCta: { label: "Görüşme talep edin" },
+      subCta: { label: "WhatsApp'tan bize yazın" },
       carAlt: "NUUK Formula 1 aracı, yandan",
     },
     sticky: "Ücretsiz gruba katıl",

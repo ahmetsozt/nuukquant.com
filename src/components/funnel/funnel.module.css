@@ -179,13 +179,6 @@
   background: var(--blue);
   margin-top: 10px;
 }
-.academyLink {
-  width: min(1200px, 92%);
-  margin: 12px auto 0;
-  display: flex;
-  justify-content: flex-end;
-  font-size: 13px;
-}
 
 /* Funnel frame */
 .funnel {
@@ -345,7 +338,7 @@
 }
 .proof2 {
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto 1fr;
   gap: 22px;
   align-items: center;
   margin-top: 16px;
@@ -361,17 +354,6 @@
 }
 .proof2 p {
   font-size: 14px;
-}
-.tl {
-  font-weight: 600;
-  color: #fff;
-  border-bottom: 1px solid #555;
-  padding-bottom: 2px;
-  font-size: 14px;
-  white-space: nowrap;
-}
-.tl:hover {
-  border-color: #fff;
 }
 .fine {
   font-size: 12px;
@@ -425,7 +407,7 @@
 }
 .extras {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 12px;
   margin-top: 16px;
 }
@@ -448,93 +430,6 @@
 .xcard span:last-child {
   font-size: 13px;
   color: var(--dim);
-}
-.notes {
-  margin-top: 16px;
-  border: 1px solid var(--line);
-  border-radius: var(--r);
-  overflow: hidden;
-}
-.notesH {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  padding: 14px 20px;
-  border-bottom: 1px solid var(--line);
-}
-.notesH b {
-  color: #fff;
-  font-weight: 600;
-}
-.note {
-  display: grid;
-  grid-template-columns: 130px 1fr;
-  gap: 16px;
-  padding: 14px 20px;
-  border-bottom: 1px solid var(--line);
-  color: #fff;
-  font-size: 15px;
-  transition: background-color 0.2s;
-}
-.note:last-child {
-  border: 0;
-}
-.note:hover {
-  background: var(--s2);
-}
-.note span {
-  font-size: 12px;
-  color: var(--dim);
-  align-self: center;
-}
-
-/* NUUK Academy */
-.academy {
-  position: relative;
-  z-index: 2;
-  padding: 40px 0;
-  scroll-margin-top: var(--header-h);
-}
-.acIn {
-  width: min(1200px, 92%);
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  align-items: center;
-  border-radius: 1.25rem;
-  padding: 48px;
-  background: linear-gradient(180deg, #0b1424, #0a0f19);
-  border: 1px solid color-mix(in srgb, var(--blue) 35%, transparent);
-}
-.acList {
-  list-style: none;
-  display: grid;
-  border-top: 1px solid rgb(255 255 255 / 0.1);
-}
-.acList li {
-  display: grid;
-  grid-template-columns: 28px 1fr;
-  gap: 4px 12px;
-  padding: 12px 0;
-  border-bottom: 1px solid rgb(255 255 255 / 0.1);
-}
-.acList i {
-  font-style: normal;
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--blue);
-  grid-row: span 2;
-  padding-top: 3px;
-}
-.acList b {
-  color: #fff;
-  font-weight: 600;
-}
-.acList span {
-  color: var(--meta);
-  font-size: 14px;
 }
 
 /* S3 plans */
@@ -801,15 +696,6 @@
   }
   .days span {
     height: 16px;
-  }
-  .note {
-    grid-template-columns: 1fr;
-    gap: 2px;
-  }
-  .acIn {
-    grid-template-columns: 1fr;
-    padding: 28px 22px;
-    gap: 24px;
   }
   .finish img {
     width: 150%;

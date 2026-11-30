@@ -1,7 +1,7 @@
-import Button, { buttonClass } from "@/components/ui/Button";
+import Button from "@/components/ui/Button";
 import FunnelRails from "@/components/funnel/FunnelRails";
 import StickyJoin from "@/components/funnel/StickyJoin";
-import { en, type SiteContent } from "@/content/en";
+import type { SiteContent } from "@/content/en";
 import freeSignals from "@/data/free-signals.json";
 import { whatsappGroup, type Locale } from "@/i18n";
 import { deskJournal, journalFormat, NUMBER_LOCALES } from "@/lib/deskJournal";
@@ -12,11 +12,11 @@ function fill(tpl: string, vars: Record<string, string>): string {
   return tpl.replace(/\{(\w+)\}/g, (m, k: string) => vars[k] ?? m);
 }
 
-const PLAN_LABELS = ["plan_book", "plan_indicators", "plan_premium", "plan_masterclass", "plan_managed"];
-const HIGHLIGHT = 2; // Premium
+const PLAN_LABELS = ["plan_indicators", "plan_premium", "plan_managed"];
+const HIGHLIGHT = 1; // Premium
 const BAR_WIDTHS = ["100%", "80%", "60%", "40%", "22%"];
 
-/** Home page as a sales funnel: hero → S1 proof → S2 free → Academy → S3 plans → S4 FAQ → S5 finish. */
+/** Home page as a sales funnel: hero → S1 proof → S2 free → S3 plans → S4 FAQ → S5 finish. */
 export default function FunnelHome({ c, locale }: { c: SiteContent; locale: Locale }) {
   const t = c.funnel;
   const group = whatsappGroup(locale);
@@ -56,7 +56,6 @@ export default function FunnelHome({ c, locale }: { c: SiteContent; locale: Loca
   ];
   const kpis = [f.pct(sum.twrPct, 2), f.money(sum.net), f.pct(sum.winRate * 100, 1, false), f.ratio(sum.profitFactor), maxDd];
   const netR = `${sig.netR > 0 ? "+" : ""}${f.ratio(sig.netR)}R`;
-  const tabs = en.insights.tabs;
 
   return (
     <div className={`${s.root} bg-ink`}>
@@ -110,11 +109,6 @@ export default function FunnelHome({ c, locale }: { c: SiteContent; locale: Loca
           </a>
         ))}
       </nav>
-      <p className={s.academyLink}>
-        <a className={s.tl} href={t.academy.href} data-event="cta_click" data-label="academy">
-          {t.academy.title} ↗
-        </a>
-      </p>
 
       <div className={s.funnel}>
         <FunnelRails />
@@ -177,9 +171,6 @@ export default function FunnelHome({ c, locale }: { c: SiteContent; locale: Loca
                 <span dir="ltr">{netR}</span>
               </div>
               <p>{fill(t.proof.signals, vars)}</p>
-              <a className={s.tl} href={t.proof.journal.href}>
-                {t.proof.journal.label} <span className="inline-block rtl:rotate-180">→</span>
-              </a>
             </div>
             <p className={s.fine}>{t.proof.fine}</p>
           </div>
@@ -218,47 +209,6 @@ export default function FunnelHome({ c, locale }: { c: SiteContent; locale: Loca
                 </a>
               ))}
             </div>
-            <div className={s.notes}>
-              <div className={s.notesH}>
-                <b>{t.free.notesTitle}</b>
-                <a className={s.tl} href={t.free.notesAll.href}>
-                  {t.free.notesAll.label} <span className="inline-block rtl:rotate-180">→</span>
-                </a>
-              </div>
-              {c.insights.posts.slice(0, 3).map((p) => (
-                <a key={p.href + p.title} className={s.note} href={p.href}>
-                  <span>
-                    {c.insights.tabs[tabs.indexOf(p.category)] ?? p.category} · {short.format(new Date(`${p.date}T00:00:00Z`))}
-                  </span>
-                  {p.title}
-                </a>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* NUUK Academy: a separate platform (the Masterclass page), outside the funnel rails */}
-        <section className={s.academy} id="akademi" aria-labelledby="academy-h">
-          <div className={s.acIn}>
-            <div>
-              <p className={s.eyebrow}>{t.academy.eyebrow}</p>
-              <h2 id="academy-h">{t.academy.title}</h2>
-              <p className={s.lead}>{t.academy.lead}</p>
-              <div className="mt-6">
-                <a className={`${buttonClass("cyan")}`} href={t.academy.href} data-event="cta_click" data-label="academy">
-                  {t.academy.cta} <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </div>
-            <ol className={s.acList}>
-              {t.academy.list.map((x, i) => (
-                <li key={i}>
-                  <i className="num">{String(i + 1).padStart(2, "0")}</i>
-                  <b>{x.title}</b>
-                  <span>{x.body}</span>
-                </li>
-              ))}
-            </ol>
           </div>
         </section>
 

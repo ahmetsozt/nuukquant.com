@@ -63,7 +63,6 @@ export function seo(locale: Locale, path: string, image = "/og.png"): Metadata {
     alternates: {
       canonical: canonicalUrl(locale, path),
       ...(languages && { languages }),
-      types: { "application/rss+xml": `${SITE}/feed.xml` },
     },
     openGraph: {
       // A page-level openGraph replaces the layout's wholesale, so site name,

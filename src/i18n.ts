@@ -1,4 +1,4 @@
-import { en, type NavLink, type SiteContent } from "@/content/en";
+import { en, type SiteContent } from "@/content/en";
 import { tr } from "@/content/tr";
 import { ar } from "@/content/ar";
 import { ru } from "@/content/ru";
@@ -66,7 +66,8 @@ function aliasTarget(path: string): string | null {
 export function localePath(locale: Locale, href: string): string {
   if (!href.startsWith("/")) return href;
   if (locale === "tr" && trRootAliases[href]) return trRootAliases[href];
-  if (locale === defaultLocale && href === "/") return "/";
+  // English home and its anchors ("/#s4") live at the root, not /en/.
+  if (locale === defaultLocale && (href === "/" || href.startsWith("/#"))) return href;
   return `/${locale}${href === "/" ? "/" : href}`;
 }
 
@@ -143,19 +144,6 @@ export function isTranslated(locale: Locale, keys: readonly string[]): boolean {
   }
   return true;
 }
-const GAME_NAV_LABEL = "NUUK Game";
-
-/**
- * Adds NUUK Game to the first menu group in the languages that have the page.
- * It joins after the locale prefix is applied, because the page has no /{locale}/ copy.
- */
-function withGameNav(content: SiteContent, locale: Locale): SiteContent {
-  if (!isGameLocale(locale) || content.nav.length === 0) return content;
-  const item: NavLink = { label: GAME_NAV_LABEL, href: gamePaths[locale] };
-  const [first, ...rest] = content.nav;
-  return { ...content, nav: [{ ...first, items: [...first.items, item] }, ...rest] };
-}
-
 /**
  * WhatsApp group links per language. Turkish pages show only the Turkish group;
  * every other language shows only the English group. en.ts carries the English
@@ -198,7 +186,7 @@ export function getContent(locale: Locale): SiteContent {
   if (hit) return hit;
   const base = merge(en, overrides[locale]);
   const merged = locale === "tr" ? swapGroupLink(base, WHATSAPP_GROUP.en, WHATSAPP_GROUP.tr) : swapGroupLink(base, WHATSAPP_GROUP.tr, WHATSAPP_GROUP.en);
-  const out = withGameNav(prefixHrefs(merged, locale), locale);
+  const out = prefixHrefs(merged, locale);
   cache.set(locale, out);
   return out;
 }

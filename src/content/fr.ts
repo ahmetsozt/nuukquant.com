@@ -1,5 +1,5 @@
 import type { ContentOverride } from "@/i18n";
-import { logSince, signalLog } from "@/data/facts";
+import { logSince, prices, signalLog } from "@/data/facts";
 
 /**
  * French overrides. Deep-merged onto src/content/en.ts: objects merge by key,
@@ -1079,4 +1079,113 @@ export const fr: ContentOverride = {
       ]
     },
   ],
+  funnel: {
+    hero: {
+      kicker: "Le desk publie chaque jour de bourse",
+      title: "Nos systèmes d'IA tradent d'abord notre propre capital",
+      lead: "Discipline, télémétrie et règles. Suivez le desk dans le groupe gratuit, jugez les résultats par vous-même, puis choisissez votre voie.",
+      primary: "Rejoindre le groupe WhatsApp gratuit",
+      secondary: "Voir les preuves",
+      carAlt: "Formule 1 aux couleurs de NUUK dans un studio sombre",
+      teleLabel: "Télémétrie du portefeuille modèle",
+      tele: ["Rendement de la période", "Profit factor", "Taux de réussite", "Drawdown max."],
+      source: "Portefeuille modèle",
+    },
+    sectorsLabel: "Étapes du parcours",
+    sectors: [
+      { title: "Preuves", desc: "Chaque chiffre sourcé" },
+      { title: "Suivre gratuitement", desc: "Groupe WhatsApp" },
+      { title: "Choisir une formule", desc: "De 59 $ à la gestion" },
+      { title: "Questions", desc: "Où est mon argent ?" },
+      { title: "Démarrer", desc: "Le premier pas est gratuit" },
+    ],
+    proof: {
+      eyebrow: "Secteur 1 · Preuves",
+      title: "Télémétrie ouverte. Chaque chiffre a sa source.",
+      lead: "Le relevé du desk est publié jour après jour, commissions et swaps déduits, pire drawdown compris.",
+      board: "GANN NUUK Trader AI",
+      desk: "desk XAUUSD & XAGUSD",
+      pill: "Portefeuille modèle",
+      kpis: [
+        { label: "Rendement de la période", note: "pondéré dans le temps · {days} jours de bourse" },
+        { label: "Résultat net", note: "tous frais déduits" },
+        { label: "Taux de réussite", note: "{wins} trades gagnants sur {trades}" },
+        { label: "Profit factor", note: "gains bruts ÷ pertes brutes" },
+        { label: "Drawdown max.", note: "sur la période" },
+      ],
+      curveLabel: "Rendement cumulé du portefeuille modèle, jour par jour",
+      daysLabel: "{days} jours de bourse : {green} positifs, {red} négatifs",
+      daysMid: "Jours positifs / négatifs : {green} / {red}",
+      signals: "Depuis le {since}, {published} signaux gratuits : {tp} objectifs atteints, {sl} stops touchés et {cancelled} jamais déclenchés. Nous publions aussi ceux qui ratent.",
+      journal: { label: "Ouvrir le journal du desk" },
+      fine: "Portefeuille modèle. La courbe reprend les clôtures quotidiennes du journal du desk. Les performances passées ne préjugent pas des résultats futurs.",
+    },
+    free: {
+      eyebrow: "Secteur 2 · Suivre gratuitement",
+      title: "Observez depuis le muret des stands avant de décider",
+      lead: "Voici ce que reçoit le groupe chaque jour de bourse. Ni abonnement, ni carte, ni formulaire.",
+      cards: [
+        { tag: "Le matin · 16:00", title: "Pouls du marché", body: "Or, argent, paires majeures et DXY, prix en direct." },
+        { tag: "Chaque matin", title: "Calendrier économique", body: "Les publications du jour, horaires et prévisions sur une seule carte." },
+        { tag: "En fin de journée", title: "La journée du desk", body: "Le résultat du portefeuille modèle, positif ou négatif." },
+        { tag: "Quand vous voulez", title: "NUUK Game", body: "De vrais graphiques historiques, 60 secondes pour tenir votre règle." },
+      ],
+      group: "NUUK. | Groups (anglais)",
+      groupNote: "Gratuit · vous partez quand vous voulez",
+      groupCta: "Rejoindre le groupe",
+      extras: [
+        { tag: "Extrait gratuit", title: "The Systematic Trader's Field Guide", body: "Le premier chapitre du livre, en PDF" },
+        { tag: "Registre ouvert", title: "Signaux gratuits", body: "Objectifs, stops et signaux jamais déclenchés" },
+        { tag: "Historique complet", title: "Historique de performance", body: "Chaque chiffre avec sa source et sa méthode" },
+      ],
+      notesTitle: "Les dernières notes du desk",
+      notesAll: { label: "Toutes les analyses" },
+    },
+    academy: {
+      eyebrow: "Plateforme dédiée",
+      title: "NUUK Academy",
+      lead: "La plateforme de formation de NUUK, pour apprendre la méthode pas à pas. Sur son propre site, à votre rythme.",
+      cta: "Aller à l'Academy",
+      list: [
+        { title: "Les bases de la finance", body: "Comment fonctionnent les marchés et ce qui fait vraiment bouger les prix" },
+        { title: "Gestion du risque et des positions", body: "Protéger son capital avant tout" },
+        { title: "Trading algorithmique", body: "De l'idée aux règles, du code aux tests" },
+        { title: "Gann Lab", body: "Le Square of 9, confronté aux données" },
+        { title: "Coder avec l'IA", body: "Créez vos propres outils avec Claude Code et Cursor" },
+        { title: "Votre propre système", body: "Le projet de fin de parcours" },
+      ],
+    },
+    plans: {
+      eyebrow: "Secteur 3 · Choisir une formule",
+      title: "Passez la vitesse supérieure quand vous êtes prêt",
+      lead: "Cinq voies, d'un livre à un compte géré. Quelle que soit la vôtre, votre capital reste sur votre propre compte.",
+      items: [
+        { name: "Livre : The Systematic Trader's Field Guide", for: "Éditions anglaise et turque réunies · PDF", price: "29,99 $", note: "paiement unique", cta: "Découvrir" },
+        { name: "Indicateurs NUUK", for: "10 indicateurs TradingView · licence à vie", price: "59–199 $", note: "les 10 pour 449 $", cta: "Découvrir" },
+        { name: "Premium", for: "Idées de trades argumentées et rapport hebdomadaire", price: `${prices.premium.monthlyUsd} $`, note: "par mois · USDT", cta: "Postuler" },
+        { name: "Masterclass", for: "Toute la méthode, jusqu'à votre propre système", price: "499 $", note: "paiement unique", cta: "Voir le programme" },
+        { name: "Gestion de portefeuille", for: "Sur votre propre compte de courtage · mandat de risque écrit", price: "Sur rendez-vous", note: "25 % au-delà du high-water mark", cta: "Prendre rendez-vous" },
+      ],
+    },
+    faq: {
+      eyebrow: "Secteur 4 · Questions",
+      title: "Les premières questions qu'on nous pose",
+      items: [
+        { q: "Où est déposé mon argent ?", a: "Toujours sur un compte de courtage ouvert à votre nom. NUUK reçoit uniquement un mandat de trading ; votre argent ne change jamais de mains." },
+        { q: "Publiez-vous aussi les journées perdantes ?", a: "Oui. Le journal du desk publie chaque jour de bourse avec son résultat, et les signaux gratuits stoppés restent dans le registre." },
+        { q: "Comment payer ?", a: "En USDT pour l'instant. Après votre candidature, nous vous envoyons les modalités de paiement séparément." },
+        { q: "Est-ce un conseil en investissement ?", a: "Non. Tout ce que nous partageons est informatif ; c'est vous qui décidez, selon vos propres règles." },
+      ],
+    },
+    finish: {
+      eyebrow: "Secteur 5 · Démarrer",
+      title: "Le premier tour est gratuit",
+      body: "Rejoignez le groupe, suivez le desk quelques semaines, puis décidez.",
+      cta: "Rejoindre le groupe WhatsApp",
+      sub: "Vous gérez un portefeuille plus important ?",
+      subCta: { label: "Prendre rendez-vous" },
+      carAlt: "Formule 1 NUUK, vue de profil",
+    },
+    sticky: "Rejoindre le groupe gratuit",
+  },
 };

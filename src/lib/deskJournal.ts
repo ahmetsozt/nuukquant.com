@@ -28,7 +28,7 @@ export type DeskJournal = {
 
 export const deskJournal = data as DeskJournal;
 
-const NUMBER_LOCALES: Record<Locale, string> = {
+export const NUMBER_LOCALES: Record<Locale, string> = {
   en: "en-US",
   tr: "tr-TR",
   ar: "ar-u-nu-latn",

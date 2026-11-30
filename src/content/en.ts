@@ -1,4 +1,4 @@
-import { logSince, signalLog } from "@/data/facts";
+import { logSince, prices, signalLog } from "@/data/facts";
 /**
  * Single source of truth for all site copy. Other locales override parts of this
  * object (see src/i18n.ts). Anything marked "[FILL]" is a placeholder waiting for
@@ -306,6 +306,120 @@ export const en = {
     testimonialsTitle: "What investors say",
     testimonials: [] as { quote: string; name: string; role: string }[],
     postsTitle: "Latest insights",
+  },
+
+  // Home page sales funnel (src/components/funnel). Figures come from src/data, not from this copy:
+  // {placeholders} are filled in by the components. Group links come from whatsappGroup(locale).
+  funnel: {
+    hero: {
+      kicker: "The desk publishes every trading day",
+      title: "Our AI systems trade our own capital first",
+      lead: "Discipline, telemetry and rules. Watch the desk in the free group, check the results for yourself, then pick your route.",
+      primary: "Join the free WhatsApp group",
+      secondary: "See the evidence",
+      carAlt: "NUUK-liveried Formula 1 car in a dark studio",
+      teleLabel: "Model portfolio telemetry",
+      tele: ["Period return", "Profit factor", "Win rate", "Max drawdown"],
+      source: "Model portfolio",
+    },
+    sectorsLabel: "Funnel steps",
+    sectors: [
+      { title: "Evidence", desc: "Every figure sourced" },
+      { title: "Watch free", desc: "WhatsApp group" },
+      { title: "Pick a plan", desc: "From $59 to managed" },
+      { title: "Questions", desc: "Where is my money held?" },
+      { title: "Start", desc: "The first step is free" },
+    ],
+    proof: {
+      eyebrow: "Sector 1 · Evidence",
+      title: "Open telemetry. Every figure has a source.",
+      lead: "The desk's statement is published day by day, net of commission and swap, worst drawdown included.",
+      board: "GANN NUUK Trader AI",
+      desk: "XAUUSD & XAGUSD desk",
+      pill: "Model portfolio",
+      kpis: [
+        { label: "Period return", note: "time-weighted · {days} trading days" },
+        { label: "Net P/L", note: "after all costs" },
+        { label: "Win rate", note: "{wins} of {trades} trades" },
+        { label: "Profit factor", note: "gross profit ÷ gross loss" },
+        { label: "Max drawdown", note: "within the period" },
+      ],
+      curveLabel: "Cumulative return of the model portfolio, day by day",
+      daysLabel: "{days} trading days: {green} green, {red} red",
+      daysMid: "Green / red days: {green} / {red}",
+      signals: "Since {since}, {published} free signals: {tp} hit target, {sl} stopped out and {cancelled} never reached entry. We publish the misses too.",
+      journal: { label: "Open the desk journal", href: "/track-record/" },
+      fine: "Model portfolio. The curve is drawn from the desk journal's daily closes. Past performance is not indicative of future results.",
+    },
+    free: {
+      eyebrow: "Sector 2 · Watch free",
+      title: "Watch from the pit wall before you decide",
+      lead: "This is what the group gets every trading day. No membership, no card, no form.",
+      cards: [
+        { tag: "Mornings · 16:00", title: "Market pulse", body: "Gold, silver, the majors and DXY at live prices." },
+        { tag: "Every morning", title: "Economic calendar", body: "The day's releases, times and forecasts on one card." },
+        { tag: "End of day", title: "The desk's day", body: "The model portfolio's result, green or red." },
+        { tag: "Any time", title: "NUUK Game", body: "Real historical charts, 60 seconds, stick to your rule." },
+      ],
+      group: "NUUK. | Groups (EN)",
+      groupNote: "Free · leave whenever you like",
+      groupCta: "Join the group",
+      extras: [
+        { tag: "Free sample", title: "The Systematic Trader's Field Guide", body: "The book's first chapter, PDF", href: "https://www.nuukquant.com/masterclass/en/" },
+        { tag: "Open record", title: "Free signals", body: "Targets, stops and the ones that never triggered", href: "/free-signals/" },
+        { tag: "Full history", title: "Track record", body: "Every figure with its source and method", href: "/track-record/" },
+      ],
+      notesTitle: "Latest from the desk",
+      notesAll: { label: "All insights", href: "/insights/" },
+    },
+    academy: {
+      eyebrow: "Separate platform",
+      title: "NUUK Academy",
+      lead: "NUUK's learning platform for anyone who wants the method step by step. Its own site, your own pace.",
+      cta: "Go to the Academy",
+      // NUUK Academy is the Masterclass page; absolute so getContent does not add a locale prefix.
+      href: "https://www.nuukquant.com/masterclass/en/#top",
+      list: [
+        { title: "Finance Fundamentals", body: "How markets work and what actually moves prices" },
+        { title: "Risk and Position Management", body: "Protect your capital first" },
+        { title: "Algorithmic Trading", body: "From idea to rules, from code to tests" },
+        { title: "Gann Lab", body: "The Square of 9, tested against the data" },
+        { title: "Coding with AI", body: "Build your own tools with Claude Code and Cursor" },
+        { title: "Your Own System", body: "The final project" },
+      ],
+    },
+    plans: {
+      eyebrow: "Sector 3 · Pick a plan",
+      title: "Shift up a gear when you are ready",
+      lead: "Five routes, from a book to a managed account. Whichever you choose, your capital stays in your own account.",
+      items: [
+        { name: "Book: The Systematic Trader's Field Guide", for: "English and Turkish editions together · PDF", price: "$29.99", note: "one-off", cta: "Take a look", href: "https://www.nuukquant.com/masterclass/en/" },
+        { name: "NUUK Indicators", for: "10 TradingView indicators · lifetime licence", price: "$59–199", note: "all 10 for $449", cta: "Take a look", href: "https://www.nuukquant.com/indicators/en/" },
+        { name: "Premium", for: "Trade ideas with the reasoning, plus a weekly report", price: `$${prices.premium.monthlyUsd}`, note: "per month · USDT", cta: "Apply", href: "/membership/" },
+        { name: "Masterclass", for: "The whole method, ending with a system of your own", price: "$499", note: "one-off", cta: "See the programme", href: "https://www.nuukquant.com/masterclass/en/" },
+        { name: "Portfolio management", for: "In your own broker account · written risk mandate", price: "By call", note: "25% above the high-water mark", cta: "Book a call", href: "/contact-us/" },
+      ],
+    },
+    faq: {
+      eyebrow: "Sector 4 · Questions",
+      title: "The first questions people ask",
+      items: [
+        { q: "Where is my money held?", a: "Always in a broker account opened in your own name. NUUK only receives trading permission; your money never changes hands." },
+        { q: "Do you publish losing days too?", a: "Yes. The desk journal publishes every trading day with its result, and the free signals that hit their stop stay on the record." },
+        { q: "How do I pay?", a: "In USDT for now. Once you apply, we send you the payment details separately." },
+        { q: "Is this investment advice?", a: "No. Everything we share is for information; you make the call, by your own rules." },
+      ],
+    },
+    finish: {
+      eyebrow: "Sector 5 · Start",
+      title: "The first lap is free",
+      body: "Join the group, watch the desk for a few weeks, then decide.",
+      cta: "Join the WhatsApp group",
+      sub: "Running a larger portfolio?",
+      subCta: { label: "Book a call", href: "/contact-us/" },
+      carAlt: "NUUK Formula 1 car, side view",
+    },
+    sticky: "Join the free group",
   },
 
   about: {

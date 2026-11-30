@@ -1,5 +1,5 @@
 import type { ContentOverride } from "@/i18n";
-import { logSince, signalLog } from "@/data/facts";
+import { logSince, prices, signalLog } from "@/data/facts";
 
 /**
  * Türkçe içerik. Yalnızca çevrilen alanlar yer alır; eksik anahtarlar İngilizceye düşer
@@ -1913,4 +1913,114 @@ export const tr: ContentOverride = {
       ]
     },
   ],
+  funnel: {
+    hero: {
+      kicker: "Masa her işlem günü açık kayıtla",
+      title: "Yapay zekâ sistemlerimiz önce kendi sermayemizle işlem yapar",
+      lead: "Disiplin, telemetri ve kural. Masayı ücretsiz grupta izleyin, sonuçları kendi gözünüzle görün, sonra yolunuzu seçin.",
+      primary: "Ücretsiz WhatsApp grubuna katıl",
+      secondary: "Kanıtı incele",
+      carAlt: "NUUK renklerindeki Formula 1 aracı, karanlık stüdyoda",
+      teleLabel: "Model portföy telemetrisi",
+      tele: ["Dönem getirisi", "Kâr faktörü", "İsabet", "Maks. düşüş"],
+      source: "Model portföy",
+    },
+    sectorsLabel: "Huni adımları",
+    sectors: [
+      { title: "Kanıt", desc: "Her rakamın kaynağı" },
+      { title: "Ücretsiz izle", desc: "WhatsApp grubu" },
+      { title: "Planını seç", desc: "59 $'dan yönetime" },
+      { title: "Sorular", desc: "Param nerede durur?" },
+      { title: "Başla", desc: "İlk adım ücretsiz" },
+    ],
+    proof: {
+      eyebrow: "Sektör 1 · Kanıt",
+      title: "Telemetri açık. Her rakamın kaynağı belli.",
+      lead: "Masanın ekstresi gün gün yayında. Komisyon ve swap düşülmüş, en büyük düşüş dahil.",
+      board: "GANN NUUK Trader AI",
+      desk: "XAUUSD & XAGUSD masası",
+      pill: "Model portföy",
+      kpis: [
+        { label: "Dönem getirisi", note: "zaman ağırlıklı · {days} işlem günü" },
+        { label: "Net K/Z", note: "maliyetler dahil" },
+        { label: "İsabet", note: "{trades} işlemde {wins}" },
+        { label: "Kâr faktörü", note: "brüt kâr ÷ brüt zarar" },
+        { label: "Maks. düşüş", note: "dönem içi" },
+      ],
+      curveLabel: "Model portföyün gün gün birikimli getirisi",
+      daysLabel: "{days} işlem günü: {green} yeşil, {red} kırmızı",
+      daysMid: "Yeşil / kırmızı gün: {green} / {red}",
+      signals: "{since} tarihinden bu yana {published} ücretsiz sinyal: {tp} hedef, {sl} stop; {cancelled} sinyal girişe gelmedi. Kaçanları da yayınlıyoruz.",
+      journal: { label: "Masa günlüğünü aç" },
+      fine: "Model portföy. Eğri masa günlüğünün günlük kapanışlarından çizilir. Geçmiş performans gelecekteki sonuçların göstergesi değildir.",
+    },
+    free: {
+      eyebrow: "Sektör 2 · Ücretsiz izle",
+      title: "Karar vermeden önce pit duvarından izleyin",
+      lead: "Grupta her işlem günü şunlar paylaşılır. Üyelik, kart, form yok.",
+      cards: [
+        { tag: "Her sabah · 16:00", title: "Piyasa nabzı", body: "Altın, gümüş, majör pariteler ve DXY canlı fiyatla." },
+        { tag: "Her sabah", title: "Ekonomik takvim", body: "Günün verileri, saatleri ve beklentileri tek kartta." },
+        { tag: "Gün sonu", title: "Masanın günü", body: "Model portföyün sonucu, kârda da zararda da." },
+        { tag: "İstediğiniz zaman", title: "NUUK Game", body: "Gerçek geçmiş grafikte 60 saniyede kuralına sadık kal." },
+      ],
+      group: "NUUK. | Groups (TR)",
+      groupNote: "Ücretsiz · istediğiniz an çıkarsınız",
+      groupCta: "Gruba katıl",
+      extras: [
+        { tag: "Ücretsiz örnek", title: "Sistematik Trader'ın Saha Rehberi", body: "Kitabın ilk bölümü, PDF", href: "https://www.nuukquant.com/masterclass/" },
+        { tag: "Açık kayıt", title: "Ücretsiz sinyaller", body: "Hedefler, stoplar ve girişe gelmeyenler" },
+        { tag: "Tüm geçmiş", title: "Performans kaydı", body: "Her rakam kaynağı ve yöntemiyle" },
+      ],
+      notesTitle: "Masadan son notlar",
+      notesAll: { label: "Tüm analizler" },
+    },
+    academy: {
+      eyebrow: "Ayrı platform",
+      title: "NUUK Academy",
+      lead: "Yöntemi adım adım öğrenmek isteyenler için NUUK'un eğitim platformu. Kendi adresinde, kendi hızınızda.",
+      cta: "Akademi'ye git",
+      href: "https://www.nuukquant.com/masterclass/#top",
+      list: [
+        { title: "Finansın Temelleri", body: "Piyasanın nasıl işlediği ve fiyatı neyin hareket ettirdiği" },
+        { title: "Risk ve Pozisyon Yönetimi", body: "Önce sermayeni korumak" },
+        { title: "Algoritmik Trading", body: "Fikirden kurala, koddan teste" },
+        { title: "Gann Lab", body: "Square of 9 ve verilerle sınama" },
+        { title: "Yapay Zekâyla Kodlama", body: "Claude Code ve Cursor ile kendi aracını yaz" },
+        { title: "Kendi Sistemin", body: "Bitirme projesi" },
+      ],
+    },
+    plans: {
+      eyebrow: "Sektör 3 · Planını seç",
+      title: "Hazır olduğunuzda bir vites yukarı",
+      lead: "Beş yol, ucuzdan derine. Hangisinde olursanız olun, sermayeniz sizin hesabınızda kalır.",
+      items: [
+        { name: "Kitap: Sistematik Trader'ın Saha Rehberi", for: "Türkçe ve İngilizce baskı birlikte · PDF", price: "29,99 $", note: "tek seferlik", cta: "İncele", href: "https://www.nuukquant.com/masterclass/" },
+        { name: "NUUK Göstergeler", for: "TradingView için 10 gösterge · tek seferlik lisans", price: "59–199 $", note: "10'lu paket 449 $", cta: "İncele", href: "https://www.nuukquant.com/indicators/" },
+        { name: "Premium", for: "Gerekçeli işlem fikirleri ve haftalık rapor", price: `${prices.premium.monthlyUsd} $`, note: "aylık · USDT", cta: "Başvur" },
+        { name: "Masterclass", for: "Yöntemi baştan sona, kendi sistemini kur", price: "499 $", note: "tek seferlik", cta: "Programa bak", href: "https://www.nuukquant.com/masterclass/" },
+        { name: "Portföy yönetimi", for: "Kendi aracı kurum hesabınızda · yazılı risk mandası", price: "Görüşmeyle", note: "HWM üzeri %25", cta: "Görüşme iste" },
+      ],
+    },
+    faq: {
+      eyebrow: "Sektör 4 · Sorular",
+      title: "Akla gelen ilk sorular",
+      items: [
+        { q: "Param nerede durur?", a: "Her zaman kendi adınıza açtığınız aracı kurum hesabında. NUUK yalnızca işlem yetkisi alır; para hiçbir aşamada el değiştirmez." },
+        { q: "Zararlı günler de paylaşılıyor mu?", a: "Evet. Masa günlüğü her işlem gününü sonucuyla yayınlar; stop olan ücretsiz sinyaller de kayıtta." },
+        { q: "Nasıl ödeme yaparım?", a: "Şimdilik USDT ile. Başvurudan sonra ödeme bilgisi size ayrıca iletilir." },
+        { q: "Bu bir yatırım tavsiyesi mi?", a: "Hayır. Paylaşılan her şey bilgilendirme amaçlıdır; kararı kendi kurallarınızla siz verirsiniz." },
+      ],
+    },
+    finish: {
+      eyebrow: "Sektör 5 · Başla",
+      title: "İlk tur ücretsiz",
+      body: "Gruba katılın, masayı birkaç hafta izleyin, sonra karar verin.",
+      cta: "WhatsApp grubuna katıl",
+      sub: "Büyük portföy mü?",
+      subCta: { label: "Görüşme talep edin" },
+      carAlt: "NUUK Formula 1 aracı, yandan",
+    },
+    sticky: "Ücretsiz gruba katıl",
+  },
 };

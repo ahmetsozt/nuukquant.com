@@ -172,8 +172,6 @@ export const en = {
         { label: "AI trading systems", href: "/ai-trading/" },
         { label: "Track record", href: "/track-record/" },
         { label: "Managed accounts", href: "/portfolio-management/" },
-        { label: "Signals & reports", href: "/signals/" },
-        { label: "Education", href: "/education/" },
         { label: "Free AI signals", href: "/free-signals/" },
         { label: "NUUK app & membership", href: "/membership/" },
       ],
@@ -198,7 +196,6 @@ export const en = {
         { label: "Contact", href: "/contact-us/" },
         { label: "Risk disclosure", href: "/legal/risk-disclosure/" },
         { label: "Investor portal", href: "/investors/" },
-        { label: "Case studies", href: "/case-studies/" },
       ],
     },
   ] as NavGroup[],
@@ -260,7 +257,7 @@ export const en = {
       { icon: "cpu", title: "AI trading systems", body: "Proprietary algorithms coded, tested and run live across FX, indices, commodities and digital assets.", who: "For allocators and technical investors", href: "/ai-trading/" },
       { icon: "chart", title: "Track record", body: "NUUK's own portfolio and the systems' results, reported net of costs with the source and method behind every figure.", who: "For anyone deciding whether to trust NUUK", href: "/track-record/" },
       { icon: "briefcase", title: "Managed accounts", body: "Your capital stays in your own broker account. NUUK trades it under agreed risk limits and a performance fee.", who: "For investors who want it done for them", href: "/portfolio-management/" },
-      { icon: "signal", title: "Signals, reports & education", body: "Daily notes, weekly reports, trade ideas with full reasoning, and live webinars that teach the method.", who: "For traders who want to learn and stay informed", href: "/signals/" },
+      { icon: "signal", title: "Signals, reports & education", body: "Daily notes, weekly reports, trade ideas with full reasoning, and live webinars that teach the method.", who: "For traders who want to learn and stay informed", href: "/membership/" },
     ],
     record: {
       kicker: "Track record",
@@ -296,12 +293,12 @@ export const en = {
         "note": "Gold held the 4,380–4,400 demand zone after a hot payrolls print while real yields failed to make a new high. Long above 4,392 with the stop under the zone at 4,368; target 4,464 at the prior swing high. Risk 0.5% of equity; halve the position if US CPI prints above 3.4%.",
         "date": "8 Sep 2026 · illustrative example"
       },
-      cta: { label: "See plans", href: "/signals/" },
+      cta: { label: "See plans", href: "/membership/" },
     },
     education: {
       kicker: "Education",
       title: "Next live session",
-      cta: { label: "All events", href: "/education/" },
+      cta: { label: "All events", href: "https://www.nuukquant.com/masterclass/en/" },
     },
     testimonialsTitle: "What investors say",
     testimonials: [] as { quote: string; name: string; role: string }[],
@@ -1506,7 +1503,7 @@ export const en = {
     "noPanels": "Your account exists but no panel has been assigned. If you subscribed today, allow a few hours; otherwise choose a plan below.",
     "subscribe": {
       "label": "See subscription plans",
-      "href": "/signals/"
+      "href": "/membership/"
     },
     "empty": "Nothing published yet.",
     "error": "Something went wrong.",

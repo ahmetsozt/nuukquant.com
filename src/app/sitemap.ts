@@ -12,21 +12,18 @@ const PAGES = [
   "ai-trading/",
   "contact-us/",
   "economic-calendar/",
-  "education/",
   "free-signals/",
   "how-we-make-money/",
   "insights/",
   "investors/",
   // portal/ is noindex (member area), so it stays out of the sitemap.
   "apply/",
-  "case-studies/",
   "legal/risk-disclosure/",
   "legal/privacy/",
   "legal/terms/",
   "legal/subscription-terms/",
   "membership/",
   "portfolio-management/",
-  "signals/",
   "track-record/",
 ];
 

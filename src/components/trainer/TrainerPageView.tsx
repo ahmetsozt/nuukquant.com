@@ -80,7 +80,7 @@ export default function TrainerPageView({ lang }: { lang: GameLang }) {
             <SectionHead title={page.measures.title} lead={page.measures.lead} />
             <p className="mt-6 text-[16px] leading-7 text-body">{page.measures.note}</p>
             <div className="mt-8">
-              <Button href={localePath(lang, "/education/")} variant="outline-dark">
+              <Button href={lang === "tr" ? "https://www.nuukquant.com/masterclass/" : "https://www.nuukquant.com/masterclass/en/"} variant="outline-dark">
                 {page.measures.educationCta}
               </Button>
             </div>

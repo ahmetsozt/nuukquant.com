@@ -105,12 +105,6 @@ export const tr: ContentOverride = {
         {
           "label": "Portföy Yönetimi"
         },
-        {
-          "label": "Araştırma ve Sinyaller"
-        },
-        {
-          "label": "Yatırımcı Eğitimi"
-        },
         { "label": "Ücretsiz AI Sinyaller", "href": "/free-signals/" },
         { "label": "NUUK Uygulaması ve Üyelik" }
       ]
@@ -141,7 +135,6 @@ export const tr: ContentOverride = {
           "label": "Risk Bildirimi"
         },
         { "label": "Yatırımcı Portalı" },
-        { "label": "Vaka Çalışmaları" },
       ]
     }
   ],
@@ -288,7 +281,8 @@ export const tr: ContentOverride = {
       "kicker": "Yatırımcı eğitimi",
       "title": "Yaklaşan canlı oturum",
       "cta": {
-        "label": "Tüm etkinlikler"
+        "label": "Tüm etkinlikler",
+        "href": "https://www.nuukquant.com/masterclass/"
       }
     },
     "testimonialsTitle": "Yatırımcı görüşleri",
@@ -1469,7 +1463,7 @@ export const tr: ContentOverride = {
     "noPanels": "Hesabınız var ancak henüz panel tanımlanmamış. Bugün abone olduysanız birkaç saat bekleyin; aksi halde aşağıdan bir plan seçin.",
     "subscribe": {
       "label": "Abonelik planlarını görün",
-      "href": "/signals/"
+      "href": "/membership/"
     },
     "empty": "Henüz yayın yok.",
     "error": "Bir sorun oluştu.",

@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NUUK Indicators · The NUUK indicator pack for TradingView</title>
+  <meta name="description" content="Ten indicators NUUK wrote for TradingView, plus a guide to the ten free community indicators traders like most." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="NUUK Quant" />
+  <meta property="og:title" content="NUUK Indicators · The NUUK indicator pack for TradingView" />
+  <meta property="og:description" content="Ten indicators NUUK wrote for TradingView, plus a guide to the ten free community indicators traders like most." />
+  <meta property="og:url" content="https://www.nuukquant.com/indicators/en/" />
+  <meta property="og:image" content="https://www.nuukquant.com/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="canonical" href="https://www.nuukquant.com/indicators/en/" />
+  <link rel="alternate" hreflang="tr" href="https://www.nuukquant.com/indicators/" />
+  <link rel="alternate" hreflang="en" href="https://www.nuukquant.com/indicators/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.nuukquant.com/indicators/en/" />
+  <link rel="icon" href="../assets/nuuk-mark.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/tokens.css?v=b041b796" />
+  <link rel="stylesheet" href="../css/base.css?v=b041b796" />
+  <link rel="stylesheet" href="../css/page.css?v=b041b796" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"NUUK indicator pack","url":"https://www.nuukquant.com/indicators/en/","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Product","name":"NUUK Momentum Divergence","description":"Marks where price and momentum disagree","brand":{"@type":"Brand","name":"NUUK Quant"},"offers":{"@type":"Offer","price":"199","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.nuukquant.com/indicators/en/#momentum-divergence"}}},{"@type":"ListItem","position":2,"item":{"@type":"Product","name":"NUUK Gold/Silver Ratio","description":"Measures the balance between gold and silver","brand":{"@type":"Brand","name":"NUUK Quant"},"offers":{"@type":"Offer","price":"179","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.nuukquant.com/indicators/en/#gold-silver-ratio"}}},{"@type":"ListItem","position":3,"item":{"@type":"Product","name":"NUUK Trend Matrix","description":"Puts the trend on four timeframes in one table","brand":{"@type":"Brand","name":"NUUK Quant"},"offers":{"@type":"Offer","price":"169","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.nuukquant.com/indicators/en/#trend-matrix"}}},{"@type":"ListItem","position":4,"item":{"@type":"Product","name":"NUUK Fib Ladder","description":"Draws the Fibonacci levels of the latest swing for you","brand":{"@type":"Brand","name":"NUUK Quant"},"offers":{"@type":"Offer","price":"149","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.nuukquant.com/indicators/en/#fib-ladder"}}},{"@type":"ListItem","position":5,"item":{"@type":"Product","name":"NUUK Correlation Panel","description":"Tracks how the chart moves with the dollar, yields and indices","brand":{"@type":"Brand","name":"NUUK Quant"},"offers":{"@type":"Offer","price":"139","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.nuukquant.com/indicators/en/#correlation-panel"}}},{"@type":"ListItem","position":6,"item":{"@type":"Product","name":"NUUK Volatility Trail","description":"Draws a volatility-based trailing line and works out the lot","brand":{"@type":"Brand","name":"NUUK Quant"},"offers":{"@type":"Offer","price":"119","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.nuukquant.com/indicators/en/#volatility-trail"}}},{"@type":"ListItem","position":7,"item":{"@type":"Product","name":"NUUK Gann Square of 9","description":"Brings Gann's Square of 9 levels onto the chart","brand":{"@type":"Brand","name":"NUUK Quant"},"offers":{"@type":"Offer","price":"109","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.nuukquant.com/indicators/en/#gann-square-of-9"}}},{"@type":"ListItem","position":8,"item":{"@type":"Product","name":"NUUK Session Levels","description":"Boxes the Asia, London and New York sessions","brand":{"@type":"Brand","name":"NUUK Quant"},"offers":{"@type":"Offer","price":"89","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.nuukquant.com/indicators/en/#session-levels"}}},{"@type":"ListItem","position":9,"item":{"@type":"Product","name":"NUUK ADR Projection","description":"Projects the average daily range from the open","brand":{"@type":"Brand","name":"NUUK Quant"},"offers":{"@type":"Offer","price":"79","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.nuukquant.com/indicators/en/#adr-projection"}}},{"@type":"ListItem","position":10,"item":{"@type":"Product","name":"NUUK Hourly Volatility Map","description":"Shows which hours of the day move the most","brand":{"@type":"Brand","name":"NUUK Quant"},"offers":{"@type":"Offer","price":"59","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.nuukquant.com/indicators/en/#hourly-volatility-map"}}}]}</script>
+</head>
+<body>
+  <a class="skip" href="#pack">Skip to content</a>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main menu">
+      <a class="nav-brand" href="#top" aria-label="NUUK indicators">
+        <img src="../assets/nuuk-wordmark.svg" alt="NUUK" width="78" height="18" />
+        <span class="nav-sub">indicators</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+        <span aria-hidden="true"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#pack">Pack</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#buying">Buying</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <p class="lang-switch"><span aria-current="page">EN</span><a href="../" hreflang="tr" lang="tr" aria-label="Türkçe">TR</a></p>
+      <a class="btn btn-primary btn-sm" href="#bundle">Get the pack</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="eyebrow">TradingView · Pine Script v6</p>
+        <h1 id="hero-title" class="hero-title">Add NUUK's<br /><em class="accent">own eye</em> to your chart.</h1>
+        <p class="hero-lead">We turned the ideas we use on the desk every day into ten indicators: divergence, the gold/silver ratio, multi-timeframe trend, Fibonacci, correlation, position sizing, Gann, sessions, daily range and hourly volatility. We wrote every one of them from scratch.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary btn-lg" href="#pack">See the pack</a>
+          <a class="btn btn-ghost btn-lg" href="#community">Read the free guide</a>
+        </div>
+        <p class="hero-meta">$59–$199 each · pack of 10 <b>$449</b> ($1,290 bought separately)</p>
+      </div>
+    </section>
+
+    <section class="section" id="pack" aria-labelledby="pack-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="pack-title" class="h-xl">The NUUK indicator pack</h2>
+          <p class="lead">Price follows the work inside each indicator. Every indicator gets a feature score: pulling data from other timeframes or symbols, a table, chart drawings, a detection engine, a calculator and alerts. The highest score is $199, and the rest step down evenly to $59.</p>
+        </div>
+        <div class="ind-grid">
+        <article class="ind" id="momentum-divergence">
+          <header class="ind-head">
+            <p class="ind-meta mono">01 · Separate pane · score 10</p>
+            <h3 class="ind-name">NUUK Momentum Divergence</h3>
+            <p class="ind-tag">Marks where price and momentum disagree</p>
+          </header>
+          <ul class="ind-list"><li>Catches regular and hidden divergences on RSI</li><li>Draws each divergence with a line and a label</li><li>Separate alerts for bullish and bearish divergence</li></ul>
+          <footer class="ind-foot">
+            <span class="ind-price mono">$199</span>
+            <a class="btn btn-ghost btn-sm" href="mailto:info@nuukquant.com?subject=NUUK%20Indicators%20%E2%80%93%20NUUK%20Momentum%20Divergence&amp;body=I'd%20like%20to%20buy%20NUUK%20Momentum%20Divergence%20(199%20USD).%0AMy%20TradingView%20username%3A%20">Buy</a>
+          </footer>
+        </article>
+        <article class="ind" id="gold-silver-ratio">
+          <header class="ind-head">
+            <p class="ind-meta mono">02 · Separate pane · score 9</p>
+            <h3 class="ind-name">NUUK Gold/Silver Ratio</h3>
+            <p class="ind-tag">Measures the balance between gold and silver</p>
+          </header>
+          <ul class="ind-list"><li>Computes the gold/silver ratio and its z-score</li><li>Shades the moments the ratio reaches an extreme</li><li>Shows ratio, z-score and percentile in a table</li></ul>
+          <footer class="ind-foot">
+            <span class="ind-price mono">$179</span>
+            <a class="btn btn-ghost btn-sm" href="mailto:info@nuukquant.com?subject=NUUK%20Indicators%20%E2%80%93%20NUUK%20Gold%2FSilver%20Ratio&amp;body=I'd%20like%20to%20buy%20NUUK%20Gold%2FSilver%20Ratio%20(179%20USD).%0AMy%20TradingView%20username%3A%20">Buy</a>
+          </footer>
+        </article>
+        <article class="ind" id="trend-matrix">
+          <header class="ind-head">
+            <p class="ind-meta mono">03 · On the chart · score 8</p>
+            <h3 class="ind-name">NUUK Trend Matrix</h3>
+            <p class="ind-tag">Puts the trend on four timeframes in one table</p>
+          </header>
+          <ul class="ind-list"><li>Reads EMA and SuperTrend direction on four timeframes</li><li>Never fills a timeframe below the chart with misleading data</li><li>Alerts when every timeframe points the same way</li></ul>
+          <footer class="ind-foot">
+            <span class="ind-price mono">$169</span>
+            <a class="btn btn-ghost btn-sm" href="mailto:info@nuukquant.com?subject=NUUK%20Indicators%20%E2%80%93%20NUUK%20Trend%20Matrix&amp;body=I'd%20like%20to%20buy%20NUUK%20Trend%20Matrix%20(169%20USD).%0AMy%20TradingView%20username%3A%20">Buy</a>
+          </footer>
+        </article>
+        <article class="ind" id="fib-ladder">
+          <header class="ind-head">
+            <p class="ind-meta mono">04 · On the chart · score 7</p>
+            <h3 class="ind-name">NUUK Fib Ladder</h3>
+            <p class="ind-tag">Draws the Fibonacci levels of the latest swing for you</p>
+          </header>
+          <ul class="ind-list"><li>Finds the latest confirmed swing high and low</li><li>Draws the 0 to 1.272 ladder with prices</li><li>Alerts when price enters zone A or zone B</li></ul>
+          <footer class="ind-foot">
+            <span class="ind-price mono">$149</span>
+            <a class="btn btn-ghost btn-sm" href="mailto:info@nuukquant.com?subject=NUUK%20Indicators%20%E2%80%93%20NUUK%20Fib%20Ladder&amp;body=I'd%20like%20to%20buy%20NUUK%20Fib%20Ladder%20(149%20USD).%0AMy%20TradingView%20username%3A%20">Buy</a>
+          </footer>
+        </article>
+        <article class="ind" id="correlation-panel">
+          <header class="ind-head">
+            <p class="ind-meta mono">05 · Separate pane · score 7</p>
+            <h3 class="ind-name">NUUK Correlation Panel</h3>
+            <p class="ind-tag">Tracks how the chart moves with the dollar, yields and indices</p>
+          </header>
+          <ul class="ind-list"><li>Computes rolling correlation against four instruments</li><li>Comes set up with DXY, US 10-year yield, silver and the S&amp;P 500</li><li>Alerts when a correlation flips sign</li></ul>
+          <footer class="ind-foot">
+            <span class="ind-price mono">$139</span>
+            <a class="btn btn-ghost btn-sm" href="mailto:info@nuukquant.com?subject=NUUK%20Indicators%20%E2%80%93%20NUUK%20Correlation%20Panel&amp;body=I'd%20like%20to%20buy%20NUUK%20Correlation%20Panel%20(139%20USD).%0AMy%20TradingView%20username%3A%20">Buy</a>
+          </footer>
+        </article>
+        <article class="ind" id="volatility-trail">
+          <header class="ind-head">
+            <p class="ind-meta mono">06 · On the chart · score 6</p>
+            <h3 class="ind-name">NUUK Volatility Trail</h3>
+            <p class="ind-tag">Draws a volatility-based trailing line and works out the lot</p>
+          </header>
+          <ul class="ind-list"><li>Draws an ATR-based step line that flips with price</li><li>Works out lot size from balance, risk percentage and contract size</li><li>Converts to your account currency and rounds the lot down to 0.01</li></ul>
+          <footer class="ind-foot">
+            <span class="ind-price mono">$119</span>
+            <a class="btn btn-ghost btn-sm" href="mailto:info@nuukquant.com?subject=NUUK%20Indicators%20%E2%80%93%20NUUK%20Volatility%20Trail&amp;body=I'd%20like%20to%20buy%20NUUK%20Volatility%20Trail%20(119%20USD).%0AMy%20TradingView%20username%3A%20">Buy</a>
+          </footer>
+        </article>
+        <article class="ind" id="gann-square-of-9">
+          <header class="ind-head">
+            <p class="ind-meta mono">07 · On the chart · score 6</p>
+            <h3 class="ind-name">NUUK Gann Square of 9</h3>
+            <p class="ind-tag">Brings Gann's Square of 9 levels onto the chart</p>
+          </header>
+          <ul class="ind-list"><li>Computes the 45°, 90°, 180° and 360° levels</li><li>Anchor on a pivot, the daily open or a price of your own</li><li>Switches to pip scale on low-priced pairs</li></ul>
+          <footer class="ind-foot">
+            <span class="ind-price mono">$109</span>
+            <a class="btn btn-ghost btn-sm" href="mailto:info@nuukquant.com?subject=NUUK%20Indicators%20%E2%80%93%20NUUK%20Gann%20Square%20of%209&amp;body=I'd%20like%20to%20buy%20NUUK%20Gann%20Square%20of%209%20(109%20USD).%0AMy%20TradingView%20username%3A%20">Buy</a>
+          </footer>
+        </article>
+        <article class="ind" id="session-levels">
+          <header class="ind-head">
+            <p class="ind-meta mono">08 · On the chart · score 5</p>
+            <h3 class="ind-name">NUUK Session Levels</h3>
+            <p class="ind-tag">Boxes the Asia, London and New York sessions</p>
+          </header>
+          <ul class="ind-list"><li>Shows each session's high and low as a box</li><li>Draws the previous day's high, low and close</li><li>Handles daylight saving time changes by itself</li></ul>
+          <footer class="ind-foot">
+            <span class="ind-price mono">$89</span>
+            <a class="btn btn-ghost btn-sm" href="mailto:info@nuukquant.com?subject=NUUK%20Indicators%20%E2%80%93%20NUUK%20Session%20Levels&amp;body=I'd%20like%20to%20buy%20NUUK%20Session%20Levels%20(89%20USD).%0AMy%20TradingView%20username%3A%20">Buy</a>
+          </footer>
+        </article>
+        <article class="ind" id="adr-projection">
+          <header class="ind-head">
+            <p class="ind-meta mono">09 · On the chart · score 5</p>
+            <h3 class="ind-name">NUUK ADR Projection</h3>
+            <p class="ind-tag">Projects the average daily range from the open</p>
+          </header>
+          <ul class="ind-list"><li>Computes the average daily range over recent days</li><li>Draws projected high and low lines from today's open</li><li>Shows how much of the daily range is already used</li></ul>
+          <footer class="ind-foot">
+            <span class="ind-price mono">$79</span>
+            <a class="btn btn-ghost btn-sm" href="mailto:info@nuukquant.com?subject=NUUK%20Indicators%20%E2%80%93%20NUUK%20ADR%20Projection&amp;body=I'd%20like%20to%20buy%20NUUK%20ADR%20Projection%20(79%20USD).%0AMy%20TradingView%20username%3A%20">Buy</a>
+          </footer>
+        </article>
+        <article class="ind" id="hourly-volatility-map">
+          <header class="ind-head">
+            <p class="ind-meta mono">10 · Separate pane · score 4</p>
+            <h3 class="ind-name">NUUK Hourly Volatility Map</h3>
+            <p class="ind-tag">Shows which hours of the day move the most</p>
+          </header>
+          <ul class="ind-list"><li>Computes the average true range for every hour</li><li>Highlights the three most active hours in a table</li><li>Runs on charts of 60 minutes or less, in the time zone you pick</li></ul>
+          <footer class="ind-foot">
+            <span class="ind-price mono">$59</span>
+            <a class="btn btn-ghost btn-sm" href="mailto:info@nuukquant.com?subject=NUUK%20Indicators%20%E2%80%93%20NUUK%20Hourly%20Volatility%20Map&amp;body=I'd%20like%20to%20buy%20NUUK%20Hourly%20Volatility%20Map%20(59%20USD).%0AMy%20TradingView%20username%3A%20">Buy</a>
+          </footer>
+        </article>
+        </div>
+        <article class="bundle" id="bundle">
+          <div>
+            <h3 class="h-md">Pack of 10</h3>
+            <p>All ten indicators in one go.</p>
+          </div>
+          <div class="bundle-price">
+            <span class="price-was mono"><s>$1,290</s> bought separately</span>
+            <span class="ind-price big mono">$449</span>
+            <a class="btn btn-primary btn-lg" href="mailto:info@nuukquant.com?subject=NUUK%20Indicators%20%E2%80%93%20pack%20of%2010&amp;body=I'd%20like%20to%20buy%20the%20NUUK%20pack%20of%2010%20indicators%20(449%20USD).%0AMy%20TradingView%20username%3A%20">Get the pack</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section paper" id="community" aria-labelledby="comm-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="comm-title" class="h-xl">Community favourites</h2>
+          <p class="lead">Ten of the most liked free indicators on TradingView. They belong to their authors and are free on TradingView; we only summarise what they do. Like counts were taken from each indicator's own page on November 30, 2026.</p>
+        </div>
+        <ol class="comm-list">
+        <li class="comm">
+          <span class="comm-rank mono">01</span>
+          <div class="comm-body">
+            <h3 class="comm-title">Smart Money Concepts (SMC) [LuxAlgo]</h3>
+            <p class="comm-by">by <b>LuxAlgo</b> · <span class="mono">186,001</span> likes</p>
+            <p class="comm-sum">Marks market structure breaks, order blocks, fair value gaps and equal highs/lows on the chart in one tool.</p>
+          </div>
+          <a class="comm-link" href="https://www.tradingview.com/script/CnB3fSph-Smart-Money-Concepts-SMC-LuxAlgo/" target="_blank" rel="noopener noreferrer nofollow">Open on TradingView <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="comm">
+          <span class="comm-rank mono">02</span>
+          <div class="comm-body">
+            <h3 class="comm-title">Squeeze Momentum Indicator [LazyBear]</h3>
+            <p class="comm-by">by <b>LazyBear</b> · <span class="mono">118,906</span> likes</p>
+            <p class="comm-sum">Flags when Bollinger Bands contract inside the Keltner Channel and plots a momentum histogram to show which way the breakout is leaning.</p>
+          </div>
+          <a class="comm-link" href="https://www.tradingview.com/script/nqQ1DT5a-Squeeze-Momentum-Indicator-LazyBear/" target="_blank" rel="noopener noreferrer nofollow">Open on TradingView <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="comm">
+          <span class="comm-rank mono">03</span>
+          <div class="comm-body">
+            <h3 class="comm-title">SuperTrend</h3>
+            <p class="comm-by">by <b>KivancOzbilgic</b> · <span class="mono">86,716</span> likes</p>
+            <p class="comm-sum">Draws an ATR-based trailing line that flips sides when the trend changes and gives buy/sell signals on the flip.</p>
+          </div>
+          <a class="comm-link" href="https://www.tradingview.com/script/r6dAP7yi/" target="_blank" rel="noopener noreferrer nofollow">Open on TradingView <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="comm">
+          <span class="comm-rank mono">04</span>
+          <div class="comm-body">
+            <h3 class="comm-title">Support and Resistance Levels with Breaks [LuxAlgo]</h3>
+            <p class="comm-by">by <b>LuxAlgo</b> · <span class="mono">68,738</span> likes</p>
+            <p class="comm-sum">Plots support and resistance from pivot points and labels breaks of those levels, using volume to filter them.</p>
+          </div>
+          <a class="comm-link" href="https://www.tradingview.com/script/JDFoWQbL-Support-and-Resistance-Levels-with-Breaks-LuxAlgo/" target="_blank" rel="noopener noreferrer nofollow">Open on TradingView <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="comm">
+          <span class="comm-rank mono">05</span>
+          <div class="comm-body">
+            <h3 class="comm-title">CM_Williams_Vix_Fix  Finds Market Bottoms</h3>
+            <p class="comm-by">by <b>ChrisMoody</b> · <span class="mono">66,459</span> likes</p>
+            <p class="comm-sum">Recreates Larry Williams' VIX Fix for any symbol and highlights volatility spikes that often come near market bottoms.</p>
+          </div>
+          <a class="comm-link" href="https://www.tradingview.com/script/og7JPrRA-CM-Williams-Vix-Fix-Finds-Market-Bottoms/" target="_blank" rel="noopener noreferrer nofollow">Open on TradingView <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="comm">
+          <span class="comm-rank mono">06</span>
+          <div class="comm-body">
+            <h3 class="comm-title">UT Bot Alerts</h3>
+            <p class="comm-by">by <b>QuantNomad</b> · <span class="mono">63,359</span> likes</p>
+            <p class="comm-sum">Uses an ATR trailing stop to print buy and sell signals and lets you set alerts on them.</p>
+          </div>
+          <a class="comm-link" href="https://www.tradingview.com/script/n8ss8BID-UT-Bot-Alerts/" target="_blank" rel="noopener noreferrer nofollow">Open on TradingView <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="comm">
+          <span class="comm-rank mono">07</span>
+          <div class="comm-body">
+            <h3 class="comm-title">Indicator: WaveTrend Oscillator [WT]</h3>
+            <p class="comm-by">by <b>LazyBear</b> · <span class="mono">61,823</span> likes</p>
+            <p class="comm-sum">Plots two wave lines with overbought and oversold zones; their crossovers in those zones point to possible turns.</p>
+          </div>
+          <a class="comm-link" href="https://www.tradingview.com/script/2KE8wTuF-Indicator-WaveTrend-Oscillator-WT/" target="_blank" rel="noopener noreferrer nofollow">Open on TradingView <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="comm">
+          <span class="comm-rank mono">08</span>
+          <div class="comm-body">
+            <h3 class="comm-title">Trendlines with Breaks [LuxAlgo]</h3>
+            <p class="comm-by">by <b>LuxAlgo</b> · <span class="mono">54,817</span> likes</p>
+            <p class="comm-sum">Draws trendlines from pivot points automatically and marks the bar where price breaks through them.</p>
+          </div>
+          <a class="comm-link" href="https://www.tradingview.com/script/IYL88A1N-Trendlines-with-Breaks-LuxAlgo/" target="_blank" rel="noopener noreferrer nofollow">Open on TradingView <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="comm">
+          <span class="comm-rank mono">09</span>
+          <div class="comm-body">
+            <h3 class="comm-title">Support Resistance Channels</h3>
+            <p class="comm-by">by <b>LonesomeTheBlue</b> · <span class="mono">49,349</span> likes</p>
+            <p class="comm-sum">Groups nearby pivot points into support and resistance channels and ranks them by how often price touched them.</p>
+          </div>
+          <a class="comm-link" href="https://www.tradingview.com/script/Ej53t8Wv-Support-Resistance-Channels/" target="_blank" rel="noopener noreferrer nofollow">Open on TradingView <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="comm">
+          <span class="comm-rank mono">10</span>
+          <div class="comm-body">
+            <h3 class="comm-title">Liquidity Swings [LuxAlgo]</h3>
+            <p class="comm-by">by <b>LuxAlgo</b> · <span class="mono">42,760</span> likes</p>
+            <p class="comm-sum">Marks swing highs and lows as liquidity zones, counts how often price revisits them and shows when they break.</p>
+          </div>
+          <a class="comm-link" href="https://www.tradingview.com/script/1S2VOnJP-Liquidity-Swings-LuxAlgo/" target="_blank" rel="noopener noreferrer nofollow">Open on TradingView <span aria-hidden="true">↗</span></a>
+        </li>
+        </ol>
+        <p class="note">TradingView does not publish an official all-time "most liked" list. We checked the pages of 25 long-standing favourites one by one and ranked them by likes.</p>
+      </div>
+    </section>
+
+    <section class="section" id="buying" aria-labelledby="buy-title">
+      <div class="container narrow">
+        <h2 id="buy-title" class="h-xl">Buying and delivery</h2>
+        <ol class="steps">
+          <li><span class="mono">1</span><div><h3>Send an e-mail</h3><p>Press the button under the indicator, or write to <b>info@nuukquant.com</b> with the indicator's name and your TradingView username.</p></div></li>
+          <li><span class="mono">2</span><div><h3>Pay</h3><p>We e-mail you the USDT (TRC20) wallet address and the amount. Crypto payments cannot be reversed, so check the address and network before you send.</p></div></li>
+          <li><span class="mono">3</span><div><h3>Get the indicator</h3><p>Once the payment shows on-chain, we e-mail you the .pine source file with a setup note. Paste it into the Pine Editor on TradingView and add it to your chart.</p></div></li>
+        </ol>
+        <p class="email-row"><span class="mono">info@nuukquant.com</span> <button class="btn btn-ghost btn-sm" type="button" data-copy="info@nuukquant.com" data-copied="Copied">Copy address</button></p>
+        <div class="terms">
+          <div><h3>Licence</h3><p>Indicators come with their source code and are for a single user; republishing, sharing or reselling the code breaks the licence. Because we hand over the source, we cannot block this technically; the licence applies as a contract.</p></div>
+          <div><h3>Refunds</h3><p>Indicators are digital content delivered straight away by e-mail. By paying, you ask us to start delivery at once and accept that your right to withdraw ends on delivery. If the file doesn't reach you or doesn't compile on TradingView, write to us and we'll fix it or refund you.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section paper" id="faq" aria-labelledby="faq-title">
+      <div class="container narrow">
+        <h2 id="faq-title" class="h-xl">Frequently asked questions</h2>
+        <div class="faq">
+          <details><summary>Are these buy/sell signals?</summary><p>No. They are tools that help you read the chart; they don't tell you when to trade and don't promise profit. The decision and the risk stay with you.</p></details>
+          <details><summary>Which TradingView plan do I need?</summary><p>They work on the free plan too. Your plan's per-chart indicator limit applies.</p></details>
+          <details><summary>Do divergence and pivot marks repaint?</summary><p>Pivot-based indicators (divergence, Fibonacci) confirm a high or low only after a set number of bars close to its right. The mark lands on the pivot bar a few bars late, and the alert comes with the same delay.</p></details>
+          <details><summary>Is there an MT4 or MT5 version?</summary><p>TradingView only for now (Pine Script v6). Write to us if you need MT4/MT5.</p></details>
+          <details><summary>Are the community indicators yours?</summary><p>No. They belong to their authors and are free on TradingView. We haven't copied their code; we only link to the original pages.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <img src="../assets/nuuk-wordmark.svg" alt="NUUK" width="78" height="18" />
+      <p class="risk"><b>Risk warning:</b> The indicators on this page are chart analysis tools; they are not investment advice, a signal service or portfolio management. Leveraged products (forex, CFDs) carry a high level of risk and can lose you more than you deposit. Past price behaviour is not a guide to future results.</p>
+      <ul class="footer-links">
+        <li><a href="https://www.nuukquant.com/en/legal/risk-disclosure/">Risk disclosure</a></li>
+        <li><a href="https://www.nuukquant.com/en/legal/terms/">Terms of use</a></li>
+        <li><a href="https://www.nuukquant.com/en/legal/privacy/">Privacy policy</a></li>
+        <li><a href="https://www.nuukquant.com/en/">nuukquant.com</a></li>
+      </ul>
+      <p class="copy">© 2026 NUUK Quant · <a href="mailto:info@nuukquant.com">info@nuukquant.com</a></p>
+    </div>
+  </footer>
+  <script src="../js/main.js?v=b041b796" defer></script>
+</body>
+</html>

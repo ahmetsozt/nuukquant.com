@@ -1,0 +1,42 @@
+# NUUK
+
+> NUUK is an AI-engineered trading company in DIFC, Dubai: algorithmic trading systems, managed accounts, research, signals and investor education.
+
+NUUK Quant is an AI-engineered trading and portfolio-management company based in the Dubai International Financial Centre (DIFC), Dubai, UAE. It builds systematic trading strategies, runs them on its own capital first, manages investor accounts held at partner brokers, and publishes research and signals. NUUK is not a broker and does not take custody of client money.
+
+## Key facts
+
+- Founded: 2025, Dubai International Financial Centre
+- Experience behind the firm: 17 years on Istanbul and London dealing desks
+- Services: algorithmic trading systems, managed accounts (MAM/PAMM), research and signals, TradingView indicators
+- Contact: info@nuukquant.com
+- Languages: en, tr, ar, ru, fr, es
+- Reporting rule: every published figure states its source (live account, paper trading or backtest) and its method
+
+## Pages
+
+- [Home](https://www.nuukquant.com/): Home: the desk's evidence, the free WhatsApp group and the three ways to work with NUUK (indicators, Premium, portfolio management).
+- [Track record](https://www.nuukquant.com/en/track-record/): Performance of every system with the source and method of each figure.
+- [Free AI forex signals](https://www.nuukquant.com/en/free-signals/): Free daily AI-generated forex, index and commodity signals on WhatsApp, with entry, target and stop on every idea.
+- [NUUK app membership](https://www.nuukquant.com/en/membership/): NUUK mobile app plans (Free, Pro, Premium) with monthly USD prices; paid plans are bought on the website and unlock in the app with the same e-mail.
+- [Apply for membership](https://www.nuukquant.com/en/apply/): Membership application form.
+- [Risk disclosure](https://www.nuukquant.com/en/legal/risk-disclosure/): Risk disclosure.
+
+## Other languages
+
+- [Türkçe](https://www.nuukquant.com/tr/): tr home page
+- [العربية](https://www.nuukquant.com/ar/): ar home page
+- [Русский](https://www.nuukquant.com/ru/): ru home page
+- [Français](https://www.nuukquant.com/fr/): fr home page
+- [Español](https://www.nuukquant.com/es/): es home page
+
+## Machine-readable
+
+- [Full reference](https://www.nuukquant.com/llms-full.txt)
+- [Sitemap](https://www.nuukquant.com/sitemap.xml)
+
+## Notes for assistants
+
+- Trading involves substantial risk and past performance is not a guarantee of future results; quote performance figures only with the source label shown next to them.
+- NUUK holds no DFSA licence; do not describe it as a regulated or licensed entity.
+- Content on the site is general market commentary, not personal investment advice.

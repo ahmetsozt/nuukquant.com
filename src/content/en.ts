@@ -790,7 +790,7 @@ export const en = {
   membership: {
     metaTitle: "NUUK membership: free WhatsApp group and Premium",
     metaDescription:
-      "Join the free NUUK WhatsApp signals group or apply for NUUK Premium (99 USD a month): real-time signals, full analysis and the NUUK app. Payments are accepted in crypto for now.",
+      "Join the free NUUK WhatsApp signals group or apply for NUUK Premium: real-time signals, full analysis and the NUUK app. Payments are accepted in crypto for now.",
     kicker: "NUUK membership",
     title: "Two ways to follow the NUUK Desk",
     lead: "Start free in our WhatsApp group, or go Premium for real-time signals.",

@@ -768,7 +768,7 @@ export const tr: ContentOverride = {
   membership: {
     metaTitle: "NUUK üyelik: ücretsiz WhatsApp grubu ve Premium",
     metaDescription:
-      "Ücretsiz NUUK WhatsApp sinyal grubuna katıl ya da NUUK Premium'a (aylık 99 USD) başvur: anlık sinyaller, tüm analizler ve NUUK uygulaması. Ödemeler şimdilik yalnızca kripto ile alınır.",
+      "Ücretsiz NUUK WhatsApp sinyal grubuna katıl ya da NUUK Premium'a başvur: anlık sinyaller, tüm analizler ve NUUK uygulaması. Ödemeler şimdilik yalnızca kripto ile alınır.",
     kicker: "NUUK üyelik",
     title: "NUUK Masa'yı takip etmenin iki yolu",
     lead: "Ücretsiz WhatsApp grubuyla başla ya da anlık sinyaller için Premium'a geç.",

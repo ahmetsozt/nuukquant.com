@@ -5,6 +5,9 @@ import { portalConfigured, supabase } from "@/lib/supabase";
 import type { SiteContent } from "@/content/en";
 import { Notice, btn, btnOutline, field, label } from "@/components/portal/ui";
 
+// The Signals plan left with the /signals/ page (2026-11-30); its row may still be active in Supabase.
+const RETIRED_PLANS = new Set(["signals"]);
+
 type Plan = { slug: string; name: string; price: number; currency: string; interval: string; checkout_url: string | null };
 
 declare global {
@@ -30,7 +33,7 @@ export default function ApplyForm({ c, locale }: { c: SiteContent; locale: strin
       .select("slug,name,price,currency,interval,checkout_url")
       .eq("active", true)
       .order("sort")
-      .then(({ data }) => data && setPlans(data as Plan[]));
+      .then(({ data }) => data && setPlans((data as Plan[]).filter((p) => !RETIRED_PLANS.has(p.slug))));
   }, []);
 
   async function submit(e: FormEvent<HTMLFormElement>) {
@@ -92,7 +95,7 @@ export default function ApplyForm({ c, locale }: { c: SiteContent; locale: strin
 
   const planOptions = plans.length
     ? plans.map((p) => ({ slug: p.slug, label: `${p.name} · ${new Intl.NumberFormat(undefined, { style: "currency", currency: p.currency, maximumFractionDigits: 0 }).format(p.price)} / ${p.interval}` }))
-    : c.signals.plans.map((p) => ({ slug: p.slug, label: `${p.name} · ${p.price} ${p.period}` }));
+    : c.signals.plans.filter((p) => !RETIRED_PLANS.has(p.slug)).map((p) => ({ slug: p.slug, label: `${p.name} · ${p.price} ${p.period}` }));
 
   return (
     <form onSubmit={submit} noValidate className="grid gap-4 rounded-card bg-white p-6 shadow-card sm:grid-cols-2 lg:p-10">

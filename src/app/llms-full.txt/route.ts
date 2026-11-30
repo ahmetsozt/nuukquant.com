@@ -56,7 +56,7 @@ export function GET() {
     "",
     "## Plans and prices",
     "",
-    ...en.signals.plans.map((p) => `- ${clean(p.name)}: ${clean(p.price)} ${clean(p.period)} — ${p.features.map(clean).join("; ")}`),
+    ...en.signals.plans.filter((p) => p.slug !== "signals").map((p) => `- ${clean(p.name)}: ${clean(p.price)} ${clean(p.period)} — ${p.features.map(clean).join("; ")}`),
     "",
     "## Frequently asked",
     "",

@@ -83,6 +83,23 @@ export const metadata: Metadata = {
   },
 };
 
+// GitHub Pages cannot send headers, so the CSP rides in a meta tag. It cannot set frame-ancestors;
+// 'unsafe-inline' is needed for Next's inline flight data and the tracker snippets.
+// It still keeps scripts to these origins and limits where a stolen portal session could be sent.
+const SUPABASE = "clwsbcpktizyxavyuoxp.supabase.co";
+const CSP = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net https://assets.apollo.io https://counterscale.ph-yi-g.workers.dev https://s3.tradingview.com",
+  `connect-src 'self' https://${SUPABASE} wss://${SUPABASE} https://hub.nuukquant.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://www.facebook.com https://*.apollo.io https://aplo-evnt.com https://counterscale.ph-yi-g.workers.dev`,
+  "img-src 'self' data: blob: https:",
+  "style-src 'self' 'unsafe-inline'",
+  "font-src 'self' data:",
+  "frame-src https://*.tradingview.com https://*.tradingview-widget.com https://www.facebook.com",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+].join("; ");
+
 export const viewport = {
   themeColor: "#0a0a0a",
   colorScheme: "light dark" as const,
@@ -93,6 +110,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     // scripts/set-html-lang.mjs rewrites lang/dir in the exported HTML, so it differs from this "en".
     <html lang="en" className={`${manrope.variable} ${arabic.variable}`} suppressHydrationWarning>
+      <head>
+        <meta httpEquiv="Content-Security-Policy" content={CSP} />
+      </head>
       <body>
         {children}
         <Reveal />

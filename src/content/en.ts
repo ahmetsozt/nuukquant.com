@@ -169,6 +169,7 @@ export const en = {
     { label: "Indicators", href: "https://www.nuukquant.com/indicators/en/", items: [] },
     { label: "Premium", href: "/membership/", items: [] },
     { label: "Questions", href: "/#s4", items: [] },
+    { label: "NUUK AI", href: "https://www.nuukquant.com/ai/", items: [] },
   ] as NavGroup[],
   legalLinks: [
     { label: "Risk disclosure", href: "/legal/risk-disclosure/" },

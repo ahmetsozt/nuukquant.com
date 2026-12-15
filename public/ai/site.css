@@ -76,7 +76,7 @@ p { color: var(--color-ink-2); }
 /* film */
 .film { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--space-2xl); align-items: start; }
 .film .frame { border-radius: var(--radius-card); border: var(--rule-hair) solid var(--color-rule); background: var(--color-black); }
-.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: var(--radius-card); background: var(--color-black); }
+.film img, .film video { display: block; width: 100%; height: auto; border-radius: var(--radius-card); background: var(--color-black); }
 .film .text { display: grid; gap: var(--space-lg); }
 .timeline { list-style: none; margin: 0; padding: 0; display: grid; border-bottom: var(--rule-hair) solid var(--color-rule); }
 .timeline li { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: var(--space-md); padding-block: var(--space-md); border-top: var(--rule-hair) solid var(--color-rule); color: var(--color-ink-2); font-size: var(--text-sm); }

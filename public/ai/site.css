@@ -238,3 +238,8 @@ p { color: var(--color-ink-2); }
   .cal li { min-height: 56px; padding: 4px; }
   .cal li.on small { display: none; }
 }
+
+/* gold: product summary under the hero */
+.kicker { font-size: var(--text-sm); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-text); }
+#gold .two { align-items: start; margin-bottom: 0; }
+#gold .head, #gold .text { display: grid; gap: var(--space-md); }

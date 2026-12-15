@@ -1,10 +1,12 @@
 import Button from "@/components/ui/Button";
 import SectionHead from "@/components/ui/SectionHead";
-import EventCard from "@/components/home/EventCard";
+import EventCard, { upcomingEvents } from "@/components/home/EventCard";
 import type { SiteContent } from "@/content/en";
 
 export default function EducationPreview({ c }: { c: SiteContent }) {
   const e = c.home.education;
+  const next = upcomingEvents(c.education.events)[0];
+  if (!next) return null;
   return (
     <section className="section-pad bg-fog" aria-labelledby="education-heading">
       <div className="container-x">
@@ -15,9 +17,7 @@ export default function EducationPreview({ c }: { c: SiteContent }) {
           </Button>
         </div>
         <div className="mt-10 space-y-4">
-          {c.education.events.slice(0, 1).map((ev, i) => (
-            <EventCard key={i} e={ev} c={c} />
-          ))}
+          <EventCard e={next} c={c} />
         </div>
       </div>
     </section>

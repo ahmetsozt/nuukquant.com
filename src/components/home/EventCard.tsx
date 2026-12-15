@@ -5,6 +5,12 @@ import type { SiteContent } from "@/content/en";
 
 type Event = SiteContent["education"]["events"][number];
 
+/** Sessions dated today or later at build time; the site is rebuilt daily, so past ones drop off. */
+export const upcomingEvents = (events: Event[]) => {
+  const today = new Date().toISOString().slice(0, 10);
+  return events.filter((e) => e.date >= today);
+};
+
 export default function EventCard({ e, c }: { e: Event; c: SiteContent }) {
   const L = c.education.eventLabels;
   return (

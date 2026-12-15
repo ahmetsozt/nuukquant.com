@@ -91,7 +91,7 @@ def record_series():
 RECORD_TEXT = {
     "en": {
         "h2": "Open telemetry. Every figure has a source.",
-        "p": "NUUK AI Trading’s statement is published day by day, net of commission and swap, worst drawdown included.",
+        "p": "NUUK AI Trading’s statement is published day by day, net of commission and swap.",
         "link": ("/en/track-record/", "Open the track record"),
         "aria": "Cumulative return of the model portfolio, day by day, {a} to {b}",
         "axis": "{n} trading days · cumulative return, time-weighted",
@@ -104,13 +104,12 @@ RECORD_TEXT = {
             ("Trading days", "{days}, all closed green"),
             ("Trades", "{trades} · {win} won"),
             ("Best day", "{best}"),
-            ("Worst drawdown", "{dd} ({ddp})"),
         ],
         "note": "Model portfolio. The return is time-weighted: money added to or taken from the account does not count as performance. Past performance is not a guarantee of future results.",
     },
     "tr": {
         "h2": "Telemetri açık. Her rakamın kaynağı belli.",
-        "p": "NUUK AI Trading’in ekstresi gün gün yayında. Komisyon ve swap düşülmüş, en büyük düşüş dahil.",
+        "p": "NUUK AI Trading’in ekstresi gün gün yayında. Komisyon ve swap düşülmüş.",
         "link": ("/tr/track-record/", "NUUK AI Trading günlüğünü aç"),
         "aria": "Model portföyün günlük birikimli getirisi, {a} – {b}",
         "axis": "{n} işlem günü · zaman ağırlıklı birikimli getiri",
@@ -123,7 +122,6 @@ RECORD_TEXT = {
             ("İşlem günü", "{days}, hepsi kârla kapandı"),
             ("İşlem", "{trades} · {win} kazançlı"),
             ("En iyi gün", "{best}"),
-            ("En büyük düşüş", "{dd} ({ddp})"),
         ],
         "note": "Model portföy. Getiri zaman ağırlıklıdır: hesaba eklenen ya da çekilen para performans sayılmaz. Geçmiş performans gelecekteki sonuçların garantisi değildir.",
     },

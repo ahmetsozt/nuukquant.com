@@ -1,5 +1,4 @@
 import type { ContentOverride } from "@/i18n";
-import { logSince, prices, signalLog } from "@/data/facts";
 
 /**
  * Spanish (neutral international) overrides. Deep-merged onto src/content/en.ts:
@@ -27,17 +26,17 @@ export const es: ContentOverride = {
     },
     investorLogin: "Acceso inversores",
     pnl: {
-      "kicker": "Mesa propia",
+      "kicker": "NUUK AI Trading",
       "today": "Cierre de hoy",
       "trades": "operaciones",
       "winRate": "tasa de acierto",
       "updated": "Actualizado",
-      "source": "Cuenta propia de NUUK, extracto diario de MT5, neto de comisión y swap. Solo ilustra la mesa; no es un resultado de cuenta gestionada."
+      "source": "Cuenta propia de NUUK, extracto diario de MT5, neto de comisión y swap. Solo ilustra NUUK AI Trading; no es un resultado de cuenta gestionada."
     },
     contactToOpen: "Abra su cuenta con nosotros",
     scrollDown: "Desplazarse hacia abajo",
     contact: "Contacto",
-    getStarted: "Únete a Premium",
+    getStarted: "Únete a nuestro grupo de WhatsApp",
     contactUs: "Contacto",
     learnMore: "Más información",
     language: "Idioma",
@@ -74,7 +73,7 @@ export const es: ContentOverride = {
       post: "Nada de lo publicado en este sitio constituye asesoramiento de inversión personalizado.",
     },
   },
-  nav: [{ label: "Señales gratuitas" }, { label: "Indicadores" }, { label: "Premium" }, { label: "Preguntas" }],
+  nav: [{ label: "Indicadores" }, { label: "Preguntas" }],
   legalLinks: [
     { label: "Advertencia de riesgo" },
     { label: "Privacidad" },
@@ -89,11 +88,11 @@ export const es: ContentOverride = {
       title: "Sistemas de trading con IA, probados primero con capital propio",
       lead:
         "También gestionamos cuentas de inversores y les enseñamos a operar por sí mismos.",
-      primary: { label: "Unirse al grupo de WhatsApp" },
+      primary: { label: "Únase a nuestro grupo de WhatsApp" },
       secondary: { label: "Reservar una llamada" },
       trustLine: ["Capital propio en cada sistema", "Con sede en el DIFC, Dubái"],
       trust: [
-        { label: "años de experiencia en mesas de negociación entre Estambul y Londres detrás de la firma" },
+        { label: "años de experiencia en operaciones entre Estambul y Londres detrás de la firma" },
         {"label": "variantes de estrategia sometidas a backtest desde 2026; uno en producción, uno en pruebas y uno en desarrollo, documentadas en la página de trading con IA"},
         { label: "inversores formados en webinars y seminarios" },
       ],
@@ -102,7 +101,7 @@ export const es: ContentOverride = {
     markets: {
       "kicker": "Precios en vivo",
       "title": "Los mercados, ahora mismo",
-      "lead": "Cotizaciones en directo desde TradingView: forex, materias primas, índices, cripto y las acciones que sigue la mesa. Haga clic en una fila para abrir el gráfico.",
+      "lead": "Cotizaciones en directo desde TradingView: forex, materias primas, índices, cripto y las acciones que sigue NUUK AI Trading. Haga clic en una fila para abrir el gráfico.",
       "tabs": [
         "Forex",
         "Materias primas",
@@ -162,7 +161,7 @@ export const es: ContentOverride = {
         "note": "El oro sostuvo la zona de demanda 4.380–4.400 tras un dato de empleo fuerte, mientras los rendimientos reales no marcaron un nuevo máximo. Compra por encima de 4.392 con el stop bajo la zona en 4.368; objetivo 4.464 en el máximo previo. Riesgo del 0,5% del capital; se reduce la posición a la mitad si el IPC de EE. UU. sale por encima del 3,4%.",
         "date": "8 sep 2026 · ejemplo ilustrativo"
       },
-      cta: { label: "Ver planes" },
+      cta: { label: "Únase a nuestro grupo de WhatsApp" },
     },
     education: {
       kicker: "Formación",
@@ -175,10 +174,10 @@ export const es: ContentOverride = {
 
   about: {
     "metaTitle": "Sobre NUUK",
-    "metaDescription": "NUUK es una empresa de trading basada en IA y gestión de carteras fundada en el DIFC de Dubái en 2025, construida sobre diecisiete años de experiencia en mesas de negociación de Estambul y Londres.",
+    "metaDescription": "NUUK es una empresa de trading basada en IA y gestión de carteras fundada en el DIFC de Dubái en 2025, construida sobre diecisiete años de experiencia en operaciones en Estambul y Londres.",
     "kicker": "Sobre NUUK",
-    "title": "Diecisiete años en la mesa. Una empresa creada para demostrarlo.",
-    "lead": "NUUK se fundó en el Dubai International Financial Centre en 2025 sobre diecisiete años de experiencia en mesas de negociación: desde una sala de intermediación de FX en Londres en 2009, pasando por las mesas institucionales de Estambul, hasta un negocio de introductor con más de 700 clientes. Esa experiencia se convirtió en una sola convicción: los mercados premian la disciplina, no la opinión. NUUK la traduce en estrategias sistemáticas, las opera primero con su propio capital y comparte el método a través de cuentas gestionadas, investigación y formación.",
+    "title": "Diecisiete años en los mercados. Una empresa creada para demostrarlo.",
+    "lead": "NUUK se fundó en el Dubai International Financial Centre en 2025 sobre diecisiete años de experiencia en operaciones: desde una sala de intermediación de FX en Londres en 2009, pasando por los equipos de operaciones institucionales de Estambul, hasta un negocio de introductor con más de 700 clientes. Esa experiencia se convirtió en una sola convicción: los mercados premian la disciplina, no la opinión. NUUK la traduce en estrategias sistemáticas, las opera primero con su propio capital y comparte el método a través de cuentas gestionadas, investigación y formación.",
     "facts": [
       {
         "value": "2025",
@@ -186,7 +185,7 @@ export const es: ContentOverride = {
       },
       {
         "value": "17",
-        "label": "años de experiencia en mesas de Estambul y Londres detrás de la firma"
+        "label": "años de experiencia en operaciones en Estambul y Londres detrás de la firma"
       },
       {
         "value": "1",
@@ -206,11 +205,11 @@ export const es: ContentOverride = {
       },
       {
         "title": "Investigación y señales",
-        "body": "Notas diarias de la mesa, un informe semanal e ideas de trading con el razonamiento completo, a través del portal del inversor y WhatsApp."
+        "body": "Notas diarias de NUUK AI Trading, un informe semanal e ideas de trading con el razonamiento completo, a través del portal del inversor y WhatsApp."
       },
       {
         "title": "Formación para inversores",
-        "body": "Webinars, seminarios y mentoría: más de 3.000 inversores formados para leer los mercados con la misma disciplina que usa la mesa."
+        "body": "Webinars, seminarios y mentoría: más de 3.000 inversores formados para leer los mercados con la misma disciplina que usa NUUK AI Trading."
       }
     ],
     "timelineTitle": "La historia",
@@ -218,7 +217,7 @@ export const es: ContentOverride = {
       {
         "year": "2009",
         "title": "Londres",
-        "body": "La experiencia de mesa que hay detrás de NUUK empieza en una sala de intermediación de FX en la City: ejecución, liquidez y riesgo de cliente, aprendidos desde dentro."
+        "body": "La experiencia en operaciones que hay detrás de NUUK empieza en una sala de intermediación de FX en la City: ejecución, liquidez y riesgo de cliente, aprendidos desde dentro."
       },
       {
         "year": "2011",
@@ -242,7 +241,7 @@ export const es: ContentOverride = {
       },
       {
         "year": "Hoy",
-        "title": "Una mesa multilingüe",
+        "title": "NUUK AI Trading en seis idiomas",
         "body": "Un portal del inversor y un sitio en seis idiomas al servicio de inversores desde Estambul hasta el Golfo."
       }
     ],
@@ -303,7 +302,7 @@ export const es: ContentOverride = {
     faqTitle: "Preguntas frecuentes",
     faq: [
       { q: "¿Puedo ejecutar un sistema en mi propia cuenta?", a: "Sí, en una cuenta de bróker a su propio nombre. Puede hacer copy trading, unirse a una estructura MAM/PAMM en el bróker, o seguir el canal de señales y ejecutar usted mismo. En todos los casos la cuenta permanece a su nombre." },
-      { q: "¿Cuál es el capital mínimo?", a: "250 USD para las señales de WhatsApp y 1.000 USD para NUUK AI - Premium. Las cuentas gestionadas MAM/PAMM parten de la asignación mínima indicada en la página de cuentas gestionadas." },
+      { q: "¿Cuál es el capital mínimo?", a: "250 USD para las señales de WhatsApp. Las cuentas gestionadas MAM/PAMM parten de la asignación mínima indicada en la página de cuentas gestionadas." },
       { q: "¿Comparte el código?", a: "No. El código sigue siendo propietario. NUUK publica la metodología, las reglas de riesgo y los resultados, cada uno con su fuente." },
     ],
   },
@@ -321,7 +320,7 @@ export const es: ContentOverride = {
       { title: "Drawdown máximo", body: "Mayor caída desde un máximo hasta un mínimo en el capital de la cuenta, incluidas las posiciones abiertas." },
       { title: "Factor de beneficio", body: "Beneficio bruto dividido entre pérdida bruta. Por encima de 1,0 significa que la estrategia ganó dinero en el periodo." },
     ],
-    pending: "Las cifras se generan a partir del historial de operaciones cerradas del extracto MT4. La mesa funciona como cartera modelo.",
+    pending: "Las cifras se generan a partir del historial de operaciones cerradas del extracto MT4. NUUK AI Trading funciona como cartera modelo.",
   },
 
   managed: {
@@ -338,28 +337,17 @@ export const es: ContentOverride = {
       { title: "Mandato de riesgo", body: "Los límites de riesgo se acuerdan en un mandato escrito." },
       { title: "Informes", body: "Usted ve cada operación en tiempo real en su propia cuenta, además de un informe mensual y una llamada de revisión trimestral." },
     ],
-    tiersTitle: "Tres formas de asignar",
+    tiersTitle: "Dos formas de asignar",
     tiers: [
       {
         "name": "Señales por WhatsApp",
         "tagline": "Las señales le llegan; usted abre las operaciones",
         "minimum": "250 USD (una cuenta de bróker a su propio nombre)",
-        "managementFee": "Ninguna; el grupo de WhatsApp es gratuito",
+        "managementFee": "Ninguna",
         "performanceFee": "Ninguna",
         "lockup": "Ninguno; puede salir cuando quiera",
         "structure": "Una cuenta de bróker a su propio nombre; las señales llegan por WhatsApp",
         "forWhom": "Quienes empiezan con un saldo pequeño y quieren operar ellos mismos",
-        "join": "Unirse"
-      },
-      {
-        "name": "NUUK AI - Premium",
-        "tagline": "Los sistemas, dentro de su propia cuenta",
-        "minimum": "1.000 USD",
-        "managementFee": "99 USD al mes",
-        "performanceFee": "25% del beneficio neto semanal",
-        "lockup": "30 días; después, retiro en cualquier momento",
-        "structure": "Pool MAM / copy trading en el bróker",
-        "forWhom": "Inversores autónomos que quieren los sistemas sin operarlos",
         "join": "Unirse"
       },
       {
@@ -489,7 +477,7 @@ export const es: ContentOverride = {
       { name: "Mentoría", period: "por trimestre", features: ["Todo lo incluido en Señales", "Revisión individual quincenal", "Feedback sobre la cartera", "Acceso prioritario a los webinars"], cta: "Solicitar" },
     ],
     performanceTitle: "Rendimiento de las señales",
-    performanceNote: `Cada señal se registra públicamente en la página de señales gratuitas con entrada, stop, objetivo y resultado. Registro público desde el ${logSince("es-ES")}: el ${signalLog.hitRate}% de las ${signalLog.triggered} señales activadas alcanzó el objetivo antes que el stop.`,
+    performanceNote: "Nuestro historial de resultados es público en la página de historial, con cada cifra, su fuente y su método.",
     disclaimer: "Las señales son contenido educativo y comentario general de mercado. No constituyen asesoramiento de inversión personalizado y no tienen en cuenta sus circunstancias.",
   },
 
@@ -505,7 +493,7 @@ export const es: ContentOverride = {
         "title": "Briefing semanal de mercados: oro, índices y la Fed",
         "format": "Webinar en línea",
         "language": "Inglés",
-        "price": "Gratis",
+        "price": "Grupo de WhatsApp",
         "seats": "100"
       },
       {
@@ -530,7 +518,7 @@ export const es: ContentOverride = {
   },
 
   insights: {
-    notesTitle: "Notas de la mesa",
+    notesTitle: "Notas de NUUK AI Trading",
     newsTitle: "Noticias de mercado en directo",
     newsLead: "Titulares y análisis de agencias profesionales y colaboradores de TradingView, emitidos según se publican. Horas en su zona horaria.",
     techTitle: "Instantánea técnica",
@@ -539,7 +527,7 @@ export const es: ContentOverride = {
     metaTitle: "Análisis",
     metaDescription: "Comentario de mercado sobre macro, FX, materias primas, índices, cripto e IA aplicada al trading.",
     kicker: "Análisis",
-    title: "Notas desde la mesa",
+    title: "Notas de NUUK AI Trading",
     tabs: ["Todo", "Macro", "FX", "Materias primas", "Índices", "Cripto", "IA"],
   },
 
@@ -567,7 +555,7 @@ export const es: ContentOverride = {
       },
       {
         "title": "Cobro sobre el beneficio neto",
-        "body": "En las cuentas dedicadas, la comisión de éxito se aplica solo al beneficio realizado por encima del máximo histórico (high-water mark), así que las pérdidas se recuperan antes de que volvamos a cobrar. NUUK AI - Premium cobra el 25% del beneficio neto de cada semana."
+        "body": "En las cuentas dedicadas, la comisión de éxito se aplica solo al beneficio realizado por encima del máximo histórico (high-water mark), así que las pérdidas se recuperan antes de que volvamos a cobrar."
       },
       {
         "title": "Nada oculto",
@@ -590,13 +578,13 @@ export const es: ContentOverride = {
       {
         "title": "Gestión de carteras",
         "share": "Comisiones de gestión y de éxito",
-        "body": "Tres estructuras. El grupo de señales de WhatsApp es gratuito, sin suscripción ni comisión de rendimiento. NUUK AI - Premium (desde 1.000 USD) cobra 99 USD al mes más un 25% del beneficio neto semanal. La cuenta dedicada (desde 250.000 USD) cobra 1.000 USD al mes más un 25% sobre los beneficios por encima del máximo histórico, después de la comisión de gestión.",
+        "body": "Dos estructuras. El grupo de señales de WhatsApp no tiene suscripción ni comisión de rendimiento. La cuenta dedicada (desde 250.000 USD) cobra 1.000 USD al mes más un 25% sobre los beneficios por encima del máximo histórico, después de la comisión de gestión.",
         "how": "Las deduce el bróker de su cuenta y aparecen en cada extracto"
       },
       {
         "title": "Análisis y formación",
         "share": "Suscripciones y talleres",
-        "body": "Planes de señales y análisis por 750, 1.000 y 5.000 USD al mes, además de talleres de pago y formación corporativa. Los webinarios semanales siguen siendo gratuitos.",
+        "body": "Planes de señales y análisis por 750, 1.000 y 5.000 USD al mes, además de talleres de pago y formación corporativa.",
         "how": "Suscripción fija o precio de entrada, pagados por adelantado"
       }
     ],
@@ -635,7 +623,7 @@ export const es: ContentOverride = {
     "faq": [
       {
         "q": "¿Ganan algo si mi cuenta pierde dinero?",
-        "a": "Solo la comisión de gestión mensual, comunicada antes de firmar. NUUK AI - Premium cobra la comisión de éxito sobre el beneficio neto semanal, así que una semana con pérdidas no paga comisión de éxito. La cuenta dedicada no paga comisión de éxito hasta recuperar la pérdida."
+        "a": "Solo la comisión de gestión mensual, comunicada antes de firmar. La cuenta dedicada no paga comisión de éxito hasta recuperar la pérdida."
       },
       {
         "q": "¿Existe algún conflicto de interés?",
@@ -694,7 +682,7 @@ export const es: ContentOverride = {
     "accessTitle": "Solicitar acceso al portal",
     "accessBody": "Los informes se envían al correo de su mandato. Para cambiar la dirección, añadir un segundo destinatario o pedir un informe que no encuentra, contáctenos con su número de cuenta.",
     "accessCta": {
-      "label": "Contactar con la mesa",
+      "label": "Contactar con NUUK AI Trading",
       "href": "/contact-us/"
     },
     "faqTitle": "Acceso y retiradas",
@@ -705,7 +693,7 @@ export const es: ContentOverride = {
       },
       {
         "q": "¿Puedo retirar en cualquier momento?",
-        "a": "NUUK AI - Premium: tras los primeros 30 días, en cualquier momento. Cuenta dedicada: con 30 días de preaviso para cerrar posiciones de forma ordenada. Las retiradas las hace usted en el portal del bróker."
+        "a": "Sí, con 30 días de preaviso en una cuenta dedicada, para cerrar posiciones de forma ordenada. Las retiradas las hace usted en el portal del bróker."
       },
       {
         "q": "¿Dónde veo las comisiones cobradas?",
@@ -854,14 +842,14 @@ export const es: ContentOverride = {
 
   ctaBand: {
     title: "¿Listo para empezar?",
-    body: "Cuatro pasos desde su primer mensaje hasta un plan propio. El primero es gratuito.",
+    body: "Cuatro pasos desde su primer mensaje hasta un plan propio.",
     steps: [
-      { title: "Únase al grupo de WhatsApp", body: "Gratis. El pulso diario del mercado, el calendario económico y la cartera modelo de la mesa, cada día de mercado." },
-      { title: "Siga a la mesa", body: "Lea las notas durante unas semanas y compárelas con el diario de la mesa antes de decidir nada." },
-      { title: "Elija su camino", body: "Quédese en el grupo gratuito, pase a Premium o aprenda el método en la Masterclass." },
+      { title: "Únase a nuestro grupo de WhatsApp", body: "El pulso diario del mercado, el calendario económico y la cartera modelo de NUUK AI Trading, cada día de mercado." },
+      { title: "Siga a NUUK AI Trading", body: "Lea las notas durante unas semanas y compárelas con el diario de NUUK AI Trading antes de decidir nada." },
+      { title: "Elija su camino", body: "Quédese en el grupo de WhatsApp o aprenda el método en la Masterclass." },
       { title: "Opere con sus propias reglas", body: "Siga el plan, revise los resultados cada mes y nunca abra una operación que no pueda explicar." },
     ],
-    cta: { label: "Unirse al grupo de WhatsApp" },
+    cta: { label: "Únase a nuestro grupo de WhatsApp" },
   },
 
   footer: {
@@ -926,7 +914,7 @@ export const es: ContentOverride = {
 
   performance: [
     {
-      "name": "GANN NUUK Trader AI — mesa XAUUSD y XAGUSD",
+      "name": "GANN NUUK Trader AI — XAUUSD y XAGUSD",
       "source": "Cartera modelo · informe detallado MT4, 3 nov 2026",
       "updated": "2026-11-03",
       "stats": [
@@ -1009,29 +997,6 @@ export const es: ContentOverride = {
       ],
     },
     {
-      name: "Registro de señales — ideas cerradas",
-      source: "Registro público en la página de señales gratuitas",
-      updated: signalLog.updated,
-      stats: [
-        {
-          "label": "Tasa de acierto",
-          "value": `${signalLog.hitRate}%`
-        },
-        {
-          "label": "Señales activadas",
-          "value": String(signalLog.triggered)
-        },
-        {
-          "label": "Canal",
-          "value": "WhatsApp"
-        },
-        {
-          "label": "Registro",
-          "value": "Público"
-        }
-      ],
-    },
-    {
       "name": "NUUK Trend Ensemble — backtest walk-forward",
       "chartLabel": "+10,9% anual, backtest",
       "source": "Backtest 2010–2026, neto de swaps y comisiones",
@@ -1058,10 +1023,10 @@ export const es: ContentOverride = {
   ],
   funnel: {
     hero: {
-      kicker: "La mesa publica cada día de mercado",
+      kicker: "NUUK AI Trading publica cada día de mercado",
       title: "Nuestros sistemas de IA operan primero con nuestro propio capital",
-      lead: "Disciplina, telemetría y reglas. Sigue la mesa en el grupo gratuito, comprueba los resultados por tu cuenta y luego elige tu camino.",
-      primary: "Únete al grupo gratuito de WhatsApp",
+      lead: "Disciplina, telemetría y reglas. Sigue a NUUK AI Trading en nuestro grupo de WhatsApp, comprueba los resultados por tu cuenta y luego elige tu camino.",
+      primary: "Únete a nuestro grupo de WhatsApp",
       secondary: "Ver las pruebas",
       carAlt: "Fórmula 1 con los colores de NUUK en un estudio oscuro",
       teleLabel: "Telemetría de la cartera modelo",
@@ -1071,17 +1036,17 @@ export const es: ContentOverride = {
     sectorsLabel: "Pasos del recorrido",
     sectors: [
       { title: "Pruebas", desc: "Cada cifra con su fuente" },
-      { title: "Mira gratis", desc: "Grupo de WhatsApp" },
+      { title: "Mira primero", desc: "Grupo de WhatsApp" },
       { title: "Elige un plan", desc: "De 59 $ a la gestión" },
       { title: "Preguntas", desc: "¿Dónde está mi dinero?" },
-      { title: "Empieza", desc: "El primer paso es gratis" },
+      { title: "Empieza", desc: "Únete al grupo de WhatsApp" },
     ],
     proof: {
       eyebrow: "Sector 1 · Pruebas",
       title: "Telemetría abierta. Cada cifra tiene su fuente.",
-      lead: "El extracto de la mesa se publica día a día, con comisiones y swaps descontados y el peor drawdown incluido.",
+      lead: "El extracto de NUUK AI Trading se publica día a día, con comisiones y swaps descontados y el peor drawdown incluido.",
       board: "GANN NUUK Trader AI",
-      desk: "mesa XAUUSD & XAGUSD",
+      desk: "XAUUSD & XAGUSD",
       pill: "Cartera modelo",
       kpis: [
         { label: "Rentabilidad del periodo", note: "ponderada en el tiempo · {days} días de mercado" },
@@ -1093,25 +1058,23 @@ export const es: ContentOverride = {
       curveLabel: "Rentabilidad acumulada de la cartera modelo, día a día",
       daysLabel: "{days} días de mercado: {green} en verde, {red} en rojo",
       daysMid: "Días en verde / en rojo: {green} / {red}",
-      signals: "Desde el {since}, {published} señales gratuitas: {tp} alcanzaron objetivo, {sl} tocaron stop y {cancelled} nunca llegaron a la entrada. También publicamos las que fallan.",
-      journal: { label: "Abrir el diario de la mesa" },
-      fine: "Cartera modelo. La curva se traza con los cierres diarios del diario de la mesa. La rentabilidad pasada no garantiza resultados futuros.",
+      journal: { label: "Abrir el diario de NUUK AI Trading" },
+      fine: "Cartera modelo. La curva se traza con los cierres diarios del diario de NUUK AI Trading. La rentabilidad pasada no garantiza resultados futuros.",
     },
     free: {
-      eyebrow: "Sector 2 · Mira gratis",
+      eyebrow: "Sector 2 · Mira primero",
       title: "Míralo desde el muro de boxes antes de decidir",
-      lead: "Esto es lo que recibe el grupo cada día de mercado. Sin suscripción, sin tarjeta, sin formularios.",
+      lead: "Esto es lo que recibe el grupo cada día de mercado. Sin tarjeta, sin formularios.",
       cards: [
         { tag: "Por la mañana · 16:00", title: "Pulso del mercado", body: "Oro, plata, los pares principales y el DXY con precios en vivo." },
         { tag: "Cada mañana", title: "Calendario económico", body: "Los datos del día, sus horas y previsiones en una sola tarjeta." },
-        { tag: "Al cierre", title: "El día de la mesa", body: "El resultado de la cartera modelo, en verde o en rojo." },
-        { tag: "Fin de sesión", title: "Notas de sesión", body: "Una nota breve de la mesa al cerrar cada sesión." },
+        { tag: "Al cierre", title: "El día de NUUK AI Trading", body: "El resultado de la cartera modelo, en verde o en rojo." },
+        { tag: "Fin de sesión", title: "Notas de sesión", body: "Una nota breve de NUUK AI Trading al cerrar cada sesión." },
       ],
       group: "NUUK. | Groups (inglés)",
-      groupNote: "Gratis · te vas cuando quieras",
-      groupCta: "Unirme al grupo",
+      groupNote: "Te vas cuando quieras",
+      groupCta: "Únete a nuestro grupo de WhatsApp",
       extras: [
-        { tag: "Registro abierto", title: "Señales gratuitas", body: "Objetivos, stops y las que nunca se activaron" },
         { tag: "Historial completo", title: "Historial de resultados", body: "Cada cifra con su fuente y su método" },
         { tag: "TradingView", title: "Indicadores NUUK", body: "10 indicadores · licencia de por vida" },
       ],
@@ -1119,10 +1082,9 @@ export const es: ContentOverride = {
     plans: {
       eyebrow: "Sector 3 · Elige un plan",
       title: "Sube una marcha cuando estés listo",
-      lead: "Tres caminos, de los indicadores a una cuenta gestionada. Elijas el que elijas, tu capital sigue en tu propia cuenta.",
+      lead: "Dos caminos: los indicadores o una cuenta gestionada. Elijas el que elijas, tu capital sigue en tu propia cuenta.",
       items: [
         { name: "Indicadores NUUK", for: "10 indicadores para TradingView · licencia de por vida", price: "59–199 $", note: "los 10 por 449 $", cta: "Ver más" },
-        { name: "Premium", for: "Ideas de trading razonadas e informe semanal", price: `${prices.premium.monthlyUsd} $`, note: "al mes · USDT", cta: "Solicitar" },
         { name: "Gestión de carteras", for: "En tu propia cuenta de bróker · mandato de riesgo por escrito", price: "Previa reunión", note: "25 % sobre el high-water mark", cta: "Escríbenos por WhatsApp" },
       ],
     },
@@ -1131,20 +1093,19 @@ export const es: ContentOverride = {
       title: "Las primeras preguntas que nos hacen",
       items: [
         { q: "¿Dónde está mi dinero?", a: "Siempre en una cuenta de bróker abierta a tu nombre. NUUK solo recibe permiso para operar; tu dinero nunca cambia de manos." },
-        { q: "¿Publicáis también los días en rojo?", a: "Sí. El diario de la mesa publica cada día de mercado con su resultado, y las señales gratuitas que tocaron stop siguen en el registro." },
-        { q: "¿Cómo pago?", a: "Por ahora, en USDT. Tras tu solicitud te enviamos los datos de pago por separado." },
+        { q: "¿Publicáis también los días en rojo?", a: "Sí. El diario de NUUK AI Trading publica cada día de mercado con su resultado." },
         { q: "¿Es esto asesoramiento de inversión?", a: "No. Todo lo que compartimos es informativo; la decisión es tuya y con tus propias reglas." },
       ],
     },
     finish: {
       eyebrow: "Sector 5 · Empieza",
-      title: "La primera vuelta es gratis",
-      body: "Únete al grupo, sigue la mesa unas semanas y después decide.",
-      cta: "Unirme al grupo de WhatsApp",
+      title: "Da la primera vuelta",
+      body: "Únete al grupo, sigue a NUUK AI Trading unas semanas y después decide.",
+      cta: "Únete a nuestro grupo de WhatsApp",
       sub: "¿Gestionas una cartera grande?",
       subCta: { label: "Escríbenos por WhatsApp" },
       carAlt: "Fórmula 1 de NUUK, vista lateral",
     },
-    sticky: "Únete al grupo gratuito",
+    sticky: "Únete a nuestro grupo de WhatsApp",
   },
 };

@@ -7,13 +7,13 @@ import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { join, relative, sep } from "node:path";
 
-// Keep in sync with localeFromPath in src/i18n.ts (locales, trRootAliases, trRootPages, gamePaths).
+// Keep in sync with localeFromPath in src/i18n.ts (locales, trRootAliases, gamePaths).
 const LOCALES = ["en", "tr", "ar", "ru", "fr", "es"];
-const TR_ROOTS = ["uyelik", "abonelik-sartlari", "free-signals", "antrenman"];
+const TR_ROOTS = ["antrenman"];
 /** Copied as-is from public/; they set their own lang. */
 const SKIP = ["card", "masterclass", "indicators", "ai"];
 
-/** "ar/about/index.html" → "ar"; "uyelik/odeme/index.html" → "tr"; anything else → "en". */
+/** "ar/about/index.html" → "ar"; "antrenman/index.html" → "tr"; anything else → "en". */
 export function langFor(file) {
   const first = file.split("/")[0];
   if (LOCALES.includes(first)) return first;
@@ -24,7 +24,6 @@ assert.equal(langFor("index.html"), "en");
 assert.equal(langFor("404.html"), "en");
 assert.equal(langFor("ar/index.html"), "ar");
 assert.equal(langFor("ru/about/index.html"), "ru");
-assert.equal(langFor("uyelik/odeme/index.html"), "tr");
 assert.equal(langFor("antrenman/index.html"), "tr");
 assert.equal(langFor("game/index.html"), "en");
 

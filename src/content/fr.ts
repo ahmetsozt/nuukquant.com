@@ -1,5 +1,4 @@
 import type { ContentOverride } from "@/i18n";
-import { logSince, prices, signalLog } from "@/data/facts";
 
 /**
  * French overrides. Deep-merged onto src/content/en.ts: objects merge by key,
@@ -28,17 +27,17 @@ export const fr: ContentOverride = {
     },
     investorLogin: "Accès investisseur",
     pnl: {
-      "kicker": "Desk propriétaire",
+      "kicker": "NUUK AI Trading",
       "today": "Clôturé aujourd’hui",
       "trades": "trades",
       "winRate": "taux de réussite",
       "updated": "Mis à jour",
-      "source": "Compte propre de NUUK, relevé quotidien MT5, net de commission et de swap. Illustre le desk uniquement ; pas un résultat de compte géré."
+      "source": "Compte propre de NUUK, relevé quotidien MT5, net de commission et de swap. Illustre NUUK AI Trading uniquement ; pas un résultat de compte géré."
     },
     contactToOpen: "Ouvrir un compte avec nous",
     scrollDown: "Faire défiler",
     contact: "Contact",
-    getStarted: "Rejoindre Premium",
+    getStarted: "Rejoignez notre groupe WhatsApp",
     contactUs: "Contact",
     learnMore: "En savoir plus",
     language: "Langue",
@@ -75,7 +74,7 @@ export const fr: ContentOverride = {
       post: "Rien sur ce site ne constitue un conseil en investissement personnalisé.",
     },
   },
-  nav: [{ label: "Signaux gratuits" }, { label: "Indicateurs" }, { label: "Premium" }, { label: "Questions" }],
+  nav: [{ label: "Indicateurs" }, { label: "Questions" }],
   legalLinks: [
     { label: "Avertissement sur les risques" },
     { label: "Confidentialité" },
@@ -91,11 +90,11 @@ export const fr: ContentOverride = {
       title: "Des systèmes de trading IA, d'abord engagés sur notre propre capital",
       lead:
         "Nous gérons aussi des comptes d'investisseurs et leur apprenons à trader seuls.",
-      primary: { label: "Rejoindre le groupe WhatsApp" },
+      primary: { label: "Rejoignez notre groupe WhatsApp" },
       secondary: { label: "Réserver un appel" },
       trustLine: ["Notre capital dans chaque système", "Basé au DIFC, à Dubaï"],
       trust: [
-        { label: "années d'expérience de desk entre Istanbul et Londres derrière la société" },
+        { label: "années d'expérience du trading entre Istanbul et Londres derrière la société" },
         {"label": "variantes de stratégies back-testées depuis 2026 ; un en production, un en test et un en développement, documentées sur la page trading IA"},
         { label: "investisseurs formés lors de webinaires et de séminaires" },
       ],
@@ -104,7 +103,7 @@ export const fr: ContentOverride = {
     markets: {
       "kicker": "Cours en direct",
       "title": "Les marchés, maintenant",
-      "lead": "Cotations en direct via TradingView : forex, matières premières, indices, crypto et les actions suivies par le desk. Cliquez sur une ligne pour ouvrir le graphique.",
+      "lead": "Cotations en direct via TradingView : forex, matières premières, indices, crypto et les actions suivies par NUUK AI Trading. Cliquez sur une ligne pour ouvrir le graphique.",
       "tabs": [
         "Forex",
         "Matières premières",
@@ -164,7 +163,7 @@ export const fr: ContentOverride = {
         "note": "L'or a tenu la zone de demande 4 380–4 400 après un rapport sur l'emploi solide, tandis que les rendements réels n'ont pas fait de nouveau plus haut. Achat au-dessus de 4 392 avec le stop sous la zone à 4 368 ; objectif 4 464 sur le précédent sommet. Risque de 0,5 % du capital ; position réduite de moitié si l'IPC américain ressort au-dessus de 3,4 %.",
         "date": "8 sept. 2026 · exemple illustratif"
       },
-      cta: { label: "Voir les offres" },
+      cta: { label: "Rejoignez notre groupe WhatsApp" },
     },
     education: {
       kicker: "Formation",
@@ -177,10 +176,10 @@ export const fr: ContentOverride = {
 
   about: {
     "metaTitle": "À propos de NUUK",
-    "metaDescription": "NUUK est une société de trading pilotée par l'IA et de gestion de portefeuille fondée au DIFC de Dubaï en 2025, bâtie sur dix-sept ans d'expérience de desk entre Istanbul et Londres.",
+    "metaDescription": "NUUK est une société de trading pilotée par l'IA et de gestion de portefeuille fondée au DIFC de Dubaï en 2025, bâtie sur dix-sept ans d'expérience du trading entre Istanbul et Londres.",
     "kicker": "À propos de NUUK",
-    "title": "Dix-sept ans sur le desk. Une société créée pour le prouver.",
-    "lead": "NUUK a été fondée au Dubai International Financial Centre en 2025 sur dix-sept ans d'expérience de desk : d'une salle de courtage FX à Londres en 2009, en passant par les desks institutionnels d'Istanbul, jusqu'à une activité d'apporteur d'affaires de plus de 700 clients. Cette expérience est devenue une conviction unique : les marchés récompensent la discipline, pas l'opinion. NUUK la transforme en stratégies systématiques, les exploite d'abord sur son propre capital et partage la méthode par des comptes gérés, de la recherche et de la formation.",
+    "title": "Dix-sept ans sur les marchés. Une société créée pour le prouver.",
+    "lead": "NUUK a été fondée au Dubai International Financial Centre en 2025 sur dix-sept ans d'expérience du trading : d'une salle de courtage FX à Londres en 2009, en passant par les équipes de trading institutionnelles d'Istanbul, jusqu'à une activité d'apporteur d'affaires de plus de 700 clients. Cette expérience est devenue une conviction unique : les marchés récompensent la discipline, pas l'opinion. NUUK la transforme en stratégies systématiques, les exploite d'abord sur son propre capital et partage la méthode par des comptes gérés, de la recherche et de la formation.",
     "facts": [
       {
         "value": "2025",
@@ -188,7 +187,7 @@ export const fr: ContentOverride = {
       },
       {
         "value": "17",
-        "label": "années d'expérience de desk entre Istanbul et Londres"
+        "label": "années d'expérience du trading entre Istanbul et Londres"
       },
       {
         "value": "1",
@@ -208,11 +207,11 @@ export const fr: ContentOverride = {
       },
       {
         "title": "Recherche et signaux",
-        "body": "Notes quotidiennes du desk, rapport hebdomadaire et idées de trade avec le raisonnement complet, diffusés via le portail investisseurs et WhatsApp."
+        "body": "Notes quotidiennes de NUUK AI Trading, rapport hebdomadaire et idées de trade avec le raisonnement complet, diffusés via le portail investisseurs et WhatsApp."
       },
       {
         "title": "Formation des investisseurs",
-        "body": "Webinaires, séminaires et mentorat : plus de 3 000 investisseurs formés à lire les marchés avec la même discipline que le desk."
+        "body": "Webinaires, séminaires et mentorat : plus de 3 000 investisseurs formés à lire les marchés avec la même discipline que NUUK AI Trading."
       }
     ],
     "timelineTitle": "L'histoire",
@@ -220,7 +219,7 @@ export const fr: ContentOverride = {
       {
         "year": "2009",
         "title": "Londres",
-        "body": "L'expérience de desk derrière NUUK commence dans une salle de courtage FX de la City : exécution, liquidité et risque client, appris de l'intérieur."
+        "body": "L'expérience du trading derrière NUUK commence dans une salle de courtage FX de la City : exécution, liquidité et risque client, appris de l'intérieur."
       },
       {
         "year": "2011",
@@ -244,7 +243,7 @@ export const fr: ContentOverride = {
       },
       {
         "year": "Aujourd'hui",
-        "title": "Un desk multilingue",
+        "title": "NUUK AI Trading en six langues",
         "body": "Un portail investisseurs et un site en six langues, au service des investisseurs d'Istanbul au Golfe."
       }
     ],
@@ -305,7 +304,7 @@ export const fr: ContentOverride = {
     faqTitle: "Questions fréquentes",
     faq: [
       { q: "Puis-je faire tourner un système sur mon propre compte ?", a: "Oui, sur un compte de courtage à votre nom. Vous pouvez faire du copy trading, rejoindre une structure MAM/PAMM chez le courtier, ou suivre le canal de signaux et exécuter vous-même. Dans tous les cas, le compte reste à votre nom." },
-      { q: "Quel est le capital minimum ?", a: "250 USD pour les signaux WhatsApp et 1 000 USD pour NUUK AI - Premium. Les comptes gérés MAM/PAMM commencent à l'allocation minimale indiquée sur la page des comptes gérés." },
+      { q: "Quel est le capital minimum ?", a: "250 USD pour les signaux WhatsApp. Les comptes gérés MAM/PAMM commencent à l'allocation minimale indiquée sur la page des comptes gérés." },
       { q: "Partagez-vous le code ?", a: "Non. Le code reste propriétaire. NUUK publie la méthodologie, les règles de risque et les résultats, chacun avec sa source." },
     ],
   },
@@ -323,7 +322,7 @@ export const fr: ContentOverride = {
       { title: "Drawdown maximal", body: "Plus forte baisse de l'equity du compte entre un sommet et un creux, positions ouvertes comprises." },
       { title: "Profit factor", body: "Gains bruts divisés par pertes brutes. Au-dessus de 1.0, la stratégie a gagné de l'argent sur la période." },
     ],
-    pending: "Les chiffres proviennent de l'historique des positions clôturées du relevé MT4. Le desk fonctionne comme un portefeuille modèle.",
+    pending: "Les chiffres proviennent de l'historique des positions clôturées du relevé MT4. NUUK AI Trading fonctionne comme un portefeuille modèle.",
   },
 
   managed: {
@@ -340,28 +339,17 @@ export const fr: ContentOverride = {
       { title: "Mandat de risque", body: "Les limites de risque sont convenues dans un mandat écrit." },
       { title: "Reporting", body: "Vous voyez chaque trade en temps réel sur votre propre compte, plus un rapport mensuel et un appel de revue trimestriel." },
     ],
-    tiersTitle: "Trois façons d'allouer",
+    tiersTitle: "Deux façons d'allouer",
     tiers: [
       {
         "name": "Signaux WhatsApp",
         "tagline": "Les signaux vous parviennent ; vous passez les ordres",
         "minimum": "250 USD (votre propre compte de courtage)",
-        "managementFee": "Aucun ; le groupe WhatsApp est gratuit",
+        "managementFee": "Aucun",
         "performanceFee": "Aucuns",
         "lockup": "Aucun ; vous partez quand vous voulez",
         "structure": "Votre propre compte de courtage ; les signaux arrivent sur WhatsApp",
         "forWhom": "Ceux qui démarrent avec un petit solde et veulent passer les ordres eux-mêmes",
-        "join": "Rejoindre"
-      },
-      {
-        "name": "NUUK AI - Premium",
-        "tagline": "Les systèmes, dans votre propre compte",
-        "minimum": "1 000 USD",
-        "managementFee": "99 USD par mois",
-        "performanceFee": "25 % du bénéfice net hebdomadaire",
-        "lockup": "30 jours, puis retrait à tout moment",
-        "structure": "Pool MAM / copy trading chez le courtier",
-        "forWhom": "Investisseurs autonomes qui veulent les systèmes sans les piloter",
         "join": "Rejoindre"
       },
       {
@@ -491,7 +479,7 @@ export const fr: ContentOverride = {
       { name: "Mentorat", period: "par trimestre", features: ["Tout ce qui est inclus dans Signaux", "Revue individuelle toutes les deux semaines", "Retour sur votre portefeuille", "Accès prioritaire aux webinaires"], cta: "Postuler" },
     ],
     performanceTitle: "Performance des signaux",
-    performanceNote: `Chaque signal est consigné publiquement sur la page des signaux gratuits avec entrée, stop, objectif et résultat. Journal public depuis le ${logSince("fr-FR")} : ${signalLog.hitRate} % des ${signalLog.triggered} signaux déclenchés ont atteint l'objectif avant le stop.`,
+    performanceNote: "Notre historique de performance est public sur la page dédiée, avec chaque chiffre, sa source et sa méthode.",
     disclaimer: "Les signaux sont un contenu pédagogique et un commentaire général de marché. Ils ne constituent pas un conseil en investissement personnalisé et ne tiennent pas compte de votre situation.",
   },
 
@@ -507,7 +495,7 @@ export const fr: ContentOverride = {
         "title": "Briefing hebdomadaire des marchés : or, indices et Fed",
         "format": "Webinaire en ligne",
         "language": "Anglais",
-        "price": "Gratuit",
+        "price": "Groupe WhatsApp",
         "seats": "100"
       },
       {
@@ -532,7 +520,7 @@ export const fr: ContentOverride = {
   },
 
   insights: {
-    notesTitle: "Notes du desk",
+    notesTitle: "Notes de NUUK AI Trading",
     newsTitle: "Actualité des marchés en direct",
     newsLead: "Titres et analyses des agences professionnelles et des contributeurs TradingView, diffusés dès publication. Heures dans votre fuseau.",
     techTitle: "Instantané technique",
@@ -541,7 +529,7 @@ export const fr: ContentOverride = {
     metaTitle: "Analyses",
     metaDescription: "Commentaires de marché sur la macro, le forex, les matières premières, les indices, les cryptos et l'IA appliquée au trading.",
     kicker: "Analyses",
-    title: "Notes du desk",
+    title: "Notes de NUUK AI Trading",
     tabs: ["Tout", "Macro", "Forex", "Matières premières", "Indices", "Crypto", "IA"],
   },
 
@@ -569,7 +557,7 @@ export const fr: ContentOverride = {
       },
       {
         "title": "Rémunérés sur le bénéfice net",
-        "body": "Sur les comptes dédiés, les frais de performance ne s’appliquent qu’au bénéfice réalisé au-dessus du plus-haut historique (high-water mark) : les pertes doivent être récupérées avant que nous gagnions à nouveau. NUUK AI - Premium prélève 25 % du bénéfice net de chaque semaine."
+        "body": "Sur les comptes dédiés, les frais de performance ne s’appliquent qu’au bénéfice réalisé au-dessus du plus-haut historique (high-water mark) : les pertes doivent être récupérées avant que nous gagnions à nouveau."
       },
       {
         "title": "Rien de caché",
@@ -592,13 +580,13 @@ export const fr: ContentOverride = {
       {
         "title": "Gestion de portefeuille",
         "share": "Frais de gestion et de performance",
-        "body": "Trois structures. Le groupe de signaux WhatsApp est gratuit, sans abonnement ni commission de performance. NUUK AI - Premium (à partir de 1 000 USD) facture 99 USD par mois plus 25 % du bénéfice net hebdomadaire. Le compte dédié (à partir de 250 000 USD) facture 1 000 USD par mois plus 25 % des bénéfices au-dessus du plus-haut historique, après frais de gestion.",
+        "body": "Deux structures. Le groupe de signaux WhatsApp est sans abonnement ni commission de performance. Le compte dédié (à partir de 250 000 USD) facture 1 000 USD par mois plus 25 % des bénéfices au-dessus du plus-haut historique, après frais de gestion.",
         "how": "Prélevés par le courtier sur votre compte et visibles sur chaque relevé"
       },
       {
         "title": "Recherche et formation",
         "share": "Abonnements et ateliers",
-        "body": "Formules de signaux et de recherche à 750, 1 000 et 5 000 USD par mois, ainsi que des ateliers payants et des formations en entreprise. Les webinaires hebdomadaires restent gratuits.",
+        "body": "Formules de signaux et de recherche à 750, 1 000 et 5 000 USD par mois, ainsi que des ateliers payants et des formations en entreprise.",
         "how": "Abonnement fixe ou prix du billet, payés d’avance"
       }
     ],
@@ -637,7 +625,7 @@ export const fr: ContentOverride = {
     "faq": [
       {
         "q": "Gagnez-vous quelque chose si mon compte perd de l’argent ?",
-        "a": "Uniquement les frais de gestion mensuels, indiqués avant signature. NUUK AI - Premium prélève sa commission de performance sur le bénéfice net hebdomadaire : une semaine perdante n’en paie aucune. Le compte dédié ne paie aucune commission de performance tant que la perte n’est pas récupérée."
+        "a": "Uniquement les frais de gestion mensuels, indiqués avant signature. Le compte dédié ne paie aucune commission de performance tant que la perte n’est pas récupérée."
       },
       {
         "q": "Y a-t-il un conflit d’intérêts ?",
@@ -696,7 +684,7 @@ export const fr: ContentOverride = {
     "accessTitle": "Demander l’accès au portail",
     "accessBody": "Les rapports sont envoyés à l’e-mail figurant sur votre mandat. Pour changer d’adresse, ajouter un second destinataire ou demander un rapport introuvable, contactez-nous avec votre numéro de compte.",
     "accessCta": {
-      "label": "Contacter le desk",
+      "label": "Contacter NUUK AI Trading",
       "href": "/contact-us/"
     },
     "faqTitle": "Accès et retraits",
@@ -707,7 +695,7 @@ export const fr: ContentOverride = {
       },
       {
         "q": "Puis-je retirer à tout moment ?",
-        "a": "NUUK AI - Premium : après les 30 premiers jours, à tout moment. Compte dédié : avec un préavis de 30 jours pour clôturer les positions de façon ordonnée. Les retraits sont effectués par vous, dans le portail du courtier."
+        "a": "Oui, avec un préavis de 30 jours sur un compte dédié, pour clôturer les positions de façon ordonnée. Les retraits sont effectués par vous, dans le portail du courtier."
       },
       {
         "q": "Où voir les frais prélevés ?",
@@ -856,14 +844,14 @@ export const fr: ContentOverride = {
 
   ctaBand: {
     title: "Prêt à commencer ?",
-    body: "Quatre étapes de votre premier message à un plan qui vous appartient. La première est gratuite.",
+    body: "Quatre étapes de votre premier message à un plan qui vous appartient.",
     steps: [
-      { title: "Rejoindre le groupe WhatsApp", body: "Gratuit. Le pouls quotidien du marché, le calendrier économique et le portefeuille modèle du desk, chaque jour de marché." },
-      { title: "Suivre le desk", body: "Lisez les notes pendant quelques semaines et comparez-les au journal du desk avant de décider quoi que ce soit." },
-      { title: "Choisir votre voie", body: "Restez dans le groupe gratuit, passez à Premium ou apprenez la méthode dans la Masterclass." },
+      { title: "Rejoignez notre groupe WhatsApp", body: "Le pouls quotidien du marché, le calendrier économique et le portefeuille modèle de NUUK AI Trading, chaque jour de marché." },
+      { title: "Suivre NUUK AI Trading", body: "Lisez les notes pendant quelques semaines et comparez-les au journal de NUUK AI Trading avant de décider quoi que ce soit." },
+      { title: "Choisir votre voie", body: "Restez dans le groupe WhatsApp ou apprenez la méthode dans la Masterclass." },
       { title: "Trader selon vos règles", body: "Suivez le plan, examinez les résultats chaque mois et ne prenez jamais un trade que vous ne pouvez pas expliquer." },
     ],
-    cta: { label: "Rejoindre le groupe WhatsApp" },
+    cta: { label: "Rejoignez notre groupe WhatsApp" },
   },
 
   footer: {
@@ -923,7 +911,7 @@ export const fr: ContentOverride = {
 
   performance: [
     {
-      "name": "GANN NUUK Trader AI — desk XAUUSD & XAGUSD",
+      "name": "GANN NUUK Trader AI — XAUUSD & XAGUSD",
       "source": "Portefeuille modèle · relevé détaillé MT4, 3 nov. 2026",
       "updated": "2026-11-03",
       "stats": [
@@ -1006,29 +994,6 @@ export const fr: ContentOverride = {
       ],
     },
     {
-      name: "Journal des signaux — idées clôturées",
-      source: "Journal public, page des signaux gratuits",
-      updated: signalLog.updated,
-      stats: [
-        {
-          "label": "Taux de réussite",
-          "value": `${signalLog.hitRate} %`
-        },
-        {
-          "label": "Signaux déclenchés",
-          "value": String(signalLog.triggered)
-        },
-        {
-          "label": "Canal",
-          "value": "WhatsApp"
-        },
-        {
-          "label": "Journal",
-          "value": "Public"
-        }
-      ],
-    },
-    {
       "name": "NUUK Trend Ensemble — backtest walk-forward",
       "chartLabel": "+10,9 % par an, backtest",
       "source": "Backtest 2010–2026, net de swaps et de commissions",
@@ -1055,10 +1020,10 @@ export const fr: ContentOverride = {
   ],
   funnel: {
     hero: {
-      kicker: "Le desk publie chaque jour de bourse",
+      kicker: "NUUK AI Trading publie chaque jour de bourse",
       title: "Nos systèmes d'IA tradent d'abord notre propre capital",
-      lead: "Discipline, télémétrie et règles. Suivez le desk dans le groupe gratuit, jugez les résultats par vous-même, puis choisissez votre voie.",
-      primary: "Rejoindre le groupe WhatsApp gratuit",
+      lead: "Discipline, télémétrie et règles. Suivez NUUK AI Trading dans notre groupe WhatsApp, jugez les résultats par vous-même, puis choisissez votre voie.",
+      primary: "Rejoignez notre groupe WhatsApp",
       secondary: "Voir les preuves",
       carAlt: "Formule 1 aux couleurs de NUUK dans un studio sombre",
       teleLabel: "Télémétrie du portefeuille modèle",
@@ -1068,17 +1033,17 @@ export const fr: ContentOverride = {
     sectorsLabel: "Étapes du parcours",
     sectors: [
       { title: "Preuves", desc: "Chaque chiffre sourcé" },
-      { title: "Suivre gratuitement", desc: "Groupe WhatsApp" },
+      { title: "Observer d'abord", desc: "Groupe WhatsApp" },
       { title: "Choisir une formule", desc: "De 59 $ à la gestion" },
       { title: "Questions", desc: "Où est mon argent ?" },
-      { title: "Démarrer", desc: "Le premier pas est gratuit" },
+      { title: "Démarrer", desc: "Rejoindre le groupe WhatsApp" },
     ],
     proof: {
       eyebrow: "Secteur 1 · Preuves",
       title: "Télémétrie ouverte. Chaque chiffre a sa source.",
-      lead: "Le relevé du desk est publié jour après jour, commissions et swaps déduits, pire drawdown compris.",
+      lead: "Le relevé de NUUK AI Trading est publié jour après jour, commissions et swaps déduits, pire drawdown compris.",
       board: "GANN NUUK Trader AI",
-      desk: "desk XAUUSD & XAGUSD",
+      desk: "XAUUSD & XAGUSD",
       pill: "Portefeuille modèle",
       kpis: [
         { label: "Rendement de la période", note: "pondéré dans le temps · {days} jours de bourse" },
@@ -1090,25 +1055,23 @@ export const fr: ContentOverride = {
       curveLabel: "Rendement cumulé du portefeuille modèle, jour par jour",
       daysLabel: "{days} jours de bourse : {green} positifs, {red} négatifs",
       daysMid: "Jours positifs / négatifs : {green} / {red}",
-      signals: "Depuis le {since}, {published} signaux gratuits : {tp} objectifs atteints, {sl} stops touchés et {cancelled} jamais déclenchés. Nous publions aussi ceux qui ratent.",
-      journal: { label: "Ouvrir le journal du desk" },
-      fine: "Portefeuille modèle. La courbe reprend les clôtures quotidiennes du journal du desk. Les performances passées ne préjugent pas des résultats futurs.",
+      journal: { label: "Ouvrir le journal de NUUK AI Trading" },
+      fine: "Portefeuille modèle. La courbe reprend les clôtures quotidiennes du journal de NUUK AI Trading. Les performances passées ne préjugent pas des résultats futurs.",
     },
     free: {
-      eyebrow: "Secteur 2 · Suivre gratuitement",
+      eyebrow: "Secteur 2 · Observer d'abord",
       title: "Observez depuis le muret des stands avant de décider",
-      lead: "Voici ce que reçoit le groupe chaque jour de bourse. Ni abonnement, ni carte, ni formulaire.",
+      lead: "Voici ce que reçoit le groupe chaque jour de bourse. Ni carte, ni formulaire.",
       cards: [
         { tag: "Le matin · 16:00", title: "Pouls du marché", body: "Or, argent, paires majeures et DXY, prix en direct." },
         { tag: "Chaque matin", title: "Calendrier économique", body: "Les publications du jour, horaires et prévisions sur une seule carte." },
-        { tag: "En fin de journée", title: "La journée du desk", body: "Le résultat du portefeuille modèle, positif ou négatif." },
-        { tag: "Fin de séance", title: "Notes de séance", body: "Une courte note du desk à la clôture de chaque séance." },
+        { tag: "En fin de journée", title: "La journée de NUUK AI Trading", body: "Le résultat du portefeuille modèle, positif ou négatif." },
+        { tag: "Fin de séance", title: "Notes de séance", body: "Une courte note de NUUK AI Trading à la clôture de chaque séance." },
       ],
       group: "NUUK. | Groups (anglais)",
-      groupNote: "Gratuit · vous partez quand vous voulez",
-      groupCta: "Rejoindre le groupe",
+      groupNote: "Vous partez quand vous voulez",
+      groupCta: "Rejoignez notre groupe WhatsApp",
       extras: [
-        { tag: "Registre ouvert", title: "Signaux gratuits", body: "Objectifs, stops et signaux jamais déclenchés" },
         { tag: "Historique complet", title: "Historique de performance", body: "Chaque chiffre avec sa source et sa méthode" },
         { tag: "TradingView", title: "Indicateurs NUUK", body: "10 indicateurs · licence à vie" },
       ],
@@ -1116,10 +1079,9 @@ export const fr: ContentOverride = {
     plans: {
       eyebrow: "Secteur 3 · Choisir une formule",
       title: "Passez la vitesse supérieure quand vous êtes prêt",
-      lead: "Trois voies, des indicateurs à un compte géré. Quelle que soit la vôtre, votre capital reste sur votre propre compte.",
+      lead: "Deux voies : les indicateurs ou un compte géré. Quelle que soit la vôtre, votre capital reste sur votre propre compte.",
       items: [
         { name: "Indicateurs NUUK", for: "10 indicateurs TradingView · licence à vie", price: "59–199 $", note: "les 10 pour 449 $", cta: "Découvrir" },
-        { name: "Premium", for: "Idées de trades argumentées et rapport hebdomadaire", price: `${prices.premium.monthlyUsd} $`, note: "par mois · USDT", cta: "Postuler" },
         { name: "Gestion de portefeuille", for: "Sur votre propre compte de courtage · mandat de risque écrit", price: "Sur rendez-vous", note: "25 % au-delà du high-water mark", cta: "Écrivez-nous sur WhatsApp" },
       ],
     },
@@ -1128,20 +1090,19 @@ export const fr: ContentOverride = {
       title: "Les premières questions qu'on nous pose",
       items: [
         { q: "Où est déposé mon argent ?", a: "Toujours sur un compte de courtage ouvert à votre nom. NUUK reçoit uniquement un mandat de trading ; votre argent ne change jamais de mains." },
-        { q: "Publiez-vous aussi les journées perdantes ?", a: "Oui. Le journal du desk publie chaque jour de bourse avec son résultat, et les signaux gratuits stoppés restent dans le registre." },
-        { q: "Comment payer ?", a: "En USDT pour l'instant. Après votre candidature, nous vous envoyons les modalités de paiement séparément." },
+        { q: "Publiez-vous aussi les journées perdantes ?", a: "Oui. Le journal de NUUK AI Trading publie chaque jour de bourse avec son résultat." },
         { q: "Est-ce un conseil en investissement ?", a: "Non. Tout ce que nous partageons est informatif ; c'est vous qui décidez, selon vos propres règles." },
       ],
     },
     finish: {
       eyebrow: "Secteur 5 · Démarrer",
-      title: "Le premier tour est gratuit",
-      body: "Rejoignez le groupe, suivez le desk quelques semaines, puis décidez.",
-      cta: "Rejoindre le groupe WhatsApp",
+      title: "Faites le premier tour",
+      body: "Rejoignez le groupe, suivez NUUK AI Trading quelques semaines, puis décidez.",
+      cta: "Rejoignez notre groupe WhatsApp",
       sub: "Vous gérez un portefeuille plus important ?",
       subCta: { label: "Écrivez-nous sur WhatsApp" },
       carAlt: "Formule 1 NUUK, vue de profil",
     },
-    sticky: "Rejoindre le groupe gratuit",
+    sticky: "Rejoignez notre groupe WhatsApp",
   },
 };

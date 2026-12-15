@@ -134,9 +134,6 @@ export default function Portal({ c }: { c: SiteContent }) {
         ) : (
           <Card title={t.noPanelsTitle}>
             <p className="text-[15px] leading-7 text-body">{t.noPanels}</p>
-            <a href={t.subscribe.href} className={`${btn} mt-5`} onClick={() => setError(null)}>
-              {t.subscribe.label}
-            </a>
           </Card>
         )}
       </div>

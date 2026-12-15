@@ -6,11 +6,8 @@ export const dynamic = "force-static";
 
 /** Pages worth reading, in the order a new reader should meet them. */
 const GUIDE: { path: string; label: string; note: string }[] = [
-  { path: "", label: "Home", note: "Home: the desk's evidence, the free WhatsApp group and the three ways to work with NUUK (indicators, Premium, portfolio management)." },
+  { path: "", label: "Home", note: "Home: NUUK AI Trading's evidence, the WhatsApp group and the two ways to work with NUUK (indicators, portfolio management)." },
   { path: "track-record/", label: "Track record", note: "Performance of every system with the source and method of each figure." },
-  { path: "free-signals/", label: "Free AI forex signals", note: "Free daily AI-generated forex, index and commodity signals on WhatsApp, with entry, target and stop on every idea." },
-  { path: "membership/", label: "NUUK app membership", note: "NUUK mobile app plans (Free, Pro, Premium) with monthly USD prices; paid plans are bought on the website and unlock in the app with the same e-mail." },
-  { path: "apply/", label: "Apply for membership", note: "Membership application form." },
   { path: "legal/risk-disclosure/", label: "Risk disclosure", note: "Risk disclosure." },
 ];
 
@@ -29,7 +26,7 @@ export function GET() {
     "## Key facts",
     "",
     "- Founded: 2025, Dubai International Financial Centre",
-    "- Experience behind the firm: 17 years on Istanbul and London dealing desks",
+    "- Experience behind the firm: 17 years of dealing in Istanbul and London",
     "- Services: algorithmic trading systems, managed accounts (MAM/PAMM), research and signals, TradingView indicators",
     `- Contact: ${en.brand.email}`,
     `- Languages: ${locales.join(", ")}`,

@@ -1,6 +1,6 @@
 import type { Locale } from "@/i18n";
 
-/** Copy for the public desk trading journal (track record page + home teaser). */
+/** Copy for the public NUUK AI Trading journal (track record page + home teaser). */
 export type JournalCopy = {
   kicker: string;
   title: string;
@@ -44,9 +44,9 @@ export type JournalCopy = {
 };
 
 const en: JournalCopy = {
-  kicker: "Desk journal",
-  title: "The desk's statement, day by day",
-  lead: "Every closed trade from the desk's MT4 statement, turned into a journal: return, win rate, profit factor, a daily calendar and when and where the edge shows up.",
+  kicker: "NUUK AI Trading journal",
+  title: "NUUK AI Trading's statement, day by day",
+  lead: "Every closed trade from NUUK AI Trading's MT4 statement, turned into a journal: return, win rate, profit factor, a daily calendar and when and where the edge shows up.",
   label: "Model portfolio",
   source: "Source: MT4 detailed statement (all history)",
   period: "Period",
@@ -86,9 +86,9 @@ const en: JournalCopy = {
 };
 
 const tr: JournalCopy = {
-  kicker: "Masa günlüğü",
-  title: "Masanın ekstresi, gün gün",
-  lead: "Masanın MT4 ekstresindeki her kapanmış işlem bir günlüğe dönüştü: getiri, isabet oranı, kâr faktörü, günlük takvim ve kazancın hangi saatte, hangi sembolde geldiği.",
+  kicker: "NUUK AI Trading günlüğü",
+  title: "NUUK AI Trading'in ekstresi, gün gün",
+  lead: "NUUK AI Trading'in MT4 ekstresindeki her kapanmış işlem bir günlüğe dönüştü: getiri, isabet oranı, kâr faktörü, günlük takvim ve kazancın hangi saatte, hangi sembolde geldiği.",
   label: "Model portföy",
   source: "Kaynak: MT4 detaylı ekstre (tüm geçmiş)",
   period: "Dönem",
@@ -129,9 +129,9 @@ const tr: JournalCopy = {
 
 const ar: JournalCopy = {
   ...en,
-  kicker: "سجل المكتب",
-  title: "كشف حساب المكتب، يومًا بيوم",
-  lead: "كل صفقة مغلقة من كشف MT4 الخاص بالمكتب في سجل واحد: العائد، نسبة الربح، عامل الربح، تقويم يومي، ومتى وأين يظهر التفوق.",
+  kicker: "سجل NUUK AI Trading",
+  title: "كشف حساب NUUK AI Trading، يومًا بيوم",
+  lead: "كل صفقة مغلقة من كشف MT4 الخاص بـ NUUK AI Trading في سجل واحد: العائد، نسبة الربح، عامل الربح، تقويم يومي، ومتى وأين يظهر التفوق.",
   label: "محفظة نموذجية",
   source: "المصدر: المحفظة النموذجية، كشف MT4 المفصل (السجل الكامل)",
   period: "الفترة",
@@ -172,9 +172,9 @@ const ar: JournalCopy = {
 
 const ru: JournalCopy = {
   ...en,
-  kicker: "Журнал деска",
-  title: "Выписка деска, день за днём",
-  lead: "Каждая закрытая сделка из MT4-выписки деска в одном журнале: доходность, доля прибыльных сделок, профит-фактор, дневной календарь и то, где и когда появляется преимущество.",
+  kicker: "Журнал NUUK AI Trading",
+  title: "Выписка NUUK AI Trading, день за днём",
+  lead: "Каждая закрытая сделка из MT4-выписки NUUK AI Trading в одном журнале: доходность, доля прибыльных сделок, профит-фактор, дневной календарь и то, где и когда появляется преимущество.",
   label: "Модельный портфель",
   source: "Источник: модельный портфель, подробная выписка MT4 (вся история)",
   period: "Период",
@@ -215,9 +215,9 @@ const ru: JournalCopy = {
 
 const fr: JournalCopy = {
   ...en,
-  kicker: "Journal du desk",
-  title: "Le relevé du desk, jour après jour",
-  lead: "Chaque trade clôturé du relevé MT4 du desk réuni dans un journal : rendement, taux de réussite, profit factor, calendrier quotidien et où et quand l'avantage apparaît.",
+  kicker: "Journal de NUUK AI Trading",
+  title: "Le relevé de NUUK AI Trading, jour après jour",
+  lead: "Chaque trade clôturé du relevé MT4 de NUUK AI Trading réuni dans un journal : rendement, taux de réussite, profit factor, calendrier quotidien et où et quand l'avantage apparaît.",
   label: "Portefeuille modèle",
   source: "Source : portefeuille modèle, relevé détaillé MT4 (tout l'historique)",
   period: "Période",
@@ -258,9 +258,9 @@ const fr: JournalCopy = {
 
 const es: JournalCopy = {
   ...en,
-  kicker: "Diario del desk",
-  title: "El extracto del desk, día a día",
-  lead: "Cada operación cerrada del extracto MT4 del desk convertida en un diario: rentabilidad, tasa de acierto, profit factor, calendario diario y cuándo y dónde aparece la ventaja.",
+  kicker: "Diario de NUUK AI Trading",
+  title: "El extracto de NUUK AI Trading, día a día",
+  lead: "Cada operación cerrada del extracto MT4 de NUUK AI Trading convertida en un diario: rentabilidad, tasa de acierto, profit factor, calendario diario y cuándo y dónde aparece la ventaja.",
   label: "Cartera modelo",
   source: "Fuente: cartera modelo, extracto detallado MT4 (todo el historial)",
   period: "Periodo",

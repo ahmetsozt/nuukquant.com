@@ -2,7 +2,7 @@ import { en } from "@/content/en";
 import { tr } from "@/content/tr";
 
 /**
- * Desk-note article bodies, keyed by the post slug in en.insights.posts.
+ * NUUK AI Trading note bodies, keyed by the post slug in en.insights.posts.
  * Titles, excerpts and dates stay in the locale content files; bodies live here
  * so they are not shipped inside every page's content payload. A locale without
  * a body here renders the English article and canonicalises to it.
@@ -51,7 +51,7 @@ export const articles: Record<string, Article> = {
       { label: "Trading Economics, gold news (Nov 2026)", href: "https://tradingeconomics.com/commodity/gold/news/600791" },
       { label: "City A.M., gold ETF inflows (Nov 2026)", href: "https://www.cityam.com/?p=2480386" },
     ],
-    related: { href: "/free-signals/", label: { en: "Free signals on gold and FX, with every result", tr: "Altın ve döviz için ücretsiz sinyaller, sonuçlarıyla" } },
+    related: { href: "/track-record/", label: { en: "Track record: every figure with its source", tr: "Performans kaydı: her rakam kaynağıyla" } },
     body: {
       en: [
         "Gold closed at about $4,116 on 9 November. By 19 November it closed at $3,532, almost $600 lower in eight trading sessions, and on 25 November it traded as low as $3,448. From the January record near $5,595 an ounce, the metal has lost about a third of its value.",

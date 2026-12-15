@@ -28,15 +28,9 @@ export function dir(locale: Locale): "ltr" | "rtl" {
 
 /**
  * Turkish pages that live at short root URLs instead of /tr/…, keyed by their
- * locale-less path. The NUUK app and the payment provider link to these, so
- * they must never move. /tr/… copies still render and canonicalise here.
+ * locale-less path. /tr/… copies still render and canonicalise here. None today.
  */
-export const trRootAliases: Readonly<Record<string, string>> = {
-  "/membership/": "/uyelik/",
-  "/membership/thank-you/": "/uyelik/tesekkurler/",
-  "/membership/payment/": "/uyelik/odeme/",
-  "/legal/subscription-terms/": "/abonelik-sartlari/",
-};
+export const trRootAliases: Readonly<Record<string, string>> = {};
 
 /**
  * NUUK Game lives at one root URL per language (src/app/game/ and
@@ -56,7 +50,7 @@ function gameLocale(path: string): GameLocale | null {
   return hit ? (hit[0] as GameLocale) : null;
 }
 
-/** Locale-less path for a Turkish root alias ("/uyelik/" → "/membership/"), or null. */
+/** Locale-less path for a Turkish root alias, or null. */
 function aliasTarget(path: string): string | null {
   const hit = Object.entries(trRootAliases).find(([, alias]) => alias === path);
   return hit ? hit[0] : null;
@@ -76,12 +70,9 @@ export function localeFromPath(pathname: string): Locale {
   const first = pathname.split("/").filter(Boolean)[0] ?? "";
   if (isLocale(first)) return first;
   const normalised = `/${pathname.split("/").filter(Boolean).join("/")}/`;
-  if (aliasTarget(normalised) || trRootPages.has(normalised)) return "tr";
+  if (aliasTarget(normalised)) return "tr";
   return gameLocale(normalised) ?? defaultLocale;
 }
-
-/** Turkish pages served at a root URL that is not an alias of an English path. */
-const trRootPages: ReadonlySet<string> = new Set(["/free-signals/"]);
 
 /** Swap the locale segment of a pathname (used by the language switcher). */
 export function switchLocale(pathname: string, to: Locale): string {

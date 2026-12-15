@@ -10,7 +10,7 @@ const FEED_URL = "/data/daily-pnl.json";
 const BAR_DAYS = 30;
 
 /**
- * Closed P&L strip for the proprietary desk. Reads a JSON feed written by the
+ * Closed P&L strip for NUUK AI Trading. Reads a JSON feed written by the
  * MT5 statement importer (scripts/pnl); renders nothing until real days exist.
  */
 export default function DailyPnl({ c }: { c: SiteContent }) {

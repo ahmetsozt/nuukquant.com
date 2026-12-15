@@ -4,7 +4,7 @@ import { localePath, type Locale } from "@/i18n";
 import { resolve, type LocaleParams } from "@/lib/page";
 
 // Retired 2026-11-30: the home page funnel replaced this page.
-const target = (locale: Locale) => localePath(locale, "/membership/");
+const target = (locale: Locale) => localePath(locale, "/");
 
 export async function generateMetadata({ params }: { params: LocaleParams }): Promise<Metadata> {
   const { locale } = await resolve(params);

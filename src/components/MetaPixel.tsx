@@ -5,7 +5,7 @@ import Script from "next/script";
  * at build time, so local builds and previews stay untracked.
  *
  * Events: PageView on load; Lead when a visitor clicks any link to the NUUK
- * WhatsApp group (the conversion the free-signals ads optimise for).
+ * WhatsApp group (the conversion the ads optimise for).
  * The site is a static export, so each page load is a full navigation.
  */
 export default function MetaPixel() {

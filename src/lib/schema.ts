@@ -110,7 +110,7 @@ export function serviceSchema(name: string, description: string, offers: { name:
   };
 }
 
-/** An ordered list of published items, e.g. the desk notes on the insights page. */
+/** An ordered list of published items, e.g. the NUUK AI Trading notes on the insights page. */
 export function itemListSchema(name: string, items: { name: string; url: string }[]) {
   return {
     "@context": "https://schema.org",
@@ -126,7 +126,7 @@ export function itemListSchema(name: string, items: { name: string; url: string 
   };
 }
 
-/** One desk-note article, tied to the site organization as publisher. */
+/** One NUUK AI Trading note article, tied to the site organization as publisher. */
 export function blogPostingSchema(a: {
   url: string;
   headline: string;
@@ -157,39 +157,5 @@ export function blogPostingSchema(a: {
       worksFor: { "@id": ORG_ID },
     },
     publisher: { "@id": ORG_ID },
-  };
-}
-
-/**
- * NUUK app paid plans as Product + monthly Offer, one node per plan. Prices come
- * from the static plan list the page is built with.
- */
-export function membershipProductsSchema(pageUrl: string, plans: { name: string; priceUsd: number; tagline: string; features: string[] }[]) {
-  return {
-    "@context": "https://schema.org",
-    "@graph": plans.map((p) => ({
-      "@type": "Product",
-      name: `NUUK ${p.name}`,
-      description: `${p.tagline}: ${p.features.join(", ")}.`,
-      brand: { "@type": "Brand", name: "NUUK" },
-      category: "Software subscription",
-      url: pageUrl,
-      offers: {
-        "@type": "Offer",
-        url: pageUrl,
-        price: p.priceUsd.toFixed(2),
-        priceCurrency: "USD",
-        availability: "https://schema.org/InStock",
-        seller: { "@id": ORG_ID },
-        priceSpecification: {
-          "@type": "UnitPriceSpecification",
-          price: p.priceUsd.toFixed(2),
-          priceCurrency: "USD",
-          billingDuration: "P1M",
-          unitCode: "MON",
-          referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" },
-        },
-      },
-    })),
   };
 }

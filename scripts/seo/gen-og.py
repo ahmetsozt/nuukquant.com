@@ -7,19 +7,17 @@ BOLD = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
 REG = "/System/Library/Fonts/Supplemental/Arial.ttf"
 
 PAGES = {
-    "about": ("About NUUK", "Founded in DIFC, Dubai on 17 years of dealing-desk experience"),
+    "about": ("About NUUK", "Founded in DIFC, Dubai on 17 years of dealing experience"),
     "ai-trading": ("AI trading systems", "Built, tested and run on our own capital first"),
     "track-record": ("Track record", "Every figure with its source and method"),
     "portfolio-management": ("Managed accounts", "Your capital stays in your own broker account"),
     "how-we-make-money": ("How we make money", "Four income sources, every fee explained"),
     "brokers": ("Broker partners", "Six regulated brokers, compared independently"),
-    "signals": ("Research and signals", "Desk notes, trade ideas and mentorship"),
+    "signals": ("Research and signals", "NUUK AI Trading notes, trade ideas and mentorship"),
     "education": ("Education", "Webinars and seminars for investors"),
-    "free-signals": ("Free AI forex signals", "Daily signals on Telegram with entry, target and stop"),
     "insights": ("Market insights", "Macro, FX, commodities, indices and crypto"),
     "case-studies": ("Case studies", "How each service works in practice"),
     "investors": ("Investor portal", "Research, signals and reports for subscribers"),
-    "apply": ("Apply for membership", "Choose a plan and open your access"),
     "contact-us": ("Contact", "DIFC, Dubai - reply within one business day"),
     "economic-calendar": ("Economic calendar", "Every release that moves the market"),
 }

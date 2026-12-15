@@ -1,4 +1,3 @@
-import { logSince, prices, signalLog } from "@/data/facts";
 /**
  * Single source of truth for all site copy. Other locales override parts of this
  * object (see src/i18n.ts). Anything marked "[FILL]" is a placeholder waiting for
@@ -91,17 +90,17 @@ export const en = {
   ui: {
     investorLogin: "Investor login",
     pnl: {
-      "kicker": "Proprietary desk",
+      "kicker": "NUUK AI Trading",
       "today": "Closed today",
       "trades": "trades",
       "winRate": "win rate",
       "updated": "Updated",
-      "source": "NUUK's own account, MT5 daily statement, net of commission and swap. Illustrative of the desk only; not a managed-account result."
+      "source": "NUUK's own account, MT5 daily statement, net of commission and swap. Illustrative of NUUK AI Trading only; not a managed-account result."
     },
     contactToOpen: "Open an account with us",
     scrollDown: "Scroll down",
     contact: "Contact",
-    getStarted: "Join Premium",
+    getStarted: "Join our WhatsApp group",
     contactUs: "Contact",
     learnMore: "Learn more",
     language: "Language",
@@ -165,16 +164,13 @@ export const en = {
     },
   },
   nav: [
-    { label: "Free signals", href: "/free-signals/", items: [] },
     { label: "Indicators", href: "https://www.nuukquant.com/indicators/en/", items: [] },
-    { label: "Premium", href: "/membership/", items: [] },
     { label: "Questions", href: "/#s4", items: [] },
   ] as NavGroup[],
   legalLinks: [
     { label: "Risk disclosure", href: "/legal/risk-disclosure/" },
     { label: "Privacy", href: "/legal/privacy/" },
     { label: "Terms", href: "/legal/terms/" },
-    { label: "Subscription terms", href: "/legal/subscription-terms/" },
   ] as NavLink[],
   socials: [
     { label: "LinkedIn", href: "https://www.linkedin.com/company/nuukquant/", icon: "in" },
@@ -188,11 +184,11 @@ export const en = {
       title: "AI trading systems, run on our own capital first",
       lead:
         "We also manage investor accounts and teach investors to trade.",
-      primary: { label: "Join the WhatsApp group", href: "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3" },
+      primary: { label: "Join our WhatsApp group", href: "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3" },
       secondary: { label: "Book a call", href: "/contact-us/" },
       trustLine: ["Own capital in every system", "Based in DIFC, Dubai"],
       trust: [
-        { value: "17", label: "years of Istanbul–London dealing-desk experience behind the firm" },
+        { value: "17", label: "years of Istanbul–London dealing experience behind the firm" },
         { value: "87", label: "strategy variants back-tested since 2026; one live, one in testing and one in development, documented on the AI trading page" },
         { value: "3,000+", label: "investors trained in webinars and seminars" },
       ],
@@ -201,7 +197,7 @@ export const en = {
     markets: {
       "kicker": "Live prices",
       "title": "Markets, right now",
-      "lead": "Live quotes streamed from TradingView: forex, commodities, indices, crypto and the stocks the desk watches. Click any row to open the chart.",
+      "lead": "Live quotes streamed from TradingView: forex, commodities, indices, crypto and the stocks NUUK AI Trading watches. Click any row to open the chart.",
       "tabs": [
         "Forex",
         "Commodities",
@@ -228,7 +224,7 @@ export const en = {
       { icon: "cpu", title: "AI trading systems", body: "Proprietary algorithms coded, tested and run live across FX, indices, commodities and digital assets.", who: "For allocators and technical investors", href: "/ai-trading/" },
       { icon: "chart", title: "Track record", body: "NUUK's own portfolio and the systems' results, reported net of costs with the source and method behind every figure.", who: "For anyone deciding whether to trust NUUK", href: "/track-record/" },
       { icon: "briefcase", title: "Managed accounts", body: "Your capital stays in your own broker account. NUUK trades it under agreed risk limits and a performance fee.", who: "For investors who want it done for them", href: "/portfolio-management/" },
-      { icon: "signal", title: "Signals, reports & education", body: "Daily notes, weekly reports, trade ideas with full reasoning, and live webinars that teach the method.", who: "For traders who want to learn and stay informed", href: "/membership/" },
+      { icon: "signal", title: "Signals, reports & education", body: "Daily notes, weekly reports, trade ideas with full reasoning, and live webinars that teach the method.", who: "For traders who want to learn and stay informed", href: "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3" },
     ],
     record: {
       kicker: "Track record",
@@ -264,7 +260,7 @@ export const en = {
         "note": "Gold held the 4,380–4,400 demand zone after a hot payrolls print while real yields failed to make a new high. Long above 4,392 with the stop under the zone at 4,368; target 4,464 at the prior swing high. Risk 0.5% of equity; halve the position if US CPI prints above 3.4%.",
         "date": "8 Sep 2026 · illustrative example"
       },
-      cta: { label: "See plans", href: "/membership/" },
+      cta: { label: "Join our WhatsApp group", href: "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3" },
     },
     education: {
       kicker: "Education",
@@ -280,10 +276,10 @@ export const en = {
   // {placeholders} are filled in by the components. Group links come from whatsappGroup(locale).
   funnel: {
     hero: {
-      kicker: "The desk publishes every trading day",
+      kicker: "NUUK AI Trading publishes every trading day",
       title: "Our AI systems trade our own capital first",
-      lead: "Discipline, telemetry and rules. Watch the desk in the free group, check the results for yourself, then pick your route.",
-      primary: "Join the free WhatsApp group",
+      lead: "Discipline, telemetry and rules. Watch NUUK AI Trading in our WhatsApp group, check the results for yourself, then pick your route.",
+      primary: "Join our WhatsApp group",
       secondary: "See the evidence",
       carAlt: "NUUK-liveried Formula 1 car in a dark studio",
       teleLabel: "Model portfolio telemetry",
@@ -293,17 +289,17 @@ export const en = {
     sectorsLabel: "Funnel steps",
     sectors: [
       { title: "Evidence", desc: "Every figure sourced" },
-      { title: "Watch free", desc: "WhatsApp group" },
+      { title: "Watch first", desc: "WhatsApp group" },
       { title: "Pick a plan", desc: "From $59 to managed" },
       { title: "Questions", desc: "Where is my money held?" },
-      { title: "Start", desc: "The first step is free" },
+      { title: "Start", desc: "Join the WhatsApp group" },
     ],
     proof: {
       eyebrow: "Sector 1 · Evidence",
       title: "Open telemetry. Every figure has a source.",
-      lead: "The desk's statement is published day by day, net of commission and swap, worst drawdown included.",
+      lead: "NUUK AI Trading's statement is published day by day, net of commission and swap, worst drawdown included.",
       board: "GANN NUUK Trader AI",
-      desk: "XAUUSD & XAGUSD desk",
+      desk: "XAUUSD & XAGUSD",
       pill: "Model portfolio",
       kpis: [
         { label: "Period return", note: "time-weighted · {days} trading days" },
@@ -315,25 +311,23 @@ export const en = {
       curveLabel: "Cumulative return of the model portfolio, day by day",
       daysLabel: "{days} trading days: {green} green, {red} red",
       daysMid: "Green / red days: {green} / {red}",
-      signals: "Since {since}, {published} free signals: {tp} hit target, {sl} stopped out and {cancelled} never reached entry. We publish the misses too.",
-      journal: { label: "Open the desk journal", href: "/track-record/" },
-      fine: "Model portfolio. The curve is drawn from the desk journal's daily closes. Past performance is not indicative of future results.",
+      journal: { label: "Open the NUUK AI Trading journal", href: "/track-record/" },
+      fine: "Model portfolio. The curve is drawn from the daily closes in the NUUK AI Trading journal. Past performance is not indicative of future results.",
     },
     free: {
-      eyebrow: "Sector 2 · Watch free",
+      eyebrow: "Sector 2 · Watch first",
       title: "Watch from the pit wall before you decide",
-      lead: "This is what the group gets every trading day. No membership, no card, no form.",
+      lead: "This is what the group gets every trading day. No card, no form.",
       cards: [
         { tag: "Mornings · 16:00", title: "Market pulse", body: "Gold, silver, the majors and DXY at live prices." },
         { tag: "Every morning", title: "Economic calendar", body: "The day's releases, times and forecasts on one card." },
-        { tag: "End of day", title: "The desk's day", body: "The model portfolio's result, green or red." },
-        { tag: "Session close", title: "Session notes", body: "A short desk note as each trading session ends." },
+        { tag: "End of day", title: "NUUK AI Trading's day", body: "The model portfolio's result, green or red." },
+        { tag: "Session close", title: "Session notes", body: "A short NUUK AI Trading note as each trading session ends." },
       ],
       group: "NUUK. | Groups (EN)",
-      groupNote: "Free · leave whenever you like",
-      groupCta: "Join the group",
+      groupNote: "Leave whenever you like",
+      groupCta: "Join our WhatsApp group",
       extras: [
-        { tag: "Open record", title: "Free signals", body: "Targets, stops and the ones that never triggered", href: "/free-signals/" },
         { tag: "Full history", title: "Track record", body: "Every figure with its source and method", href: "/track-record/" },
         { tag: "TradingView", title: "NUUK Indicators", body: "10 indicators · lifetime licence", href: "https://www.nuukquant.com/indicators/en/" },
       ],
@@ -341,10 +335,9 @@ export const en = {
     plans: {
       eyebrow: "Sector 3 · Pick a plan",
       title: "Shift up a gear when you are ready",
-      lead: "Three routes, from indicators to a managed account. Whichever you choose, your capital stays in your own account.",
+      lead: "Two routes: indicators or a managed account. Whichever you choose, your capital stays in your own account.",
       items: [
         { name: "NUUK Indicators", for: "10 TradingView indicators · lifetime licence", price: "$59–199", note: "all 10 for $449", cta: "Take a look", href: "https://www.nuukquant.com/indicators/en/" },
-        { name: "Premium", for: "Trade ideas with the reasoning, plus a weekly report", price: `$${prices.premium.monthlyUsd}`, note: "per month · USDT", cta: "Apply", href: "/membership/" },
         { name: "Portfolio management", for: "In your own broker account · written risk mandate", price: "By call", note: "25% above the high-water mark", cta: "Talk to us on WhatsApp", href: "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3" },
       ],
     },
@@ -353,29 +346,28 @@ export const en = {
       title: "The first questions people ask",
       items: [
         { q: "Where is my money held?", a: "Always in a broker account opened in your own name. NUUK only receives trading permission; your money never changes hands." },
-        { q: "Do you publish losing days too?", a: "Yes. The desk journal publishes every trading day with its result, and the free signals that hit their stop stay on the record." },
-        { q: "How do I pay?", a: "In USDT for now. Once you apply, we send you the payment details separately." },
+        { q: "Do you publish losing days too?", a: "Yes. The NUUK AI Trading journal publishes every trading day with its result." },
         { q: "Is this investment advice?", a: "No. Everything we share is for information; you make the call, by your own rules." },
       ],
     },
     finish: {
       eyebrow: "Sector 5 · Start",
-      title: "The first lap is free",
-      body: "Join the group, watch the desk for a few weeks, then decide.",
-      cta: "Join the WhatsApp group",
+      title: "Take the first lap",
+      body: "Join the group, watch NUUK AI Trading for a few weeks, then decide.",
+      cta: "Join our WhatsApp group",
       sub: "Running a larger portfolio?",
       subCta: { label: "Talk to us on WhatsApp", href: "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3" },
       carAlt: "NUUK Formula 1 car, side view",
     },
-    sticky: "Join the free group",
+    sticky: "Join our WhatsApp group",
   },
 
   about: {
     "metaTitle": "About NUUK",
-    "metaDescription": "NUUK is an AI-engineered trading and portfolio-management company founded in Dubai's DIFC in 2025, built on seventeen years of Istanbul and London dealing-desk experience.",
+    "metaDescription": "NUUK is an AI-engineered trading and portfolio-management company founded in Dubai's DIFC in 2025, built on seventeen years of Istanbul and London dealing experience.",
     "kicker": "About NUUK",
-    "title": "Seventeen years on the desk. One company built to prove it.",
-    "lead": "NUUK was founded in the Dubai International Financial Centre in 2025 on seventeen years of dealing-desk experience that runs from a London FX brokerage floor in 2009, through Istanbul's institutional desks, to an introducing-broker business of more than 700 clients. That experience became a single conviction: markets reward discipline, not opinion. NUUK turns it into systematic strategies, runs them on its own capital first, and shares the method through managed accounts, research and education.",
+    "title": "Seventeen years in the markets. One company built to prove it.",
+    "lead": "NUUK was founded in the Dubai International Financial Centre in 2025 on seventeen years of dealing experience that runs from a London FX brokerage floor in 2009, through Istanbul's institutional dealing teams, to an introducing-broker business of more than 700 clients. That experience became a single conviction: markets reward discipline, not opinion. NUUK turns it into systematic strategies, runs them on its own capital first, and shares the method through managed accounts, research and education.",
     "facts": [
       {
         "value": "2025",
@@ -383,7 +375,7 @@ export const en = {
       },
       {
         "value": "17",
-        "label": "years of Istanbul–London desk experience behind the firm"
+        "label": "years of Istanbul–London dealing experience behind the firm"
       },
       {
         "value": "1",
@@ -403,11 +395,11 @@ export const en = {
       },
       {
         "title": "Research and signals",
-        "body": "Daily desk notes, a weekly report and trade ideas with the full reasoning, delivered through the investor portal and WhatsApp."
+        "body": "Daily NUUK AI Trading notes, a weekly report and trade ideas with the full reasoning, delivered through the investor portal and WhatsApp."
       },
       {
         "title": "Investor education",
-        "body": "Webinars, seminars and mentorship: more than 3,000 investors trained to read markets with the same discipline the desk uses."
+        "body": "Webinars, seminars and mentorship: more than 3,000 investors trained to read markets with the same discipline NUUK AI Trading uses."
       }
     ],
     "timelineTitle": "The story",
@@ -415,7 +407,7 @@ export const en = {
       {
         "year": "2009",
         "title": "London",
-        "body": "The desk experience behind NUUK begins on an FX brokerage floor in the City: execution, liquidity and client risk, learned from the inside."
+        "body": "The dealing experience behind NUUK begins on an FX brokerage floor in the City: execution, liquidity and client risk, learned from the inside."
       },
       {
         "year": "2011",
@@ -439,7 +431,7 @@ export const en = {
       },
       {
         "year": "Today",
-        "title": "A multilingual desk",
+        "title": "NUUK AI Trading in six languages",
         "body": "An investor portal and a website in six languages, serving investors from Istanbul to the Gulf."
       }
     ],
@@ -500,7 +492,7 @@ export const en = {
     faqTitle: "Common questions",
     faq: [
       { q: "Can I run a system on my own account?", a: "Yes, on a broker account in your own name. You can copy-trade, join a MAM/PAMM structure at the broker, or follow the signal channel and execute yourself. In every case the account stays in your own name." },
-      { q: "What is the minimum capital?", a: "USD 250 for the WhatsApp signals, USD 1,000 for NUUK AI - Premium. Managed MAM/PAMM accounts start at the minimum allocation shown on the managed-accounts page." },
+      { q: "What is the minimum capital?", a: "USD 250 for the WhatsApp signals. Managed MAM/PAMM accounts start at the minimum allocation shown on the managed-accounts page." },
       { q: "Do you share the code?", a: "No. The code stays proprietary. What NUUK publishes is the methodology, the risk rules and the results, each with its source." },
     ],
   },
@@ -518,7 +510,7 @@ export const en = {
       { title: "Max drawdown", body: "Largest peak-to-trough decline in account equity, including open positions." },
       { title: "Profit factor", body: "Gross profit divided by gross loss. Above 1.0 means the strategy made money over the period." },
     ],
-    pending: "Figures are generated from the account's closed-trade history in the MT4 statement. The desk runs as a model portfolio.",
+    pending: "Figures are generated from the account's closed-trade history in the MT4 statement. NUUK AI Trading runs as a model portfolio.",
   },
 
   managed: {
@@ -535,31 +527,19 @@ export const en = {
       { step: "03", title: "Risk mandate", body: "Risk limits are agreed in a written mandate." },
       { step: "04", title: "Reporting", body: "You see every trade in real time in your own account, plus a monthly report and a quarterly review call." },
     ],
-    tiersTitle: "Three ways to allocate",
+    tiersTitle: "Two ways to allocate",
     tiers: [
       {
         "name": "WhatsApp signals",
         "tagline": "The signals reach you; you place the trades",
         "minimum": "USD 250 (a broker account in your own name)",
-        "managementFee": "None; the WhatsApp group is free",
+        "managementFee": "None",
         "performanceFee": "None",
         "lockup": "None; leave whenever you like",
         "structure": "A broker account in your own name; signals arrive on WhatsApp",
         "forWhom": "People starting with a small balance who want to place the trades themselves",
         "join": "Join",
         "joinText": "Hello, I'd like to join the WhatsApp Signals group."
-      },
-      {
-        "name": "NUUK AI - Premium",
-        "tagline": "The systems, inside your own account",
-        "minimum": "USD 1,000",
-        "managementFee": "USD 99 per month",
-        "performanceFee": "25% of weekly net profit",
-        "lockup": "30 days, then withdraw any time",
-        "structure": "MAM / copy-trading pool at the broker",
-        "forWhom": "Self-directed investors who want the systems without running them",
-        "join": "Join",
-        "joinText": "Hello, I'd like to join the NUUK AI - Premium group."
       },
       {
         "name": "Dedicated account",
@@ -669,99 +649,6 @@ export const en = {
     list: [] as Broker[],
   },
 
-  freeSignals: {
-    metaTitle: "NUUK AI Free Forex Signals & Algo Trading",
-    metaDescription: "Free daily AI-generated forex, index and commodity signals in our WhatsApp group. Every idea carries entry, stop and target. Educational content from NUUK's algorithmic trading desk, not investment advice.",
-    brandLine: "NUUK AI · Free Forex Signals & Algo Trading",
-    kicker: "Free signals",
-    title: "Free daily AI forex signals for better-informed trading",
-    lead: "Currency pairs, indices and commodities, scanned by NUUK's algorithmic systems and published free in our WhatsApp group. Every idea carries its entry, target and stop so you can judge it against your own plan.",
-    cta: { label: "Join the free group", href: "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3" },
-    secondary: { label: "See Premium", href: "/membership/" },
-    instruments: [
-      { code: "EUR", name: "EUR/USD" },
-      { code: "USD", name: "US Dollar" },
-      { code: "XAU", name: "Gold" },
-      { code: "OIL", name: "Brent / WTI" },
-      { code: "GBP", name: "GBP/USD" },
-    ],
-    startTitle: "Getting started",
-    chatTitle: "Chat with us",
-    chatLink: "Join our WhatsApp group",
-    chatBody: "Our group is free and runs for educational purposes. We share market analysis and signals so that members learn from them; nothing in the group is investment advice.",
-    chatCta: "Join the free group",
-    dailyTitle: "What arrives each day",
-    daily: [
-      "A short morning note: what matters today and the key levels",
-      "Signals with entry, target and stop in one message",
-      "A one-line reason for every idea, so you learn the logic",
-      "The result of every closed idea, win or loss",
-    ],
-    riskLine: "Forex and CFD trading carries a serious risk of loss and is not suitable for every investor. Past performance is not an indicator of future results.",
-    accessTitle: "Access free daily forex signals",
-    accessBody1: "Receive free forex signals every day to support your own market analysis. They cover currency pairs, indices and commodities, and their purpose is to help you follow market moves more closely.",
-    accessBody2: "Join NUUK to follow the daily signals and market commentary produced by our algorithmic systems and reviewed by the desk. The signals shared are for information only and do not constitute investment advice.",
-    accessCta: "Join the free group",
-    sampleLabel: "Illustrative examples of the message format, not live signals",
-    labels: { entry: "Entry", target: "Target", stop: "Stop", rr: "R:R" },
-    samples: [
-      { instrument: "EUR/USD", direction: "Buy", entry: "1.1720", target: "1.1790", stop: "1.1675", rr: "1:1.6", note: "Bounce from the weekly demand zone while the dollar index stalls under resistance." },
-      { instrument: "XAU/USD", direction: "Buy", entry: "4,392", target: "4,464", stop: "4,368", rr: "1:3", note: "Gold held the 4,380–4,400 zone after payrolls; real yields failed to make a new high." },
-      { instrument: "US100", direction: "Buy", entry: "24,150", target: "24,600", stop: "23,900", rr: "1:1.8", note: "Trend continuation above the 20-day average with breadth improving into the open." },
-    ],
-    howTitle: "How NUUK AI produces a signal",
-    howLead: "The same pipeline that runs our own algorithmic trading systems produces the free ideas. Nothing is hand-picked after the fact.",
-    how: [
-      { title: "Data", body: "Price, volume, volatility and the economic calendar for 40+ instruments, refreshed continuously." },
-      { title: "Models", body: "Trend, mean-reversion and event models score each instrument and agree on a direction, or stay flat." },
-      { title: "Risk filter", body: "Every candidate must show a defined stop, a realistic target and an acceptable risk-reward before it passes." },
-      { title: "Published", body: "Ideas that pass are posted to our WhatsApp group with entry, target, stop and one line of reasoning. Results are logged when they close." },
-    ],
-    communityTitle: "What every member can hold us to",
-    communityLead: "The group is new and we have no member reviews yet. Rather than invent them, here are the four commitments each member can measure us against from day one.",
-    commitments: [
-      { title: "Selective, not daily", body: "We wait for the conditions the systems are built for. Days with no signal are normal and are said out loud." },
-      { title: "Everything in one message", body: "Instrument, direction, entry, target, stop and a one-line reason. Nothing arrives as a bare \"buy\" or \"sell\"." },
-      { title: "Every result, win or loss", body: "Closed ideas are reported with entry, exit and outcome. Losses are posted in the same format as wins." },
-      { title: "The decision stays yours", body: "Signals support your own analysis; they never replace it. Risk is stated on every idea and no result is promised." },
-    ],
-    communityNote: "Member reviews will appear here once real members have shared them. Trading carries a risk of loss.",
-    aimTitle: "Our aim",
-    aim: [
-      "We are building one of the largest algorithmic forex communities. Traders of every experience level come together, learn from each other and follow the market side by side.",
-      "Most people never step into the forex market because they do not know where to start. We are here to change that: daily AI signals, market analysis and a supportive community open to traders at every level.",
-      "We do not give investment advice and we promise no one a result. What we offer is education, daily market analysis and a community that stands beside you while you build your own risk management and your own trading discipline.",
-      "With an average daily turnover of around 9.6 trillion dollars, forex is the largest and most liquid financial market in the world. Join the community and start learning today.",
-    ],
-    aboutTitle: "About NUUK",
-    aboutLead: "NUUK is an AI-engineered trading company in Dubai's DIFC, built on seventeen years of Istanbul and London dealing-desk experience. We explain how the forex market works through plain, usable analysis and test every strategy on a model portfolio before it goes live.",
-    servicesTitle: "What we offer",
-    services: ["AI-generated signals for forex, indices and commodities", "Systematic algo trading systems with a published track record", "Guidance for reading market trends and managing risk"],
-    aboutClose: "We do not believe in shortcuts; we believe in discipline, risk management and a patient learning process. Our aim is to give you the knowledge and the community you need to make your own informed decisions in the forex market.",
-    aboutCta: { label: "See the track record", href: "/track-record/" },
-    faqTitle: "Frequently asked questions",
-    faq: [
-      { q: "What is forex?", a: "Forex is the global market where currency pairs are bought and sold. Traders aim to benefit from moves in exchange rates. As with every kind of trading, there is a risk of loss." },
-      { q: "How does the forex market work?", a: "Every trade is a pair: one currency is bought while the other is sold. Alongside pairs such as EUR/USD, metals like gold and silver and stock indices trade on the same logic. The market is open 24 hours a day on weekdays." },
-      { q: "Which are the major currency pairs?", a: "The most traded pairs are EUR/USD, USD/JPY, GBP/USD, USD/CHF, AUD/USD and USD/CAD. They are called the majors; because their volume is high, their spreads are usually lower." },
-      { q: "What moves forex prices?", a: "Prices react to economic data such as interest-rate decisions, inflation and growth figures, to central-bank statements, to geopolitical events and to the market's overall expectations." },
-      { q: "What is leverage?", a: "Leverage lets you hold a larger position with a small margin. It magnifies losses as much as gains and can cost you the whole amount you deposited, so it has to be used with care." },
-      { q: "What do forex indicators do?", a: "Indicators process price and volume data to help you read market tendencies. They give no certain answer; they are one of several inputs to a decision." },
-      { q: "What is a forex broker?", a: "A broker is the intermediary that gives individual and institutional traders access to the forex market. Choosing one is entirely your decision; always check whether the firm is supervised by a competent authority in your country. NUUK can tell you what to look for when you compare brokers." },
-      { q: "What is a pip?", a: "A pip is the smallest standard price move of a currency pair. It is used to measure the spread between bid and ask, to calculate trading costs and to track profit and loss." },
-      { q: "What is a forex strategy?", a: "A strategy is the set of rules that decides when you enter a trade and when you leave it. A good strategy also defines when you do not trade, and includes risk management." },
-      { q: "How do I start trading forex?", a: "Learn how the market works first, then practise on a demo account before committing real money. Along the way you can join our free WhatsApp group to follow the daily signals and market commentary." },
-      { q: "How much should I invest?", a: "That depends entirely on your financial situation, risk tolerance, experience and goals. Because we do not give investment advice, we cannot suggest an amount. The general rule stands: never trade with money you cannot afford to lose." },
-      { q: "Do I have to follow the signals?", a: "No. Every member is free to assess the market with their own analysis and to open their own trades. The signals exist to support that process and save time; the decision is always yours." },
-      { q: "Is forex risky?", a: "Yes. Forex carries a high risk of loss and a large share of retail traders lose money. There is no such thing as a guaranteed result, and past performance is not an indicator of the future. We share signals, analysis and education to help you make your own decision; the outcome always depends on your choices, your risk management and market conditions." },
-    ],
-    closingTitle: "Smarter trading is waiting for you",
-    closingBody: "Join the free NUUK WhatsApp group and follow the AI signals with the reasoning attached.",
-    closingCta: "Start now",
-    riskTitle: "Risk warning",
-    riskBody: "Forex and CFD trading carries a serious risk of loss and is not suitable for every investor. You could lose all of your deposited capital. The signals, analysis and educational content shared by NUUK are general market commentary; they are not personal investment advice and do not take your circumstances into account. Past performance is not an indicator of future results. Trade only with money you can afford to lose.",
-  },
-
   signals: {
     metaTitle: "Signals & Reports",
     metaDescription: "Daily market notes, weekly reports and trade ideas with full reasoning, delivered on WhatsApp and by email.",
@@ -783,222 +670,8 @@ export const en = {
       { slug: "mentorship", name: "Mentorship", price: "$5,000", period: "per month", features: ["Everything in Signals", "Fortnightly 1:1 review", "Portfolio feedback", "Priority access to webinars"], cta: "Apply", highlight: false },
     ],
     performanceTitle: "Signal performance",
-    performanceNote: `Every signal is logged in public on the free-signals page with entry, stop, target and result. Public log since ${logSince("en-GB")}: ${signalLog.hitRate}% of ${signalLog.triggered} triggered signals reached target before stop.`,
+    performanceNote: "Our track record is public on the track-record page, with every figure, its source and its method.",
     disclaimer: "Signals are educational content and general market commentary. They are not personal investment advice and do not take your circumstances into account.",
-  },
-
-  membership: {
-    metaTitle: "NUUK membership: free WhatsApp group and Premium",
-    metaDescription:
-      "Join the free NUUK WhatsApp signals group or apply for NUUK Premium: real-time signals, full analysis and the NUUK app. Payments are accepted in crypto for now.",
-    kicker: "NUUK membership",
-    title: "Two ways to follow the NUUK Desk",
-    lead: "Start free in our WhatsApp group, or go Premium for real-time signals.",
-    heroCta: { label: "Choose a plan", target: "#plans" },
-    freeCta: "Join the free group",
-    plansTitle: "Choose your plan",
-    plansLead: "Both start with the same short form.",
-    recommended: "Recommended",
-    promo: "October only: first month $49",
-    selected: "Selected",
-    free: "Free",
-    forever: "no time limit",
-    perMonth: "/ month",
-    plans: {
-      free: {
-        name: "Free WhatsApp group",
-        tagline: "Follow the desk every day",
-        features: [
-          "Daily morning note with the key levels",
-          "Signals with entry, target and stop in one message",
-          "One-line reasoning for every idea",
-          "Every closed result posted, win or loss",
-        ],
-        cta: "Join for free",
-      },
-      premium: {
-        name: "Premium",
-        tagline: "Real-time, in the NUUK app",
-        everything: "Everything in the free group, plus:",
-        cta: "Apply for Premium",
-      },
-    },
-    cryptoNote: "For now we accept payments in crypto only (stablecoins such as USDT). The address is shown on your private payment page after you apply.",
-    custodyNote: "The payment is the membership fee only. NUUK never accepts investment money: you always fund a broker account in your own name.",
-    form: {
-      title: "Membership application",
-      leadFree: "Fill in your details; the group link opens straight away.",
-      leadPremium: "Fill in your details; your payment page opens next.",
-      plan: "Plan",
-      name: "Full name",
-      namePh: "First and last name",
-      phone: "Phone (WhatsApp)",
-      phonePh: "+971 50 123 4567",
-      phoneHint: "{country} mobile: {n} digits, e.g. {example}",
-      country: "Country code",
-      email: "E-mail",
-      emailPh: "you@example.com",
-      emailHint: "Premium opens in the NUUK app for this address.",
-      funding: "Planned funding amount (USD)",
-      fundingPh: "e.g. 5000",
-      fundingHint: "How much you plan to trade with, so we can suggest a suitable broker account. You fund your own broker account; NUUK never holds client money.",
-      consent: "I have read the {privacy} and agree that NUUK processes my application details.",
-      consentPremium: "I have read the {privacy} and the {terms} and agree that NUUK processes my application details.",
-      privacy: "privacy policy",
-      terms: "subscription terms",
-      risk: "I understand that signals are general market commentary, not investment advice, and that leveraged trading can lose me money ({risk}).",
-      riskLink: "risk disclosure",
-      submit: "Send application",
-      submitting: "Sending…",
-      close: "Close",
-      errors: {
-        generic: "Something went wrong. Please try again or write to info@nuukquant.com.",
-        network: "We could not reach the server. Check your connection and try again.",
-        rate: "Too many attempts. Please wait a few minutes and try again.",
-        name: "Enter your first and last name.",
-        nameChars: "Use letters only in your name.",
-        nameFake: "This does not look like a real name. Please enter your own name.",
-        phone: "This is not a valid number for {country}. Check it and try again.",
-        phoneShort: "{country} mobile numbers have {n} digits; you entered {d}.",
-        phoneLong: "{country} mobile numbers have {n} digits; you entered {d}.",
-        phoneNotMobile: "Enter a mobile number: the group runs on WhatsApp.",
-        phonePattern: "This number does not look real (repeated or consecutive digits). Enter your own number.",
-        phoneCountry: "Choose a country or type the number with its + country code.",
-        email: "Enter a valid e-mail address, e.g. name@gmail.com.",
-        emailPlaceholder: "This is a sample address. Enter your real e-mail.",
-        emailDisposable: "Temporary e-mail addresses are not accepted.",
-        emailFake: "This address does not look real. Enter your own e-mail.",
-        emailTypo: "Did you mean {suggestion}?",
-        emailUseSuggestion: "Use it",
-        emailNoMx: "This domain does not receive e-mail. Check the address.",
-        funding: "Enter an amount in whole US dollars (0 or more).",
-        consent: "Please accept the privacy policy.",
-        risk: "Please confirm the risk statement.",
-      },
-      freeDoneTitle: "You are in",
-      freeDoneBody: "Tap below to join the free NUUK WhatsApp group. We also e-mailed you the link. Reference: {ref}",
-      joinGroup: "Open the WhatsApp group",
-      unavailable: "Applications are offline for a moment. Write to info@nuukquant.com and we will add you by hand.",
-    },
-    payment: {
-      metaTitle: "Premium payment",
-      kicker: "NUUK Premium",
-      title: "Complete your Premium payment",
-      lead: "Hi {name}, send the amount below to one of our addresses, then share the transaction hash so we can verify it.",
-      cryptoOnly: "For now we accept payments in crypto only.",
-      amount: "Amount",
-      amountValue: "{price} USDT",
-      amountHint: "Send exactly {price} USDT (or USDC on the same network). Network fees are paid by the sender.",
-      ref: "Reference",
-      status: "Status",
-      statuses: {
-        new: "Received",
-        awaiting_payment: "Waiting for payment",
-        payment_submitted: "Payment reported, being verified",
-        paid: "Paid, Premium confirmed",
-        joined: "Active",
-        rejected: "Closed",
-        cancelled: "Cancelled",
-      },
-      walletsTitle: "Payment addresses",
-      network: "Network",
-      copy: "Copy address",
-      copied: "Copied",
-      qrAlt: "QR code of the {network} address",
-      noWallet: "The payment address is being prepared. We will e-mail it to you within 24 hours; there is nothing else to do for now.",
-      warnings: [
-        "Use exactly the network shown next to the address. Coins sent on another network or to another address may be lost for good.",
-        "NUUK will never ask you to send investment money or to pay to an address other than the ones on this page.",
-      ],
-      txTitle: "Report your payment",
-      txLead: "After sending, paste the transaction hash (TxID) from your wallet or exchange. We verify it on-chain, usually within 24 hours, and e-mail you when Premium is active.",
-      txNetwork: "Network you used",
-      txHash: "Transaction hash (TxID)",
-      txHashPh: "Paste the TxID",
-      txSubmit: "Send payment details",
-      txSending: "Sending…",
-      txSent: "Thanks. We received your payment details and will confirm by e-mail once it is verified.",
-      txError: "Check the network and the TxID and try again.",
-      paidBody: "Your payment is verified. Sign in to the NUUK app with {email} to use Premium.",
-      paidEmailNote: "the e-mail address you applied with",
-      invalid: "This payment link is not valid or has expired. Apply again from the membership page or write to info@nuukquant.com.",
-      loading: "Loading your payment details…",
-      back: "Back to membership",
-      help: "Questions about your payment? Write to info@nuukquant.com and mention your reference.",
-    },
-    features: {
-      markets: "Markets and watchlist",
-      calendar_news: "Economic calendar and news",
-      academy: "Academy and tools",
-      signals_delayed: "Desk signals (15-min delay)",
-      signals_realtime: "Real-time Desk signals",
-      push_signals: "Signal push notifications",
-      analysis_full: "All NUUK analysis",
-      price_alerts: "Price alerts",
-      copy_demo_paper: "Auto-copy to demo MT5 / paper accounts",
-      risk_panel: "Per-account risk panel",
-      execution_reports: "Execution reports",
-      broker_partner: "Real account at a broker",
-      priority_support: "Priority support",
-    },
-    stepsTitle: "How it works",
-    steps: [
-      { title: "Choose a plan and fill in the form", body: "Name, phone, e-mail and the amount you plan to trade with. It takes a minute." },
-      { title: "Free: join the group. Premium: pay in crypto", body: "The free plan opens the WhatsApp group straight away. Premium shows your private payment page with our addresses." },
-      { title: "We confirm by e-mail", body: "Once the payment is verified on-chain, Premium opens in the NUUK app for the e-mail you applied with." },
-    ],
-    appTitle: "Download the NUUK app",
-    appLead: "Markets, calendar, academy and the NUUK Desk in one app. Free to download; Premium opens for the e-mail you applied with.",
-    faqTitle: "Frequently asked",
-    faq: [
-      {
-        q: "Which payment methods do you accept?",
-        a: "For now, crypto only: stablecoins such as USDT on the networks listed on your payment page. Card payments will come later. The payment covers the membership fee only.",
-      },
-      {
-        q: "How do I get Premium in the app?",
-        a: "Apply with the e-mail you use (or will use) in the NUUK app and pay from your private payment page. After we verify the transaction, Premium opens for that e-mail and we let you know by e-mail, usually within 24 hours.",
-      },
-      {
-        q: "Why do you ask how much I plan to fund?",
-        a: "So we can suggest a suitable broker account. You always fund a broker account in your own name; NUUK never accepts or holds investment money.",
-      },
-      {
-        q: "Does Premium renew automatically?",
-        a: "No. Crypto payments do not renew by themselves. We e-mail you before the month ends; if you do not pay again, the account returns to the free features.",
-      },
-      {
-        q: "Is the WhatsApp group really free?",
-        a: "Yes. Fill in the form, choose the free plan and the group link opens. You can leave the group at any time.",
-      },
-    ],
-    fine: [
-      "Signals and analysis are general market commentary, not personal investment advice.",
-      "Past performance is not a guarantee of future results. Leveraged products carry a high risk of loss.",
-      "In-app auto-copy is for demo and paper accounts. Real-account copying runs only through the broker.",
-    ],
-    legalTitle: "Terms and policies",
-    legal: [
-      { label: "Subscription terms", href: "/legal/subscription-terms/" },
-      { label: "Terms of use", href: "/legal/terms/" },
-      { label: "Privacy policy", href: "/legal/privacy/" },
-      { label: "Risk disclosure", href: "/legal/risk-disclosure/" },
-    ] as NavLink[],
-    support: "info@nuukquant.com",
-    thanks: {
-      metaTitle: "Membership confirmed",
-      kicker: "NUUK membership",
-      title: "Membership confirmed",
-      lead: "Your Premium membership is active. Open the app and sign in with the e-mail you applied with.",
-      stepsTitle: "Next steps",
-      steps: [
-        { title: "Open the NUUK app", body: "Download it below if it is not on your phone yet." },
-        { title: "Sign in with the e-mail you applied with", body: "Enter the 6-digit code we send you; Premium is already on the account." },
-        { title: "Keep your confirmation e-mail", body: "It carries your reference and payment details." },
-      ],
-      help: "Premium not active? Write to info@nuukquant.com from the e-mail you applied with and mention your reference.",
-      back: { label: "Back to membership", href: "/membership/" },
-    },
   },
 
   education: {
@@ -1015,7 +688,7 @@ export const en = {
         "title": "Weekly market briefing: gold, indices and the Fed",
         "format": "Online webinar",
         "language": "English",
-        "price": "Free",
+        "price": "WhatsApp group",
         "seats": "100",
         "href": "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3"
       },
@@ -1056,7 +729,7 @@ export const en = {
   },
 
   insights: {
-    notesTitle: "Desk notes",
+    notesTitle: "NUUK AI Trading notes",
     newsTitle: "Market news, live",
     newsLead: "Headlines and analysis from professional newswires and TradingView contributors, streamed as they publish. Times in your local zone.",
     techTitle: "Technical snapshot",
@@ -1065,32 +738,23 @@ export const en = {
     metaTitle: "Insights",
     metaDescription: "Market commentary on macro, FX, commodities, indices, crypto and AI in trading.",
     kicker: "Insights",
-    title: "Notes from the desk",
+    title: "Notes from NUUK AI Trading",
     tabs: ["All", "Macro", "FX", "Commodities", "Indices", "Crypto", "AI"],
     // Article pages (/insights/<slug>/); bodies live in src/content/articles.ts so they stay out of every page's payload.
     author: {
       name: "Ahmet Öztürk",
       role: "Founder, NUUK",
       href: "https://ahmetsozturk.com/",
-      bio: "Ahmet Öztürk founded NUUK, the Dubai-based firm behind its AI trading systems and model portfolio, and writes the desk notes.",
+      bio: "Ahmet Öztürk founded NUUK, the Dubai-based firm behind its AI trading systems and model portfolio, and writes the NUUK AI Trading notes.",
     },
     published: "Published",
     updated: "Updated",
     sourcesTitle: "Sources",
     relatedTitle: "On the site",
-    backLabel: "All desk notes",
+    backLabel: "All NUUK AI Trading notes",
     articleNote: "General market commentary, not investment advice. NUUK and its founder may hold positions in the instruments discussed. Past price moves do not indicate future results.",
     riskLinkLabel: "Risk disclosure",
     posts: [
-      {
-        "title": "22 free signals, 12 never triggered: what our record shows",
-        "excerpt": "Since 21 October: 6 targets, 4 stops and 12 entries never reached. A 60% hit rate on triggered signals and +5.15R in total. We publish the misses too.",
-        "category": "AI",
-        "date": "2026-11-25",
-        "tone": "crypto",
-        "href": "/free-signals/",
-        "slug": ""
-      },
       {
         "title": "A December Fed hike is priced in. The minutes explain why",
         "excerpt": "October payrolls came in at 165K against 65K expected and core CPI rose 0.3%. The minutes show two officials already wanted a hike, and Waller floated 50 bp.",
@@ -1102,7 +766,7 @@ export const en = {
       },
       {
         "title": "Gold gives back $600 in two weeks",
-        "excerpt": "From about $4,120 on 9 November to near $3,530: a stronger dollar and December hike bets pushed gold to its lowest level in more than a year. The levels the desk is watching now.",
+        "excerpt": "From about $4,120 on 9 November to near $3,530: a stronger dollar and December hike bets pushed gold to its lowest level in more than a year. The levels NUUK AI Trading is watching now.",
         "category": "Commodities",
         "date": "2026-11-25",
         "tone": "metals",
@@ -1154,7 +818,7 @@ export const en = {
       },
       {
         "title": "Paid on net profit",
-        "body": "On dedicated accounts, performance fees are charged only on realised profit above the high-water mark, so losses are recovered before we earn again. NUUK AI - Premium charges 25% of each week's net profit."
+        "body": "On dedicated accounts, performance fees are charged only on realised profit above the high-water mark, so losses are recovered before we earn again."
       },
       {
         "title": "Nothing hidden",
@@ -1177,13 +841,13 @@ export const en = {
       {
         "title": "Portfolio management",
         "share": "Management and performance fees",
-        "body": "Three structures. The WhatsApp signals group is free, with no subscription and no performance fee. NUUK AI - Premium (from USD 1,000) charges USD 99 per month plus 25% of weekly net profit. The dedicated account (from USD 250,000) charges USD 1,000 per month plus 25% of profits above the high-water mark, after the management fee.",
+        "body": "Two structures. The WhatsApp signals group has no subscription and no performance fee. The dedicated account (from USD 250,000) charges USD 1,000 per month plus 25% of profits above the high-water mark, after the management fee.",
         "how": "Deducted by the broker from your account and shown on every statement"
       },
       {
         "title": "Research and education",
         "share": "Subscriptions and workshops",
-        "body": "Signal and research plans at USD 750, 1,000 and 5,000 per month, plus paid workshops and corporate training. Weekly webinars stay free.",
+        "body": "Signal and research plans at USD 750, 1,000 and 5,000 per month, plus paid workshops and corporate training.",
         "how": "Fixed subscription or ticket price, paid in advance"
       }
     ],
@@ -1222,7 +886,7 @@ export const en = {
     "faq": [
       {
         "q": "Do you earn anything if my account loses money?",
-        "a": "Only the monthly management fee, which is disclosed before you sign. NUUK AI - Premium charges its performance fee on weekly net profit, so a losing week carries no performance fee. The dedicated account charges no performance fee until the loss is recovered."
+        "a": "Only the monthly management fee, which is disclosed before you sign. The dedicated account charges no performance fee until the loss is recovered."
       },
       {
         "q": "Is there a conflict of interest?",
@@ -1281,7 +945,7 @@ export const en = {
     "accessTitle": "Request portal access",
     "accessBody": "Reports are sent to the email on your mandate. To change the address, add a second recipient or request a report you cannot find, contact us with your account number.",
     "accessCta": {
-      "label": "Contact the desk",
+      "label": "Contact NUUK AI Trading",
       "href": "/contact-us/"
     },
     "faqTitle": "Access and withdrawals",
@@ -1292,7 +956,7 @@ export const en = {
       },
       {
         "q": "Can I withdraw at any time?",
-        "a": "NUUK AI - Premium: after the first 30 days, at any time. Dedicated account: with 30 days' notice, so open positions can be closed in an orderly way. Withdrawals are made by you, in the broker portal."
+        "a": "Yes, with 30 days' notice on a dedicated account, so open positions can be closed in an orderly way. Withdrawals are made by you, in the broker portal."
       },
       {
         "q": "Where do I see the fees you charged?",
@@ -1451,17 +1115,13 @@ export const en = {
     "welcome": "Signed in as",
     "signOut": "Sign out",
     "noPanelsTitle": "No panels on this account yet",
-    "noPanels": "Your account exists but no panel has been assigned. If you subscribed today, allow a few hours; otherwise choose a plan below.",
-    "subscribe": {
-      "label": "See subscription plans",
-      "href": "/membership/"
-    },
+    "noPanels": "Your account exists but no panel has been assigned. If you subscribed today, allow a few hours.",
     "empty": "Nothing published yet.",
     "error": "Something went wrong.",
     "panelNames": {
       research: "Research & reports",
       "signals": "Signal feed",
-      "daily-pnl": "Desk P&L",
+      "daily-pnl": "NUUK AI Trading P&L",
       "reports": "My reports",
       "education": "Session library"
     },
@@ -1539,56 +1199,6 @@ export const en = {
       "noUser": "No user with that email; invite them first."
     }
   },
-  apply: {
-    "metaTitle": "Apply for membership",
-    "kicker": "Membership",
-    "title": "Apply, then choose your plan",
-    "lead": "Tell us who you are and which plan you want. We review every application within one business day, send the payment link, and open your panels once payment clears.",
-    "link": {
-      "label": "Apply for membership",
-      "href": "/apply/"
-    },
-    "form": {
-      "plan": "Plan",
-      "fullName": "Full name",
-      "email": "Email",
-      "phone": "Phone (with country code)",
-      "country": "Country of residence",
-      "experience": "Trading experience",
-      "experiences": [
-        "Under 1 year",
-        "1–3 years",
-        "3–10 years",
-        "10+ years"
-      ],
-      "capital": "Capital you trade with",
-      "capitals": [
-        "Under USD 10,000",
-        "USD 10,000 – 50,000",
-        "USD 50,000 – 250,000",
-        "Over USD 250,000"
-      ],
-      "message": "Anything we should know (optional)",
-      "terms": "I accept the terms of use and the privacy policy.",
-      "risk": "I have read the risk disclosure and understand that past performance is not a guarantee of future results.",
-      "submit": "Submit application",
-      "sending": "Submitting…",
-      "errorRequired": "Please fill in the required fields and tick both acknowledgements.",
-      "errorEmail": "Please enter a valid email address.",
-      "error": "The application could not be submitted. Please email us."
-    },
-    "success": {
-      "title": "Application received",
-      "body": "We review applications within one business day and email the payment link to the address you gave. Your panels open within 24 hours of payment, and you sign in at the investor portal with the same email.",
-      "pay": "Proceed to payment",
-      "portal": "Investor portal"
-    },
-    "steps": [
-      "Apply",
-      "Payment link by email",
-      "Panels open, sign in"
-    ]
-  },
   contact: {
     metaTitle: "Contact",
     metaDescription: "Book a call or send an enquiry.",
@@ -1641,7 +1251,6 @@ export const en = {
       body: [
         "This policy explains what personal data NUUK Quant (\"NUUK\", \"we\") collects through nuukquant.com, why, and what rights you have. Last updated 6 October 2026.",
         "Data you give us. When you contact us by email, WhatsApp or the enquiry form, we receive the details you send: name, email address, phone number and the content of your message. The enquiry form opens your own email client; nothing you type is stored on this website.",
-        "Membership applications. The full name, phone, e-mail, planned funding amount, consent time, IP address and browser details you submit in the nuukquant.com/membership form, and for Premium the network and transaction hash (TxID) you report, are stored to process your application, verify your payment and open Premium. They are kept on the NUUK server and in a Google Sheets file only NUUK can access; application and payment e-mails are sent through Resend. Crypto transactions remain permanently on public blockchains and cannot be erased.",
         "Data collected automatically. We use Google Analytics 4 with IP anonymisation to understand how the site is used: pages viewed, approximate location, device type and which buttons are clicked (for example a broker link or a plan). This data is aggregated and does not identify you by name. You can block it with a browser setting or an ad blocker.",
         "Cookies and visitor analytics. Google Analytics may set cookies to distinguish sessions. Apollo.io records page visits and, where the visit comes from a business network, may identify the company behind the IP address; Apollo also enriches business email addresses entered into our forms with publicly available company data. We use the Meta Pixel to measure our ads: it sends page views and clicks to our WhatsApp group to Meta Platforms (Facebook/Instagram), which processes them under its own privacy policy and may store them outside your country. All of these may set cookies. Third-party sites you open from our links (brokers, WhatsApp, social networks) apply their own policies. Live market quotes on this site are embedded TradingView widgets, which load from TradingView's servers and may set their own cookies under TradingView's privacy policy. You can block all of these with a browser extension or by disabling third-party scripts; the site works without them.",
         "Why we process data. To answer your enquiry, to provide services you have asked for (managed accounts, signals, education), to meet legal and regulatory obligations, and to improve the website. The legal basis is your consent, the performance of an agreement with you, or our legitimate interest in running the business.",
@@ -1663,34 +1272,18 @@ export const en = {
         "Changes and governing law. We may change these terms and the website at any time; the current version is always published here. These terms are governed by the laws applicable in the Dubai International Financial Centre, and disputes are subject to the jurisdiction of the DIFC Courts.",
       ],
     },
-    // Subscription terms for NUUK app memberships (approved by the founder 2026-10-05).
-    "subscription-terms": {
-      title: "Subscription terms",
-      body: [
-        "These terms apply to NUUK Premium membership bought from NUUK Quant (Dubai International Financial Centre, Dubai, United Arab Emirates) on nuukquant.com. They add to the website terms of use and the risk disclosure. The free WhatsApp group is not covered by these terms. Last updated 6 October 2026.",
-        "Application. Premium starts with the application form on nuukquant.com/membership (full name, phone, e-mail and the amount you plan to fund). After you apply, a private payment page opens and the same details are e-mailed to you.",
-        "Fee and payment method. Premium costs 99 US dollars a month. For now payments are accepted in crypto only, by sending a US-dollar stablecoin such as USDT or USDC to one of the networks and addresses shown on your payment page. Network fees are paid by the sender. Transfers on the wrong network, to the wrong address or for the wrong amount may not be recoverable, and NUUK is not liable for such losses. NUUK never asks for payment to any address other than those on your payment page.",
-        "Membership fee only. This payment is the membership fee only. NUUK does not accept, hold or manage investment money; you always fund a broker account opened in your own name. The funding amount you enter in the form is used only to suggest a suitable account set-up.",
-        "Activation. After you report the transaction hash (TxID) on your payment page we verify the transfer on-chain, usually within 24 hours. Premium then opens on the NUUK app account that uses the e-mail address you applied with, and we send a confirmation by e-mail. Sign in to the app with that address.",
-        "Term and renewal. Each payment covers one month of Premium from the confirmation date. Crypto payments do not renew automatically: we send a reminder before the period ends, and if no new payment arrives the account returns to the free features.",
-        "Refunds. Payments for a verified period, including part months, are not refunded unless the applicable law requires it. For crypto refunds, network fees and exchange-rate differences may be passed on to the recipient.",
-        "Price changes. We may change the membership price. A new price is announced by e-mail at least 30 days before your next period starts.",
-        "What the membership includes. Access to app features: markets, calendar and news, academy, real-time Desk signals and analysis, price alerts and automatic copying to demo MT5 or paper accounts. Signals and analysis are general market commentary, not personal investment advice. In-app auto-copy is for demo and paper accounts; real-account copying is done only through our licensed partner broker under its own agreements. Past performance is not a guarantee of future results; leveraged products carry a high risk.",
-        "Contact. Questions about payments or membership, with your reference: info@nuukquant.com.",
-      ],
-    },
   },
 
   ctaBand: {
     title: "Ready to start?",
-    body: "Four steps from your first message to a plan of your own. The first one is free.",
+    body: "Four steps from your first message to a plan of your own.",
     steps: [
-      { title: "Join the WhatsApp group", body: "Free. The daily market pulse, the economic calendar and the desk's model portfolio, posted every trading day." },
-      { title: "Follow the desk", body: "Read the notes for a few weeks and compare them with the desk journal before you decide anything." },
-      { title: "Choose your path", body: "Stay in the free group, move up to Premium, or learn the method in the Masterclass." },
+      { title: "Join our WhatsApp group", body: "The daily market pulse, the economic calendar and the NUUK AI Trading model portfolio, posted every trading day." },
+      { title: "Follow NUUK AI Trading", body: "Read the notes for a few weeks and compare them with the NUUK AI Trading journal before you decide anything." },
+      { title: "Choose your path", body: "Stay in the WhatsApp group or learn the method in the Masterclass." },
       { title: "Trade by your own rules", body: "Follow the plan, review results monthly, and never take a trade you cannot explain." },
     ],
-    cta: { label: "Join the WhatsApp group", href: "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3" },
+    cta: { label: "Join our WhatsApp group", href: "https://chat.whatsapp.com/FoPe3XGYWyDFJniNiZA1q3" },
   },
 
   footer: {
@@ -1770,7 +1363,7 @@ export const en = {
 
   performance: [
     {
-      "name": "GANN NUUK Trader AI — XAUUSD & XAGUSD desk",
+      "name": "GANN NUUK Trader AI — XAUUSD & XAGUSD",
       "source": "Model portfolio · MT4 detailed statement, 3 Nov 2026",
       "verifiedHref": "",
       "status": "model",
@@ -1871,37 +1464,6 @@ export const en = {
         }
       ],
       series: [100, 102, 105, 104, 108, 111, 110, 114, 117, 116, 120, 123, 125],
-    },
-    {
-      name: "Signal log — closed ideas",
-      source: "Public log on the free-signals page",
-      verifiedHref: "",
-      status: "pending",
-      since: signalLog.since,
-      updated: signalLog.updated,
-      stats: [
-        {
-          "label": "Win rate",
-          "value": `${signalLog.hitRate}%`,
-          "tone": "up"
-        },
-        {
-          "label": "Triggered signals",
-          "value": String(signalLog.triggered),
-          "tone": "neutral"
-        },
-        {
-          "label": "Channel",
-          "value": "WhatsApp",
-          "tone": "neutral"
-        },
-        {
-          "label": "Log",
-          "value": "Public",
-          "tone": "neutral"
-        }
-      ],
-      series: [100, 102, 104, 103, 106, 108, 111, 110, 113, 115, 118, 120, 121],
     },
     {
       "name": "NUUK Trend Ensemble — walk-forward backtest",

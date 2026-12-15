@@ -24,15 +24,10 @@ export function pageUrl(locale: Locale, path: string): string {
 /**
  * Content section behind pages that some locales have not translated yet; there
  * the page renders the English fallback (SEO audit Y3). Unlisted paths count as
- * translated. noindex pages (portal, membership payment and thank-you) are left
- * out on purpose: a cross-page canonical next to noindex is a mixed signal.
+ * translated. noindex pages (portal) are left out on purpose: a cross-page
+ * canonical next to noindex is a mixed signal.
  */
-const SECTION: Record<string, readonly string[]> = {
-  "free-signals/": ["freeSignals"],
-  "apply/": ["apply"],
-  "membership/": ["membership"],
-  "legal/subscription-terms/": ["legal", "subscription-terms"],
-};
+const SECTION: Record<string, readonly string[]> = {};
 
 /** False when this locale's copy of the page is the English fallback. */
 export function hasPage(locale: Locale, path: string): boolean {

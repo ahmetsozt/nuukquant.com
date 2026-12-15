@@ -2,7 +2,6 @@ import Button from "@/components/ui/Button";
 import FunnelRails from "@/components/funnel/FunnelRails";
 import StickyJoin from "@/components/funnel/StickyJoin";
 import type { SiteContent } from "@/content/en";
-import freeSignals from "@/data/free-signals.json";
 import { whatsappGroup, type Locale } from "@/i18n";
 import { deskJournal, journalFormat, NUMBER_LOCALES } from "@/lib/deskJournal";
 import s from "./funnel.module.css";
@@ -12,35 +11,28 @@ function fill(tpl: string, vars: Record<string, string>): string {
   return tpl.replace(/\{(\w+)\}/g, (m, k: string) => vars[k] ?? m);
 }
 
-const PLAN_LABELS = ["plan_indicators", "plan_premium", "plan_managed"];
-const HIGHLIGHT = 1; // Premium
+const PLAN_LABELS = ["plan_indicators", "plan_managed"];
+const HIGHLIGHT = 1; // Portfolio management
 const BAR_WIDTHS = ["100%", "80%", "60%", "40%", "22%"];
 
-/** Home page as a sales funnel: hero → S1 proof → S2 free → S3 plans → S4 FAQ → S5 finish. */
+/** Home page as a sales funnel: hero → S1 proof → S2 watch → S3 plans → S4 FAQ → S5 finish. */
 export default function FunnelHome({ c, locale }: { c: SiteContent; locale: Locale }) {
   const t = c.funnel;
   const group = whatsappGroup(locale);
   const f = journalFormat(locale);
   const tag = NUMBER_LOCALES[locale];
   const short = new Intl.DateTimeFormat(tag, { day: "numeric", month: "short", timeZone: "UTC" });
-  const dayMonth = new Intl.DateTimeFormat(tag, { day: "numeric", month: "long", timeZone: "UTC" });
   const sum = deskJournal.summary;
   const daily = deskJournal.daily;
   const perf = c.performance[0].stats;
   const maxDd = perf[4].value; // localised "13.61%" from the track-record card; the journal holds USD only
   const period = perf[0].value.split(" · ")[0];
-  const sig = freeSignals.summary;
   const vars = {
     days: f.int(sum.days),
     trades: f.int(sum.trades),
     wins: f.int(Math.round(sum.trades * sum.winRate)),
     green: f.int(sum.greenDays),
     red: f.int(sum.redDays),
-    since: dayMonth.format(new Date(sig.since)),
-    published: f.int(sig.published),
-    tp: f.int(sig.tp),
-    sl: f.int(sig.sl),
-    cancelled: f.int(sig.cancelled),
   };
 
   // Cumulative return curve from the journal's daily closes, scaled to a 600×150 box.
@@ -55,7 +47,6 @@ export default function FunnelHome({ c, locale }: { c: SiteContent; locale: Loca
     { v: maxDd },
   ];
   const kpis = [f.pct(sum.twrPct, 2), f.money(sum.net), f.pct(sum.winRate * 100, 1, false), f.ratio(sum.profitFactor), maxDd];
-  const netR = `${sig.netR > 0 ? "+" : ""}${f.ratio(sig.netR)}R`;
 
   return (
     <div className={`${s.root} bg-ink`}>
@@ -167,10 +158,6 @@ export default function FunnelHome({ c, locale }: { c: SiteContent; locale: Loca
               </div>
             </div>
             <div className={s.proof2}>
-              <div className={`${s.big} num`}>
-                <span dir="ltr">{netR}</span>
-              </div>
-              <p>{fill(t.proof.signals, vars)}</p>
               <a className={s.tl} href={t.proof.journal.href}>
                 {t.proof.journal.label} <span className="inline-block rtl:rotate-180">→</span>
               </a>
@@ -179,7 +166,7 @@ export default function FunnelHome({ c, locale }: { c: SiteContent; locale: Loca
           </div>
         </section>
 
-        {/* S2 · watch free */}
+        {/* S2 · watch first */}
         <section className={`${s.stage} ${s.st2}`} id="s2" data-sector aria-labelledby="s2-h">
           <div className={s.wrap}>
             <p className={s.eyebrow}>{t.free.eyebrow}</p>

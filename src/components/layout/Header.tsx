@@ -35,7 +35,6 @@ export default function Header({ c, locale }: { c: SiteContent; locale: Locale }
   const [open, setOpen] = useState(false);
   const pathname = usePathname() || "/";
   const contactHref = whatsappGroup(localeFromPath(pathname));
-  const startHref = localePath(locale, "/membership/");
   const homeHref = locale === "en" ? "/" : `/${locale}/`;
   const quick = [
     { label: c.ui.whatsappChannel, href: c.brand.whatsappChannel || contactHref },
@@ -120,7 +119,7 @@ export default function Header({ c, locale }: { c: SiteContent; locale: Locale }
             <Link href={contactHref} className="hidden px-2 text-[14px] xl:inline font-medium text-white/85 hover:text-white">
               {c.ui.contact}
             </Link>
-            <Button href={startHref} variant="header" size="sm" className="py-3.5 text-[15px]" event="cta_click" eventLabel="header">
+            <Button href={contactHref} variant="header" size="sm" className="py-3.5 text-[15px]" event="cta_click" eventLabel="header">
               {c.ui.getStarted}
             </Button>
           </div>
@@ -176,7 +175,7 @@ export default function Header({ c, locale }: { c: SiteContent; locale: Locale }
           <Button href={contactHref} variant="outline" size="sm" className="justify-center">
             {c.ui.contact}
           </Button>
-          <Button href={startHref} size="sm" className="justify-center" event="cta_click" eventLabel="mobile_menu">
+          <Button href={contactHref} size="sm" className="justify-center" event="cta_click" eventLabel="mobile_menu">
             {c.ui.getStarted}
           </Button>
         </div>

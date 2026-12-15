@@ -1,5 +1,4 @@
 import type { ContentOverride } from "@/i18n";
-import { logSince, prices, signalLog } from "@/data/facts";
 
 /**
  * Türkçe içerik. Yalnızca çevrilen alanlar yer alır; eksik anahtarlar İngilizceye düşer
@@ -19,17 +18,17 @@ export const tr: ContentOverride = {
   ui: {
     "investorLogin": "Yatırımcı girişi",
     pnl: {
-      "kicker": "Kendi masamız",
+      "kicker": "NUUK AI Trading",
       "today": "Bugün kapanış",
       "trades": "işlem",
       "winRate": "kazanma oranı",
       "updated": "Güncelleme",
-      "source": "NUUK'un kendi hesabı, MT5 günlük ekstresi; komisyon ve swap düşülmüş. Yalnızca masayı temsil eder; yönetilen hesap sonucu değildir."
+      "source": "NUUK'un kendi hesabı, MT5 günlük ekstresi; komisyon ve swap düşülmüş. Yalnızca NUUK AI Trading'i temsil eder; yönetilen hesap sonucu değildir."
     },
     "contactToOpen": "Bizimle hesap açın",
     "scrollDown": "Aşağı kaydır",
     "contact": "İletişim",
-    "getStarted": "Premium'a katıl",
+    "getStarted": "WhatsApp grubumuza katılın",
     "contactUs": "İletişim",
     "learnMore": "Ayrıntılı bilgi",
     "language": "Dil",
@@ -93,9 +92,7 @@ export const tr: ContentOverride = {
     },
   },
   nav: [
-    { label: "Ücretsiz sinyaller" },
     { label: "Göstergeler", href: "https://www.nuukquant.com/indicators/" },
-    { label: "Premium" },
     { label: "Sorular" },
   ],
   legalLinks: [
@@ -107,8 +104,7 @@ export const tr: ContentOverride = {
     },
     {
       "label": "Kullanım Koşulları"
-    },
-    { "label": "Abonelik Şartları" }
+    }
   ],
   socials: [{ label: "LinkedIn" }, { label: "X" }, { label: "Instagram" }],
 
@@ -120,7 +116,7 @@ export const tr: ContentOverride = {
       "title": "Yapay zekâ sistemlerimiz önce kendi sermayemizle işlem yapar",
       "lead": "Yatırımcı portföylerini de yönetiyor, yatırımcılara kendi başlarına işlem yapmayı öğretiyoruz.",
       "primary": {
-        "label": "WhatsApp grubuna katıl"
+        "label": "WhatsApp grubumuza katılın"
       },
       "secondary": {
         "label": "Görüşme talep et"
@@ -132,7 +128,7 @@ export const tr: ContentOverride = {
       "trust": [
         {
           "value": "17",
-          "label": "yıllık İstanbul–Londra işlem masası tecrübesi"
+          "label": "yıllık İstanbul–Londra işlem tecrübesi"
         },
         {
           "value": "87",
@@ -234,7 +230,7 @@ export const tr: ContentOverride = {
         "date": "8 Eyl 2026 · temsili örnek"
       },
       "cta": {
-        "label": "Planları inceleyin"
+        "label": "WhatsApp grubumuza katılın"
       }
     },
     "education": {
@@ -250,10 +246,10 @@ export const tr: ContentOverride = {
 
   about: {
     "metaTitle": "NUUK Hakkında",
-    "metaDescription": "NUUK, 2025'te Dubai Uluslararası Finans Merkezi'nde (DIFC) kurulan, on yedi yıllık İstanbul–Londra işlem masası tecrübesi üzerine inşa edilmiş yapay zekâ destekli bir yatırım ve portföy yönetimi kuruluşudur.",
+    "metaDescription": "NUUK, 2025'te Dubai Uluslararası Finans Merkezi'nde (DIFC) kurulan, on yedi yıllık İstanbul–Londra işlem tecrübesi üzerine inşa edilmiş yapay zekâ destekli bir yatırım ve portföy yönetimi kuruluşudur.",
     "kicker": "NUUK Hakkında",
-    "title": "On yedi yıl işlem masasında. Bunu kanıtlamak için kurulan bir şirket.",
-    "lead": "NUUK, 2025 yılında Dubai Uluslararası Finans Merkezi'nde kuruldu. Arkasında 2009'da Londra'daki bir FX aracı kurumunun işlem masasında başlayan, İstanbul'un kurumsal masalarından geçen ve 700'ün üzerinde müşteriye ulaşan bir tanıtım aracılığı işine uzanan on yedi yıllık tecrübe var. Bu tecrübe tek bir kanaate dönüştü: piyasalar görüşü değil, disiplini ödüllendirir. NUUK bu kanaati sistematik stratejilere çevirir, önce kendi sermayesiyle çalıştırır; yöntemi portföy yönetimi, araştırma ve eğitim yoluyla yatırımcılarla paylaşır.",
+    "title": "On yedi yıl piyasalarda. Bunu kanıtlamak için kurulan bir şirket.",
+    "lead": "NUUK, 2025 yılında Dubai Uluslararası Finans Merkezi'nde kuruldu. Arkasında 2009'da Londra'daki bir FX aracı kurumunun işlem ekibinde başlayan, İstanbul'un kurumsal işlem ekiplerinden geçen ve 700'ün üzerinde müşteriye ulaşan bir tanıtım aracılığı işine uzanan on yedi yıllık tecrübe var. Bu tecrübe tek bir kanaate dönüştü: piyasalar görüşü değil, disiplini ödüllendirir. NUUK bu kanaati sistematik stratejilere çevirir, önce kendi sermayesiyle çalıştırır; yöntemi portföy yönetimi, araştırma ve eğitim yoluyla yatırımcılarla paylaşır.",
     "facts": [
       {
         "value": "2025",
@@ -261,7 +257,7 @@ export const tr: ContentOverride = {
       },
       {
         "value": "17",
-        "label": "yıllık İstanbul–Londra işlem masası tecrübesi"
+        "label": "yıllık İstanbul–Londra işlem tecrübesi"
       },
       {
         "value": "1",
@@ -281,11 +277,11 @@ export const tr: ContentOverride = {
       },
       {
         "title": "Araştırma ve sinyaller",
-        "body": "Günlük masa notları, haftalık rapor ve gerekçesi tam yazılmış işlem fikirleri; yatırımcı paneli ve WhatsApp üzerinden."
+        "body": "Günlük NUUK AI Trading notları, haftalık rapor ve gerekçesi tam yazılmış işlem fikirleri; yatırımcı paneli ve WhatsApp üzerinden."
       },
       {
         "title": "Yatırımcı eğitimi",
-        "body": "Webinar, seminer ve mentorluk: 3.000'den fazla yatırımcı, masanın kullandığı disiplinle piyasa okumayı öğrendi."
+        "body": "Webinar, seminer ve mentorluk: 3.000'den fazla yatırımcı, NUUK AI Trading'in kullandığı disiplinle piyasa okumayı öğrendi."
       }
     ],
     "timelineTitle": "Hikâye",
@@ -293,7 +289,7 @@ export const tr: ContentOverride = {
       {
         "year": "2009",
         "title": "Londra",
-        "body": "NUUK'un arkasındaki masa tecrübesi, Londra'da bir FX aracı kurumunun işlem masasında başlar: emir gerçekleştirme, likidite ve müşteri riski, içeriden öğrenilir."
+        "body": "NUUK'un arkasındaki işlem tecrübesi, Londra'da bir FX aracı kurumunun işlem ekibinde başlar: emir gerçekleştirme, likidite ve müşteri riski, içeriden öğrenilir."
       },
       {
         "year": "2011",
@@ -317,7 +313,7 @@ export const tr: ContentOverride = {
       },
       {
         "year": "Bugün",
-        "title": "Çok dilli bir masa",
+        "title": "Altı dilde NUUK AI Trading",
         "body": "Yatırımcı paneli ve İstanbul'dan Körfez'e yatırımcılara altı dilde hizmet veren bir site."
       }
     ],
@@ -400,7 +396,7 @@ export const tr: ContentOverride = {
       },
       {
         "q": "Minimum sermaye ne kadardır?",
-        "a": "WhatsApp sinyalleri için 250 USD, NUUK AI - Premium için 1.000 USD. Portföy yönetimi kapsamındaki MAM/PAMM hesapları, portföy yönetimi sayfasında belirtilen minimum tahsis tutarından başlar."
+        "a": "WhatsApp sinyalleri için 250 USD. Portföy yönetimi kapsamındaki MAM/PAMM hesapları, portföy yönetimi sayfasında belirtilen minimum tahsis tutarından başlar."
       },
       {
         "q": "Kaynak kod paylaşılıyor mu?",
@@ -431,7 +427,7 @@ export const tr: ContentOverride = {
         "body": "Brüt kârın brüt zarara oranı. 1,0'ın üzeri, stratejinin dönem boyunca net kazanç sağladığını gösterir."
       }
     ],
-    "pending": "Rakamlar hesabın MT4 ekstresindeki kapanmış işlem geçmişinden üretilir. Masa model portföy olarak çalışır."
+    "pending": "Rakamlar hesabın MT4 ekstresindeki kapanmış işlem geçmişinden üretilir. NUUK AI Trading model portföy olarak çalışır."
   },
 
   managed: {
@@ -462,31 +458,19 @@ export const tr: ContentOverride = {
         "body": "Her işlem kendi hesabınızda gerçek zamanlı görüntülenir; ayrıca aylık rapor ve üç ayda bir değerlendirme görüşmesi yapılır."
       }
     ],
-    "tiersTitle": "Üç tahsis modeli",
+    "tiersTitle": "İki tahsis modeli",
     "tiers": [
       {
         "name": "WhatsApp Sinyalleri",
         "tagline": "Sinyaller size gelir, işlemi siz açarsınız",
         "minimum": "250 USD (aracı kurumdaki kendi hesabınız)",
-        "managementFee": "Yok; WhatsApp grubu ücretsiz",
+        "managementFee": "Yok",
         "performanceFee": "Yok",
         "lockup": "Yok; istediğiniz zaman ayrılırsınız",
         "structure": "Aracı kurumdaki kendi hesabınız; sinyaller WhatsApp'tan gelir",
         "forWhom": "Küçük bakiyeyle başlayıp işlemi kendi eliyle açmak isteyenler",
         "join": "Katıl",
         "joinText": "Merhaba, WhatsApp sinyal grubuna katılmak istiyorum."
-      },
-      {
-        "name": "NUUK AI - Premium",
-        "tagline": "Sistemler, kendi hesabınızın içinde",
-        "minimum": "1.000 USD",
-        "managementFee": "Aylık 99 USD",
-        "performanceFee": "Haftalık net kâr üzerinden %25",
-        "lockup": "30 gün; ardından dilediğiniz zaman çekebilirsiniz",
-        "structure": "Aracı kurumda MAM / kopya işlem havuzu",
-        "forWhom": "Sistemleri kendisi çalıştırmak istemeyen bireysel yatırımcılar",
-        "join": "Katıl",
-        "joinText": "Merhaba, NUUK AI - Premium grubuna katılmak istiyorum."
       },
       {
         "name": "Özel Hesap",
@@ -603,99 +587,6 @@ export const tr: ContentOverride = {
     list: [],
   },
 
-  freeSignals: {
-    "metaTitle": "NUUK AI Ücretsiz Forex Sinyalleri ve Algoritmik İşlem",
-    "metaDescription": "WhatsApp grubumuzda ücretsiz, yapay zekâ üretimi forex, endeks ve emtia sinyalleri. Her fikirde giriş, hedef ve zarar durdur seviyesi. NUUK'un algoritmik işlem masasından eğitim içeriği; yatırım tavsiyesi değildir.",
-    "brandLine": "NUUK AI · Ücretsiz Forex Sinyalleri ve Algoritmik İşlem",
-    "kicker": "Ücretsiz sinyaller",
-    "title": "Daha bilinçli işlemler için ücretsiz günlük yapay zekâ forex sinyalleri",
-    "lead": "Döviz pariteleri, endeksler ve emtialar NUUK'un algoritmik sistemleri tarafından taranır ve WhatsApp grubumuzda ücretsiz paylaşılır. Her fikirde giriş, hedef ve zarar durdur seviyesi bulunur; böylece işlemi kendi planınıza göre değerlendirebilirsiniz.",
-    "cta": { "label": "Ücretsiz Gruba Katıl" },
-    "secondary": { "label": "Premium'u inceleyin" },
-    "instruments": [
-      { "name": "EUR/USD" },
-      { "name": "ABD Doları" },
-      { "name": "Altın" },
-      { "name": "Brent / WTI" },
-      { "name": "GBP/USD" }
-    ],
-    "startTitle": "Başlangıç",
-    "chatTitle": "Bizimle sohbet et",
-    "chatLink": "WhatsApp grubumuza katıl",
-    "chatBody": "Grubumuz ücretsizdir ve eğitim amacıyla yürütülür. Piyasa analizlerini ve sinyalleri üyelerimiz öğrensin diye paylaşıyoruz; gruptaki hiçbir içerik yatırım tavsiyesi değildir.",
-    "chatCta": "Ücretsiz Gruba Katıl",
-    "dailyTitle": "Her gün ne gelir?",
-    "daily": [
-      "Kısa bir sabah notu: bugün ne önemli ve kilit seviyeler neler",
-      "Tek mesajda giriş, hedef ve zarar durdur seviyeli sinyaller",
-      "Her fikir için tek satırlık gerekçe; mantığı da öğrenirsiniz",
-      "Kapanan her fikrin sonucu, kazanç ya da kayıp"
-    ],
-    "riskLine": "Forex ve CFD işlemleri ciddi bir kayıp riski taşır ve her yatırımcı için uygun değildir. Geçmiş performans, gelecekteki sonuçların göstergesi değildir.",
-    "accessTitle": "Ücretsiz günlük forex sinyallerine erişin",
-    "accessBody1": "Kendi piyasa analizinizi desteklemek için her gün ücretsiz forex sinyalleri alın. Sinyaller döviz paritelerini, endeksleri ve emtiaları kapsar; amaç, piyasadaki hareketleri daha yakından takip etmenizi kolaylaştırmaktır.",
-    "accessBody2": "Algoritmik sistemlerimizin ürettiği ve masamızın gözden geçirdiği günlük sinyalleri ve piyasa yorumlarını takip etmek için NUUK'a katılın. Paylaşılan sinyaller yalnızca bilgilendirme amaçlıdır, yatırım tavsiyesi niteliği taşımaz.",
-    "accessCta": "Ücretsiz Gruba Katıl",
-    "sampleLabel": "Mesaj formatını gösteren örneklerdir, canlı sinyal değildir",
-    "labels": { "entry": "Giriş", "target": "Hedef", "stop": "Stop", "rr": "R:R" },
-    "samples": [
-      { "direction": "Al", "note": "Dolar endeksi direnç altında dururken haftalık talep bölgesinden dönüş." },
-      { "direction": "Al", "note": "Altın tarım dışı istihdam sonrası 4.380–4.400 bölgesini korudu; reel getiriler yeni zirve yapamadı." },
-      { "direction": "Al", "note": "20 günlük ortalamanın üzerinde trend devamı; açılışa doğru piyasa genişliği iyileşiyor." }
-    ],
-    "howTitle": "NUUK AI bir sinyali nasıl üretir?",
-    "howLead": "Ücretsiz fikirleri, kendi algoritmik işlem sistemlerimizi çalıştıran aynı hat üretir. Hiçbir şey sonradan elle seçilmez.",
-    "how": [
-      { "title": "Veri", "body": "40'tan fazla enstrüman için fiyat, hacim, oynaklık ve ekonomik takvim; sürekli güncellenir." },
-      { "title": "Modeller", "body": "Trend, ortalamaya dönüş ve olay modelleri her enstrümanı puanlar; yönde uzlaşır ya da pozisyon almaz." },
-      { "title": "Risk filtresi", "body": "Her aday, geçmeden önce tanımlı bir stop, gerçekçi bir hedef ve kabul edilebilir bir risk/getiri oranı göstermek zorundadır." },
-      { "title": "Yayın", "body": "Filtreyi geçen fikirler giriş, hedef, stop ve tek satır gerekçeyle WhatsApp grubuna düşer. Kapandığında sonucu kaydedilir." }
-    ],
-    "communityTitle": "Her üyenin bizden bekleyebileceği dört söz",
-    "communityLead": "Grup yeni; henüz üye yorumumuz yok. Yorum uydurmak yerine, her üyenin ilk günden itibaren bizi ölçebileceği dört taahhüdü paylaşıyoruz.",
-    "commitments": [
-      { "title": "Her gün değil, seçici", "body": "Sistemlerin tasarlandığı koşulları bekleriz. Sinyal olmayan günler normaldir ve açıkça söylenir." },
-      { "title": "Her şey tek mesajda", "body": "Enstrüman, yön, giriş, hedef, stop ve tek satır gerekçe. Hiçbir sinyal yalnızca \"al\" ya da \"sat\" olarak gelmez." },
-      { "title": "Her sonuç, kazanç ya da kayıp", "body": "Kapanan fikirler giriş, çıkış ve sonuçla raporlanır. Kayıplar da kazançlarla aynı formatta paylaşılır." },
-      { "title": "Karar her zaman sizin", "body": "Sinyaller kendi analizinizi destekler, yerine geçmez. Risk her fikirde belirtilir, hiçbir sonuç vaat edilmez." }
-    ],
-    "communityNote": "Gerçek üyeler yorumlarını paylaştığında burada yer alacak. İşlem yapmak kayıp riski taşır.",
-    "aimTitle": "Amacımız",
-    "aim": [
-      "En büyük algoritmik forex topluluklarından birini kuruyoruz. Farklı deneyim seviyelerinden yatırımcıları bir araya getiriyor, birbirlerinden öğrenmelerini ve piyasayı birlikte takip etmelerini sağlıyoruz.",
-      "Çoğu kişi forex piyasasına hiç adım atmıyor, çünkü nereden başlayacağını bilmiyor. Biz de bunu değiştirmek için buradayız: günlük yapay zekâ sinyalleri, piyasa analizleri ve her seviyeden yatırımcıya açık, destekleyici bir topluluk.",
-      "Yatırım tavsiyesi vermiyoruz ve kimseye sonuç vaat etmiyoruz. Sunduğumuz şey eğitim, günlük piyasa analizi ve kendi risk yönetiminizi, kendi işlem disiplininizi oluştururken yanınızda olan bir topluluk.",
-      "Günlük ortalama 9,6 trilyon dolarlık işlem hacmiyle forex, dünyanın en büyük ve en likit finansal piyasası. Topluluğumuza katılın, öğrenmeye bugün başlayın."
-    ],
-    "aboutTitle": "Hakkımızda",
-    "aboutLead": "NUUK, Dubai DIFC merkezli, yapay zekâ ile tasarlanmış bir işlem şirketidir; İstanbul ve Londra'da on yedi yıllık masa deneyimi üzerine kuruludur. Forex piyasasının nasıl işlediğini sade ve uygulanabilir analizlerle anlatır; her stratejiyi yayına almadan önce model portföyde test eder.",
-    "servicesTitle": "Sunduğumuz hizmetler",
-    "services": ["Forex, endeks ve emtia için yapay zekâ üretimi sinyaller", "Yayınlanmış performans kaydıyla sistemli algoritmik işlem sistemleri", "Piyasa trendlerini okurken ve riski yönetirken yol gösteren rehberlik"],
-    "aboutClose": "Kısayollara değil; disipline, risk yönetimine ve sabırlı bir öğrenme sürecine inanıyoruz. Amacımız, forex piyasasında kendi kararlarınızı bilinçli şekilde verebilmeniz için gereken bilgiyi ve topluluğu size sunmak.",
-    "aboutCta": { "label": "Performans kaydını görün" },
-    "faqTitle": "Sıkça sorulan sorular",
-    "faq": [
-      { "q": "Forex nedir?", "a": "Forex, döviz paritelerinin alınıp satıldığı küresel piyasadır. Yatırımcılar kurlardaki hareketlerden yararlanmayı hedefler. Her işlem türünde olduğu gibi burada da kayıp riski vardır." },
-      { "q": "Forex piyasası nasıl işler?", "a": "Her işlem bir çifttir: bir para birimi alınırken diğeri satılır. EUR/USD gibi paritelerin yanı sıra altın, gümüş gibi metaller ve endeksler de aynı mantıkla işlem görür. Piyasa hafta içi 24 saat açıktır." },
-      { "q": "Ana döviz pariteleri hangileridir?", "a": "En çok işlem gören pariteler EUR/USD, USD/JPY, GBP/USD, USD/CHF, AUD/USD ve USD/CAD'dir. Bunlara majör pariteler denir; hacimleri yüksek olduğu için spreadleri genellikle daha düşüktür." },
-      { "q": "Forex fiyatlarını ne belirler?", "a": "Fiyatlar; faiz kararları, enflasyon ve büyüme verileri gibi ekonomik göstergelerden, merkez bankası açıklamalarından, jeopolitik gelişmelerden ve piyasanın genel beklentisinden etkilenir." },
-      { "q": "Kaldıraç nedir?", "a": "Kaldıraç, küçük bir teminatla daha büyük pozisyon taşımanıza imkân verir. Kazancı büyüttüğü kadar zararı da büyütür; yatırdığınız tutarın tamamını kaybetmenize yol açabilir. Bu yüzden dikkatle kullanılması gerekir." },
-      { "q": "Forex indikatörleri ne işe yarar?", "a": "İndikatörler, fiyat ve hacim verilerini işleyerek piyasadaki eğilimleri okumanıza yardımcı olur. Kesin sonuç vermezler; karar verirken başvurduğunuz girdilerden yalnızca biridir." },
-      { "q": "Forex brokeri nedir?", "a": "Broker, bireysel ve kurumsal yatırımcıların forex piyasasına erişmesini sağlayan aracı kurumdur. Seçim tamamen size aittir; kurumun bulunduğunuz ülkede yetkili bir otorite tarafından denetlenip denetlenmediğini mutlaka kontrol edin." },
-      { "q": "Pip nedir?", "a": "Pip, bir paritenin standart en küçük fiyat hareketidir. Alış-satış farkını (spread) ölçmek, işlem maliyetini hesaplamak ve kâr-zarar takibi yapmak için kullanılır." },
-      { "q": "Forex stratejisi nedir?", "a": "Strateji, bir işleme ne zaman girip ne zaman çıkacağınızı belirleyen kurallar bütünüdür. İyi bir strateji, hangi durumda işlem yapmayacağınızı da tanımlar ve risk yönetimini içerir." },
-      { "q": "Forex'e nasıl başlanır?", "a": "Önce piyasanın nasıl işlediğini öğrenin, ardından gerçek para koymadan demo hesapta pratik yapın. Bu süreçte günlük sinyalleri ve piyasa yorumlarını takip etmek için ücretsiz WhatsApp grubumuza katılabilirsiniz." },
-      { "q": "Ne kadar yatırım yapmalıyım?", "a": "Bu tamamen finansal durumunuza, risk toleransınıza, deneyiminize ve hedeflerinize bağlıdır. Yatırım tavsiyesi vermediğimiz için bir tutar öneremeyiz. Genel ilke şudur: kaybetmeyi göze alamayacağınız parayla işlem yapmayın." },
-      { "q": "Sinyalleri uygulamak zorunda mıyım?", "a": "Hayır. Her üye piyasayı kendi analiziyle değerlendirmekte ve kendi işlemini açmakta serbesttir. Sinyaller bu süreci desteklemek ve zaman kazandırmak için vardır; karar her zaman size aittir." },
-      { "q": "Forex riskli mi?", "a": "Evet. Forex yüksek kayıp riski taşır ve bireysel yatırımcıların önemli bir bölümü para kaybeder. Garantili sonuç yoktur; geçmiş performans geleceğin göstergesi değildir. Sinyal, analiz ve eğitim paylaşarak kendi kararınızı vermenize destek oluruz. Sonuç her zaman sizin tercihlerinize, risk yönetiminize ve piyasa koşullarına bağlıdır." }
-    ],
-    "closingTitle": "Daha akıllı işlemler sizi bekliyor",
-    "closingBody": "Ücretsiz NUUK WhatsApp grubuna katılın, gerekçesiyle birlikte paylaşılan yapay zekâ sinyallerini takip edin.",
-    "closingCta": "Hemen Başla",
-    "riskTitle": "Risk uyarısı",
-    "riskBody": "Forex ve CFD işlemleri ciddi bir kayıp riski taşır ve her yatırımcı için uygun değildir. Yatırdığınız sermayenin tamamını kaybedebilirsiniz. NUUK'un paylaştığı sinyaller, analizler ve eğitim içerikleri genel piyasa yorumudur; kişisel yatırım tavsiyesi değildir ve bireysel koşullarınızı dikkate almaz. Geçmiş performans, gelecekteki sonuçların göstergesi değildir. Yalnızca kaybetmeyi göze alabileceğiniz parayla işlem yapın."
-  },
-
   signals: {
     "metaTitle": "Araştırma ve Sinyal Hizmetleri",
     "metaDescription": "Günlük piyasa notları, haftalık raporlar ve gerekçeli işlem fikirleri; WhatsApp ve e-posta ile iletilir.",
@@ -761,217 +652,8 @@ export const tr: ContentOverride = {
       }
     ],
     "performanceTitle": "Sinyal performansı",
-    "performanceNote": `Her sinyal giriş, stop, hedef ve sonuç bilgisiyle ücretsiz sinyaller sayfasında herkese açık kaydedilir. ${logSince("tr-TR")} tarihinden bu yana açık kayıtta isabet oranı %${signalLog.hitRate} (tetiklenen ${signalLog.triggered} sinyal; hedef stoptan önce geldi).`,
+    "performanceNote": "Performans kaydımız herkese açık: her rakamı kaynağı ve yöntemiyle performans kaydı sayfasında bulabilirsiniz.",
     "disclaimer": "Sinyaller eğitim içeriği ve genel piyasa yorumu niteliğindedir. Kişisel yatırım tavsiyesi değildir ve bireysel koşullarınızı dikkate almaz."
-  },
-
-  membership: {
-    metaTitle: "NUUK üyelik: ücretsiz WhatsApp grubu ve Premium",
-    metaDescription:
-      "Ücretsiz NUUK WhatsApp sinyal grubuna katıl ya da NUUK Premium'a başvur: anlık sinyaller, tüm analizler ve NUUK uygulaması. Ödemeler şimdilik yalnızca kripto ile alınır.",
-    kicker: "NUUK üyelik",
-    title: "NUUK Masa'yı takip etmenin iki yolu",
-    lead: "Ücretsiz WhatsApp grubuyla başla ya da anlık sinyaller için Premium'a geç.",
-    heroCta: { label: "Planını seç" },
-    freeCta: "Ücretsiz gruba katıl",
-    plansTitle: "Planını seç",
-    plansLead: "İkisi de aynı kısa formla başlar.",
-    recommended: "Önerilen",
-    promo: "Ekim'e özel ilk ay 49 $",
-    selected: "Seçtiğin plan",
-    free: "Ücretsiz",
-    forever: "süresiz",
-    perMonth: "/ ay",
-    plans: {
-      free: {
-        name: "Ücretsiz WhatsApp grubu",
-        tagline: "Masayı her gün takip et",
-        features: [
-          "Kilit seviyelerle günlük sabah notu",
-          "Tek mesajda giriş, hedef ve stop seviyeli sinyaller",
-          "Her fikir için tek satırlık gerekçe",
-          "Kapanan her sonucun paylaşımı, kazanç ya da kayıp",
-        ],
-        cta: "Ücretsiz katıl",
-      },
-      premium: {
-        name: "Premium",
-        tagline: "Anlık, NUUK uygulamasında",
-        everything: "Ücretsiz gruptaki her şey, artı:",
-        cta: "Premium'a başvur",
-      },
-    },
-    cryptoNote: "Ödemeleri şimdilik yalnızca kripto para (USDT gibi stablecoin'ler) ile kabul ediyoruz. Adres, başvurundan sonra sana özel ödeme sayfasında gösterilir.",
-    custodyNote: "Bu ödeme yalnızca üyelik ücretidir. NUUK yatırım parası kabul etmez; yatırım fonlaması her zaman kendi adına açılan aracı kurum hesabına yapılır.",
-    form: {
-      title: "Üyelik başvurusu",
-      leadFree: "Bilgilerini gir; grup bağlantısı hemen açılır.",
-      leadPremium: "Bilgilerini gir; ardından ödeme sayfan açılır.",
-      plan: "Plan",
-      name: "Ad soyad",
-      namePh: "Adın ve soyadın",
-      phone: "Telefon (WhatsApp)",
-      phonePh: "+90 532 123 45 67",
-      phoneHint: "{country} cep numarası: {n} hane, örn. {example}",
-      country: "Ülke kodu",
-      email: "E-posta",
-      emailPh: "ornek@eposta.com",
-      emailHint: "Premium, NUUK uygulamasında bu adrese açılır.",
-      funding: "Fonlamayı düşündüğün tutar (USD)",
-      fundingPh: "örn. 5000",
-      fundingHint: "Sana uygun aracı kurum hesabını önerebilmemiz için. Fonlamayı kendi adına açılan aracı kurum hesabına sen yaparsın; NUUK müşteri parası tutmaz.",
-      consent: "{privacy} okudum; başvuru bilgilerimin NUUK tarafından işlenmesini kabul ediyorum.",
-      consentPremium: "{privacy} ve {terms} okudum; başvuru bilgilerimin NUUK tarafından işlenmesini kabul ediyorum.",
-      privacy: "Gizlilik politikasını",
-      terms: "abonelik şartlarını",
-      risk: "Sinyallerin genel piyasa yorumu olduğunu, yatırım tavsiyesi olmadığını ve kaldıraçlı işlemlerde para kaybedebileceğimi biliyorum ({risk}).",
-      riskLink: "risk bildirimi",
-      submit: "Başvuruyu gönder",
-      submitting: "Gönderiliyor…",
-      close: "Kapat",
-      errors: {
-        generic: "Bir şeyler ters gitti. Tekrar dene ya da info@nuukquant.com adresine yaz.",
-        network: "Sunucuya ulaşılamadı. Bağlantını kontrol edip tekrar dene.",
-        rate: "Çok fazla deneme oldu. Birkaç dakika sonra tekrar dene.",
-        name: "Adını ve soyadını gir.",
-        nameChars: "Ad soyad yalnızca harflerden oluşmalı.",
-        nameFake: "Bu gerçek bir ad gibi görünmüyor. Kendi adını gir.",
-        phone: "Bu numara {country} için geçerli değil. Kontrol edip tekrar dene.",
-        phoneShort: "{country} cep numaraları {n} haneli; sen {d} hane girdin.",
-        phoneLong: "{country} cep numaraları {n} haneli; sen {d} hane girdin.",
-        phoneNotMobile: "Cep telefonu numarası gir: grup WhatsApp üzerinden yürüyor.",
-        phonePattern: "Bu numara gerçek görünmüyor (tekrar eden ya da ardışık rakamlar). Kendi numaranı gir.",
-        phoneCountry: "Ülke seç ya da numarayı + ülke koduyla yaz.",
-        email: "Geçerli bir e-posta adresi gir, örn. ad@gmail.com.",
-        emailPlaceholder: "Bu bir örnek adres. Gerçek e-postanı gir.",
-        emailDisposable: "Geçici e-posta adresleri kabul edilmiyor.",
-        emailFake: "Bu adres gerçek görünmüyor. Kendi e-postanı gir.",
-        emailTypo: "Bunu mu demek istedin: {suggestion}?",
-        emailUseSuggestion: "Kullan",
-        emailNoMx: "Bu alan adı e-posta almıyor. Adresi kontrol et.",
-        funding: "Tutarı tam sayı olarak ABD doları cinsinden gir (0 veya üzeri).",
-        consent: "Gizlilik politikasını onayla.",
-        risk: "Risk ifadesini onayla.",
-      },
-      freeDoneTitle: "Hoş geldin",
-      freeDoneBody: "Ücretsiz NUUK WhatsApp grubuna katılmak için aşağıya dokun. Bağlantıyı e-postayla da gönderdik. Başvuru numaran: {ref}",
-      joinGroup: "WhatsApp grubunu aç",
-      unavailable: "Başvurular kısa bir süreliğine kapalı. info@nuukquant.com adresine yaz, seni elle ekleyelim.",
-    },
-    payment: {
-      metaTitle: "Premium ödeme",
-      kicker: "NUUK Premium",
-      title: "Premium ödemeni tamamla",
-      lead: "Merhaba {name}, aşağıdaki tutarı adreslerimizden birine gönder, ardından doğrulayabilmemiz için işlem hash'ini paylaş.",
-      cryptoOnly: "Ödemeleri şimdilik yalnızca kripto para ile kabul ediyoruz.",
-      amount: "Tutar",
-      amountValue: "{price} USDT",
-      amountHint: "Tam olarak {price} USDT gönder (aynı ağda USDC de olur). Ağ ücretini gönderen öder.",
-      ref: "Başvuru no",
-      status: "Durum",
-      statuses: {
-        new: "Alındı",
-        awaiting_payment: "Ödeme bekleniyor",
-        payment_submitted: "Ödeme bildirildi, doğrulanıyor",
-        paid: "Ödendi, Premium onaylandı",
-        joined: "Aktif",
-        rejected: "Kapatıldı",
-        cancelled: "İptal edildi",
-      },
-      walletsTitle: "Ödeme adresleri",
-      network: "Ağ",
-      copy: "Adresi kopyala",
-      copied: "Kopyalandı",
-      qrAlt: "{network} adresinin QR kodu",
-      noWallet: "Ödeme adresi hazırlanıyor. En geç 24 saat içinde e-postayla göndereceğiz; şimdilik yapman gereken başka bir şey yok.",
-      warnings: [
-        "Adresin yanında yazan ağı kullan. Başka bir ağdan ya da başka bir adrese gönderilen kripto kalıcı olarak kaybolabilir.",
-        "NUUK senden asla yatırım parası istemez ve bu sayfadakiler dışında bir adrese ödeme yapmanı istemez.",
-      ],
-      txTitle: "Ödemeni bildir",
-      txLead: "Gönderdikten sonra cüzdanındaki ya da borsandaki işlem hash'ini (TxID) yapıştır. Zincir üzerinde, genellikle 24 saat içinde doğrular ve Premium açıldığında e-postayla haber veririz.",
-      txNetwork: "Kullandığın ağ",
-      txHash: "İşlem hash (TxID)",
-      txHashPh: "TxID'yi yapıştır",
-      txSubmit: "Ödeme bilgisini gönder",
-      txSending: "Gönderiliyor…",
-      txSent: "Teşekkürler. Ödeme bilgin bize ulaştı; doğrulandığında e-postayla onaylayacağız.",
-      txError: "Ağı ve TxID'yi kontrol edip tekrar dene.",
-      paidBody: "Ödemen doğrulandı. Premium'u kullanmak için NUUK uygulamasına {email} ile giriş yap.",
-      paidEmailNote: "başvuruda kullandığın e-posta",
-      invalid: "Bu ödeme bağlantısı geçersiz ya da süresi dolmuş. Üyelik sayfasından yeniden başvur ya da info@nuukquant.com adresine yaz.",
-      loading: "Ödeme bilgilerin yükleniyor…",
-      back: "Üyelik sayfasına dön",
-      help: "Ödemenle ilgili sorun mu var? Başvuru numaranla birlikte info@nuukquant.com adresine yaz.",
-    },
-    features: {
-      markets: "Piyasalar ve izleme listesi",
-      calendar_news: "Ekonomik takvim ve haberler",
-      academy: "Akademi ve araçlar",
-      signals_delayed: "Masa sinyalleri (15 dk gecikmeli)",
-      signals_realtime: "Anlık Masa sinyalleri",
-      push_signals: "Sinyal push bildirimleri",
-      analysis_full: "Tüm NUUK analizleri",
-      price_alerts: "Fiyat alarmları",
-      copy_demo_paper: "Demo MT5 / paper hesaplara otomatik kopya",
-      risk_panel: "Hesap başına risk paneli",
-      execution_reports: "Yürütme raporları",
-      broker_partner: "Aracı kurumda gerçek hesap",
-      priority_support: "Öncelikli destek",
-    },
-    stepsTitle: "Nasıl işler",
-    steps: [
-      { title: "Planını seç, formu doldur", body: "Ad soyad, telefon, e-posta ve fonlamayı düşündüğün tutar. Bir dakika sürer." },
-      { title: "Ücretsiz: gruba katıl. Premium: kripto ile öde", body: "Ücretsiz plan WhatsApp grubunu hemen açar. Premium'da adreslerimizin olduğu sana özel ödeme sayfası açılır." },
-      { title: "E-postayla onaylarız", body: "Ödeme zincir üzerinde doğrulanınca Premium, başvurduğun e-postayla NUUK uygulamasında açılır." },
-    ],
-    appTitle: "NUUK uygulamasını indir",
-    appLead: "Piyasalar, takvim, akademi ve NUUK Masa tek uygulamada. İndirmesi ücretsiz; Premium başvurduğun e-postaya açılır.",
-    faqTitle: "Sık sorulanlar",
-    faq: [
-      {
-        q: "Hangi ödeme yöntemlerini kabul ediyorsunuz?",
-        a: "Şimdilik yalnızca kripto: ödeme sayfanda listelenen ağlarda USDT gibi stablecoin'ler. Kartla ödeme daha sonra gelecek. Ödeme yalnızca üyelik ücretini kapsar.",
-      },
-      {
-        q: "Premium uygulamada nasıl açılır?",
-        a: "NUUK uygulamasında kullandığın (ya da kullanacağın) e-postayla başvur ve sana özel ödeme sayfasından öde. İşlemi doğruladıktan sonra Premium o e-postaya açılır ve sana e-postayla haber veririz; genellikle 24 saat içinde.",
-      },
-      {
-        q: "Fonlama tutarını neden soruyorsunuz?",
-        a: "Sana uygun aracı kurum hesap türünü önerebilmek için. Fonlamayı her zaman kendi adına açılan aracı kurum hesabına yaparsın; NUUK yatırım parası kabul etmez ve tutmaz.",
-      },
-      {
-        q: "Premium otomatik yenilenir mi?",
-        a: "Hayır. Kripto ödemeler kendiliğinden yenilenmez. Ay bitmeden sana e-posta göndeririz; yeniden ödeme yapmazsan hesap ücretsiz özelliklere döner.",
-      },
-      {
-        q: "WhatsApp grubu gerçekten ücretsiz mi?",
-        a: "Evet. Formu doldur, ücretsiz planı seç, grup bağlantısı açılır. Gruptan istediğin zaman çıkabilirsin.",
-      },
-    ],
-    fine: [
-      "Sinyaller ve analizler genel piyasa yorumudur, kişisel yatırım tavsiyesi değildir.",
-      "Geçmiş performans gelecek sonuçların garantisi değildir. Kaldıraçlı ürünler yüksek kayıp riski taşır.",
-      "Uygulama içi otomatik kopya demo ve paper hesaplar içindir. Gerçek hesap kopyası yalnızca aracı kurum üzerinden yapılır.",
-    ],
-    legalTitle: "Şartlar ve politikalar",
-    legal: [{ label: "Abonelik şartları" }, { label: "Kullanım koşulları" }, { label: "Gizlilik politikası" }, { label: "Risk bildirimi" }],
-    support: "info@nuukquant.com",
-    thanks: {
-      metaTitle: "Üyeliğin onaylandı",
-      kicker: "NUUK üyelik",
-      title: "Üyeliğin onaylandı",
-      lead: "Premium üyeliğin aktif. Uygulamayı aç ve başvurduğun e-postayla giriş yap.",
-      stepsTitle: "Sıradaki adımlar",
-      steps: [
-        { title: "NUUK uygulamasını aç", body: "Telefonunda yoksa aşağıdan indir." },
-        { title: "Başvurduğun e-postayla giriş yap", body: "Gönderdiğimiz 6 haneli kodu gir; Premium hesabında hazır." },
-        { title: "Onay e-postanı sakla", body: "Başvuru numaran ve ödeme bilgilerin orada." },
-      ],
-      help: "Premium açılmadı mı? Başvurduğun e-postadan, başvuru numaranla info@nuukquant.com adresine yaz.",
-      back: { label: "Üyelik sayfasına dön" },
-    },
   },
 
   education: {
@@ -986,7 +668,7 @@ export const tr: ContentOverride = {
         "title": "Haftalık piyasa brifingi: altın, endeksler ve Fed",
         "format": "Online webinar",
         "language": "İngilizce",
-        "price": "Ücretsiz",
+        "price": "WhatsApp grubu",
         "seats": "100"
       },
       {
@@ -1046,7 +728,7 @@ export const tr: ContentOverride = {
   },
 
   insights: {
-    "notesTitle": "Masa notları",
+    "notesTitle": "NUUK AI Trading notları",
     "newsTitle": "Canlı piyasa haberleri",
     "newsLead": "Profesyonel haber ajansları ve TradingView analistlerinden başlıklar ve analizler, yayımlandıkça akar. Saatler yerel saat diliminizde.",
     "techTitle": "Teknik görünüm",
@@ -1055,26 +737,21 @@ export const tr: ContentOverride = {
     metaTitle: "Analizler",
     metaDescription: "Makro, FX, emtia, endeksler, kripto ve işlemlerde yapay zekâ üzerine piyasa yorumları.",
     kicker: "Analizler",
-    title: "İşlem masasından notlar",
+    title: "NUUK AI Trading'den notlar",
     tabs: ["Tümü", "Makro", "FX", "Emtia", "Endeksler", "Kripto", "Yapay zekâ"],
     author: {
       role: "NUUK kurucusu",
-      bio: "Ahmet Öztürk, yapay zekâ işlem sistemlerini ve model portföyünü geliştiren Dubai merkezli NUUK'un kurucusu; masa notlarını o yazıyor.",
+      bio: "Ahmet Öztürk, yapay zekâ işlem sistemlerini ve model portföyünü geliştiren Dubai merkezli NUUK'un kurucusu; NUUK AI Trading notlarını o yazıyor.",
     },
     published: "Yayın",
     updated: "Güncelleme",
     sourcesTitle: "Kaynaklar",
     relatedTitle: "Sitede",
-    backLabel: "Bütün masa notları",
+    backLabel: "Bütün NUUK AI Trading notları",
     articleNote: "Genel piyasa yorumudur, yatırım tavsiyesi değildir. NUUK ve kurucusu yazıda geçen enstrümanlarda pozisyon taşıyor olabilir. Geçmiş fiyat hareketleri gelecekteki sonuçların göstergesi değildir.",
     riskLinkLabel: "Risk bildirimi",
     // Index-wise override of the EN posts; slug must match the EN post at the same index (checked in src/content/articles.ts).
     posts: [
-      {
-        "slug": "",
-        "title": "22 ücretsiz sinyal, 12'si girişe gelmedi: kaydımız ne gösteriyor",
-        "excerpt": "21 Ekim'den bu yana 6 hedef, 4 stop; 12 sinyal giriş seviyesine hiç gelmedi. Tetiklenen sinyallerde isabet %60, toplamda +5,15R. Kaçanları da yayınlıyoruz."
-      },
       {
         "slug": "fed-december-hike-minutes",
         "title": "Piyasa Aralık'ta Fed'in faiz artırmasını bekliyor",
@@ -1083,7 +760,7 @@ export const tr: ContentOverride = {
       {
         "slug": "gold-gives-back-600",
         "title": "Altın iki haftada 600 dolar kaybetti",
-        "excerpt": "9 Kasım'da 4.120 dolar civarındaydı, 25 Kasım'da 3.530 dolara indi. Güçlenen dolar ve Aralık'ta faiz artışı beklentisi altını bir yılı aşkın sürenin en düşük seviyesine itti. Masanın şimdi izlediği seviyeler."
+        "excerpt": "9 Kasım'da 4.120 dolar civarındaydı, 25 Kasım'da 3.530 dolara indi. Güçlenen dolar ve Aralık'ta faiz artışı beklentisi altını bir yılı aşkın sürenin en düşük seviyesine itti. NUUK AI Trading'in şimdi izlediği seviyeler."
       },
       {
         "slug": "aud-rba-hikes-weak-economy",
@@ -1122,7 +799,7 @@ export const tr: ContentOverride = {
       },
       {
         "title": "Net kâr üzerinden ücret",
-        "body": "Özel hesaplarda performans ücreti yalnız hesabın en yüksek değer seviyesinin (high-water mark) üzerindeki gerçekleşmiş kârdan alınır; zarar telafi edilmeden yeniden kazanmayız. NUUK AI - Premium'da ücret, her haftanın net kârının %25'idir."
+        "body": "Özel hesaplarda performans ücreti yalnız hesabın en yüksek değer seviyesinin (high-water mark) üzerindeki gerçekleşmiş kârdan alınır; zarar telafi edilmeden yeniden kazanmayız."
       },
       {
         "title": "Gizli hiçbir şey yok",
@@ -1145,13 +822,13 @@ export const tr: ContentOverride = {
       {
         "title": "Portföy yönetimi",
         "share": "Yönetim ve performans ücretleri",
-        "body": "Üç yapı. WhatsApp sinyal grubu ücretsizdir; abonelik ve performans ücreti yoktur. NUUK AI - Premium'da (1.000 USD'den itibaren) aylık 99 USD yönetim ücreti ve haftalık net kâr üzerinden %25 performans ücreti alınır. Özel hesapta (250.000 USD'den itibaren) aylık 1.000 USD yönetim ücreti ve yönetim ücreti düşüldükten sonra en yüksek değer seviyesinin üzerindeki kârın %25'i alınır.",
+        "body": "İki yapı. WhatsApp sinyal grubunda abonelik ve performans ücreti yoktur. Özel hesapta (250.000 USD'den itibaren) aylık 1.000 USD yönetim ücreti ve yönetim ücreti düşüldükten sonra en yüksek değer seviyesinin üzerindeki kârın %25'i alınır.",
         "how": "Aracı kurum tarafından hesabınızdan kesilir ve her ekstrede görünür"
       },
       {
         "title": "Araştırma ve eğitim",
         "share": "Abonelikler ve atölyeler",
-        "body": "Aylık 750, 1.000 ve 5.000 USD'lik sinyal ve araştırma planları ile ücretli atölyeler ve kurumsal eğitimler. Haftalık webinarlar ücretsiz kalır.",
+        "body": "Aylık 750, 1.000 ve 5.000 USD'lik sinyal ve araştırma planları ile ücretli atölyeler ve kurumsal eğitimler.",
         "how": "Sabit abonelik veya bilet bedeli, peşin ödenir"
       }
     ],
@@ -1190,7 +867,7 @@ export const tr: ContentOverride = {
     "faq": [
       {
         "q": "Hesabım zarar ederse bir şey kazanıyor musunuz?",
-        "a": "Yalnız aylık yönetim ücreti, o da imzadan önce açıklanır. NUUK AI - Premium'da performans ücreti haftalık net kâr üzerinden alınır; zararla kapanan haftada performans ücreti yoktur. Özel hesapta zarar telafi edilene kadar performans ücreti alınmaz."
+        "a": "Yalnız aylık yönetim ücreti, o da imzadan önce açıklanır. Özel hesapta zarar telafi edilene kadar performans ücreti alınmaz."
       },
       {
         "q": "Burada bir çıkar çatışması var mı?",
@@ -1249,7 +926,7 @@ export const tr: ContentOverride = {
     "accessTitle": "Portal erişimi talep edin",
     "accessBody": "Raporlar yetki belgenizdeki e-posta adresine gönderilir. Adresi değiştirmek, ikinci bir alıcı eklemek veya bulamadığınız bir raporu istemek için hesap numaranızla bize ulaşın.",
     "accessCta": {
-      "label": "Masayla iletişime geçin",
+      "label": "NUUK AI Trading ile iletişime geçin",
       "href": "/contact-us/"
     },
     "faqTitle": "Erişim ve para çekme",
@@ -1260,7 +937,7 @@ export const tr: ContentOverride = {
       },
       {
         "q": "İstediğim zaman para çekebilir miyim?",
-        "a": "NUUK AI - Premium: ilk 30 günden sonra istediğiniz zaman. Özel hesap: açık pozisyonların düzenli kapatılabilmesi için 30 gün önceden bildirimle. Para çekme işlemini aracı kurum portalında siz yaparsınız."
+        "a": "Evet; özel hesapta açık pozisyonların düzenli kapatılabilmesi için 30 gün önceden bildirmeniz yeterli. Para çekme işlemini aracı kurum portalında siz yaparsınız."
       },
       {
         "q": "Aldığınız ücretleri nerede görürüm?",
@@ -1419,17 +1096,13 @@ export const tr: ContentOverride = {
     "welcome": "Giriş yapan",
     "signOut": "Çıkış yap",
     "noPanelsTitle": "Bu hesapta henüz panel yok",
-    "noPanels": "Hesabınız var ancak henüz panel tanımlanmamış. Bugün abone olduysanız birkaç saat bekleyin; aksi halde aşağıdan bir plan seçin.",
-    "subscribe": {
-      "label": "Abonelik planlarını görün",
-      "href": "/membership/"
-    },
+    "noPanels": "Hesabınız var ancak henüz panel tanımlanmamış. Bugün abone olduysanız birkaç saat bekleyin.",
     "empty": "Henüz yayın yok.",
     "error": "Bir sorun oluştu.",
     "panelNames": {
       "research": "Araştırma ve raporlar",
       "signals": "Sinyal akışı",
-      "daily-pnl": "Masa K/Z",
+      "daily-pnl": "NUUK AI Trading K/Z",
       "reports": "Raporlarım",
       "education": "Oturum kütüphanesi"
     },
@@ -1507,56 +1180,6 @@ export const tr: ContentOverride = {
       "noUser": "Bu e-postayla kullanıcı yok; önce davet edin."
     }
   },
-  apply: {
-    "metaTitle": "Üyelik Başvurusu",
-    "kicker": "Üyelik",
-    "title": "Başvurun, sonra planınızı seçin",
-    "lead": "Kim olduğunuzu ve hangi planı istediğinizi söyleyin. Her başvuruyu bir iş günü içinde inceler, ödeme bağlantısını gönderir ve ödeme onaylanınca panellerinizi açarız.",
-    "link": {
-      "label": "Üyelik başvurusu",
-      "href": "/apply/"
-    },
-    "form": {
-      "plan": "Plan",
-      "fullName": "Ad Soyad",
-      "email": "E-posta",
-      "phone": "Telefon (ülke koduyla)",
-      "country": "İkamet ülkesi",
-      "experience": "İşlem deneyimi",
-      "experiences": [
-        "1 yıldan az",
-        "1–3 yıl",
-        "3–10 yıl",
-        "10+ yıl"
-      ],
-      "capital": "İşlem yaptığınız sermaye",
-      "capitals": [
-        "10.000 USD altı",
-        "10.000 – 50.000 USD",
-        "50.000 – 250.000 USD",
-        "250.000 USD üzeri"
-      ],
-      "message": "Bilmemiz gereken bir şey (isteğe bağlı)",
-      "terms": "Kullanım şartlarını ve gizlilik politikasını kabul ediyorum.",
-      "risk": "Risk bildirimini okudum; geçmiş performansın gelecekteki sonuçların garantisi olmadığını anlıyorum.",
-      "submit": "Başvuruyu gönder",
-      "sending": "Gönderiliyor…",
-      "errorRequired": "Lütfen zorunlu alanları doldurun ve iki onay kutusunu işaretleyin.",
-      "errorEmail": "Lütfen geçerli bir e-posta adresi girin.",
-      "error": "Başvuru gönderilemedi. Lütfen bize e-posta gönderin."
-    },
-    "success": {
-      "title": "Başvurunuz alındı",
-      "body": "Başvuruları bir iş günü içinde inceler ve ödeme bağlantısını verdiğiniz adrese e-posta ile göndeririz. Ödemeden sonraki 24 saat içinde panelleriniz açılır; yatırımcı paneline aynı e-posta ile giriş yaparsınız.",
-      "pay": "Ödemeye geç",
-      "portal": "Yatırımcı paneli"
-    },
-    "steps": [
-      "Başvuru",
-      "E-posta ile ödeme bağlantısı",
-      "Paneller açılır, giriş yapın"
-    ]
-  },
   contact: {
     "metaTitle": "İletişim",
     "metaDescription": "Görüşme talep edin ya da bilgi talebi gönderin.",
@@ -1623,7 +1246,6 @@ export const tr: ContentOverride = {
       body: [
         "Bu politika, NUUK Quant'ın (\"NUUK\", \"biz\") nuukquant.com üzerinden hangi kişisel verileri, neden topladığını ve hangi haklara sahip olduğunuzu açıklar. Son güncelleme: 6 Ekim 2026.",
         "Bize verdiğiniz veriler. E-posta, WhatsApp veya talep formu üzerinden bizimle iletişime geçtiğinizde gönderdiğiniz bilgileri alırız: ad, e-posta adresi, telefon numarası ve mesajınızın içeriği. Talep formu kendi e-posta istemcinizi açar; yazdığınız hiçbir şey bu web sitesinde saklanmaz.",
-        "Üyelik başvuruları. nuukquant.com/uyelik formunda verdiğiniz ad soyad, telefon, e-posta, fonlamayı düşündüğünüz tutar, onay zamanı ile IP adresi ve tarayıcı bilgisi; Premium için ayrıca bildirdiğiniz ağ ve işlem hash'i (TxID) saklanır. Bu bilgiler başvurunuzu yürütmek, ödemenizi doğrulamak ve Premium'u açmak için kullanılır. NUUK sunucusunda ve yalnızca NUUK'un erişebildiği bir Google E-Tablolar dosyasında tutulur; başvuru ve ödeme e-postaları Resend üzerinden gönderilir. Kripto işlemleri herkese açık blok zincirlerinde kalıcıdır ve silinemez.",
         "Otomatik olarak toplanan veriler. Sitenin nasıl kullanıldığını anlamak için IP anonimleştirmeli Google Analytics 4 kullanırız: görüntülenen sayfalar, yaklaşık konum, cihaz türü ve hangi düğmelere tıklandığı (örneğin bir aracı kurum bağlantısı veya bir plan). Bu veriler toplu hâldedir ve sizi isim olarak tanımlamaz. Tarayıcı ayarı veya reklam engelleyici ile engelleyebilirsiniz.",
         "Çerezler ve ziyaretçi analitiği. Google Analytics oturumları ayırt etmek için çerez ayarlayabilir. Apollo.io sayfa ziyaretlerini kaydeder ve ziyaret bir kurumsal ağdan geliyorsa IP adresinin arkasındaki şirketi tanımlayabilir; ayrıca formlarımıza girilen kurumsal e-posta adreslerini kamuya açık şirket verileriyle zenginleştirir. Reklamlarımızın etkisini ölçmek için Meta Pixel kullanırız: sayfa görüntülemelerini ve WhatsApp grubumuza giden tıklamaları Meta Platforms'a (Facebook/Instagram) iletir; Meta bu verileri kendi gizlilik politikası kapsamında işler ve yurt dışında saklayabilir. Hepsi çerez bırakabilir. Bağlantılarımızdan açtığınız üçüncü taraf siteler (aracı kurumlar, WhatsApp, sosyal ağlar) kendi politikalarını uygular. Bu sitedeki canlı piyasa kotasyonları gömülü TradingView bileşenleridir; TradingView sunucularından yüklenir ve TradingView'ın gizlilik politikası kapsamında kendi çerezlerini bırakabilir. Bunların tümünü bir tarayıcı eklentisiyle veya üçüncü taraf betikleri kapatarak engelleyebilirsiniz; site bunlar olmadan da çalışır.",
         "Verileri neden işliyoruz? Talebinizi yanıtlamak, istediğiniz hizmetleri sunmak (yönetilen hesaplar, sinyaller, eğitim), yasal ve düzenleyici yükümlülükleri yerine getirmek ve web sitesini geliştirmek için. Hukuki dayanak, rızanız, sizinle yapılan bir sözleşmenin ifası veya işi yürütmedeki meşru menfaatimizdir.",
@@ -1645,39 +1267,23 @@ export const tr: ContentOverride = {
         "Değişiklikler ve uygulanacak hukuk. Bu koşulları ve web sitesini istediğimiz zaman değiştirebiliriz; güncel sürüm her zaman burada yayımlanır. Bu koşullar Dubai Uluslararası Finans Merkezi'nde geçerli yasalara tabidir ve uyuşmazlıklar DIFC Mahkemelerinin yargı yetkisindedir.",
       ],
     },
-    // NUUK uygulaması üyelikleri için abonelik şartları (kurucu onayı 2026-10-05).
-    "subscription-terms": {
-      title: "Abonelik şartları",
-      body: [
-        "Bu şartlar, nuukquant.com üzerinden NUUK Quant'tan (Dubai Uluslararası Finans Merkezi, Dubai, Birleşik Arap Emirlikleri) alınan NUUK Premium üyeliğine uygulanır. Web sitesi kullanım koşullarına ve risk bildirimine ek niteliktedir. Ücretsiz WhatsApp grubu bu şartların kapsamında değildir. Son güncelleme 6 Ekim 2026.",
-        "Başvuru. Premium, nuukquant.com/uyelik sayfasındaki başvuru formuyla (ad soyad, telefon, e-posta ve fonlamayı düşündüğünüz tutar) başlar. Başvurudan sonra size özel bir ödeme sayfası açılır ve aynı bilgiler e-postanıza gönderilir.",
-        "Ücret ve ödeme yöntemi. Premium ücreti aylık 99 ABD dolarıdır. Ödemeler şimdilik yalnızca kripto para ile, ödeme sayfanızda gösterilen ağ ve adreslerden birine USDT veya USDC gibi ABD dolarına endeksli bir stablecoin gönderilerek kabul edilir. Ağ ücretleri gönderene aittir. Yanlış ağdan, yanlış adrese veya eksik tutarda yapılan gönderimler geri alınamayabilir; bu tür kayıplardan NUUK sorumlu değildir. NUUK, ödeme sayfanızdaki adresler dışında hiçbir adrese ödeme istemez.",
-        "Yalnızca üyelik ücreti. Bu ödeme yalnızca üyelik ücretidir. NUUK yatırım parası kabul etmez, saklamaz ve yönetmez; işlem hesabınızı her zaman kendi adınıza açılan bir aracı kurum hesabında fonlarsınız. Formda belirttiğiniz fonlama tutarı yalnızca size uygun hesap yapısını önerebilmemiz içindir.",
-        "Etkinleştirme. Ödeme sayfanızdan işlem hash'ini (TxID) bildirdikten sonra işlemi zincir üzerinde doğrularız; bu genellikle 24 saat içinde tamamlanır. Doğrulamanın ardından Premium, başvuruda verdiğiniz e-posta adresini kullanan NUUK uygulama hesabında açılır ve size e-postayla onay gönderilir. Uygulamaya bu adresle giriş yapın.",
-        "Süre ve yenileme. Her ödeme, onay tarihinden itibaren bir aylık Premium dönemini kapsar. Kripto ödemeler otomatik yenilenmez: dönem bitmeden size hatırlatma göndeririz; yeniden ödeme yapılmazsa hesap ücretsiz özelliklere döner.",
-        "İade. Doğrulanmış bir dönem için yapılan ödemeler, kısmi aylar dâhil, yürürlükteki mevzuat gerektirmedikçe iade edilmez. Kripto iadelerinde ağ ücretleri ve kur farkları alıcıya yansıtılabilir.",
-        "Fiyat değişiklikleri. Üyelik fiyatını değiştirebiliriz. Yeni fiyat, bir sonraki döneminiz başlamadan en az 30 gün önce e-postayla bildirilir.",
-        "Üyeliğin kapsamı. Uygulama özelliklerine erişim: piyasalar, takvim ve haberler, akademi, anlık Masa sinyalleri ve analizleri, fiyat alarmları ve demo MT5 veya paper hesaplara otomatik kopya. Sinyaller ve analizler genel piyasa yorumudur, kişisel yatırım tavsiyesi değildir. Uygulama içi otomatik kopya demo ve paper hesaplar içindir; gerçek hesap kopyası yalnızca aracı kurum üzerinden, onun kendi sözleşmeleriyle yapılır. Geçmiş performans gelecek sonuçların garantisi değildir; kaldıraçlı ürünler yüksek risk içerir.",
-        "İletişim. Ödeme veya üyelikle ilgili sorular, başvuru numaranızla birlikte: info@nuukquant.com.",
-      ],
-    },
   },
 
   ctaBand: {
     "title": "Başlamaya hazır mısınız?",
-    "body": "İlk mesajdan kendi planınıza dört adım. İlki ücretsiz.",
+    "body": "İlk mesajdan kendi planınıza dört adım.",
     "steps": [
       {
-        "title": "WhatsApp grubuna katılın",
-        "body": "Ücretsiz. Günlük piyasa nabzı, ekonomik takvim ve masanın model portföyü her işlem günü grupta paylaşılır."
+        "title": "WhatsApp grubumuza katılın",
+        "body": "Günlük piyasa nabzı, ekonomik takvim ve NUUK AI Trading'in model portföyü her işlem günü grupta paylaşılır."
       },
       {
-        "title": "Masayı izleyin",
-        "body": "Karar vermeden önce notları birkaç hafta okuyun, masa günlüğüyle karşılaştırın."
+        "title": "NUUK AI Trading'i izleyin",
+        "body": "Karar vermeden önce notları birkaç hafta okuyun, NUUK AI Trading günlüğüyle karşılaştırın."
       },
       {
         "title": "Yolunuzu seçin",
-        "body": "Ücretsiz grupta kalın, Premium'a geçin ya da yöntemi Masterclass'ta öğrenin."
+        "body": "WhatsApp grubunda kalın ya da yöntemi Masterclass'ta öğrenin."
       },
       {
         "title": "Kendi kurallarınızla işlem yapın",
@@ -1685,7 +1291,7 @@ export const tr: ContentOverride = {
       }
     ],
     "cta": {
-      "label": "WhatsApp grubuna katılın"
+      "label": "WhatsApp grubumuza katılın"
     }
   },
 
@@ -1736,7 +1342,7 @@ export const tr: ContentOverride = {
 
   performance: [
     {
-      "name": "GANN NUUK Trader AI — XAUUSD & XAGUSD masası",
+      "name": "GANN NUUK Trader AI — XAUUSD & XAGUSD",
       "source": "Model portföy · MT4 detaylı rapor, 3 Kas 2026",
       "updated": "2026-11-03",
       "stats": [
@@ -1819,29 +1425,6 @@ export const tr: ContentOverride = {
       ],
     },
     {
-      name: "Sinyal kaydı — kapanan fikirler",
-      source: "Ücretsiz sinyaller sayfasındaki açık kayıt",
-      updated: signalLog.updated,
-      stats: [
-        {
-          "label": "Kazanma oranı",
-          "value": `%${signalLog.hitRate}`
-        },
-        {
-          "label": "Tetiklenen sinyal",
-          "value": String(signalLog.triggered)
-        },
-        {
-          "label": "Kanal",
-          "value": "WhatsApp"
-        },
-        {
-          "label": "Kayıt",
-          "value": "Açık"
-        }
-      ],
-    },
-    {
       "name": "NUUK Trend Ensemble — walk-forward backtest",
       "chartLabel": "yıllık +%10,9, backtest",
       "source": "Backtest 2010–2026, swap ve komisyon dahil",
@@ -1868,10 +1451,10 @@ export const tr: ContentOverride = {
   ],
   funnel: {
     hero: {
-      kicker: "Masa her işlem günü açık kayıtla",
+      kicker: "NUUK AI Trading her işlem günü açık kayıtla",
       title: "Yapay zekâ sistemlerimiz önce kendi sermayemizle işlem yapar",
-      lead: "Disiplin, telemetri ve kural. Masayı ücretsiz grupta izleyin, sonuçları kendi gözünüzle görün, sonra yolunuzu seçin.",
-      primary: "Ücretsiz WhatsApp grubuna katıl",
+      lead: "Disiplin, telemetri ve kural. NUUK AI Trading'i WhatsApp grubumuzda izleyin, sonuçları kendi gözünüzle görün, sonra yolunuzu seçin.",
+      primary: "WhatsApp grubumuza katılın",
       secondary: "Kanıtı incele",
       carAlt: "NUUK renklerindeki Formula 1 aracı, karanlık stüdyoda",
       teleLabel: "Model portföy telemetrisi",
@@ -1881,17 +1464,17 @@ export const tr: ContentOverride = {
     sectorsLabel: "Huni adımları",
     sectors: [
       { title: "Kanıt", desc: "Her rakamın kaynağı" },
-      { title: "Ücretsiz izle", desc: "WhatsApp grubu" },
+      { title: "Önce izle", desc: "WhatsApp grubu" },
       { title: "Planını seç", desc: "59 $'dan yönetime" },
       { title: "Sorular", desc: "Param nerede durur?" },
-      { title: "Başla", desc: "İlk adım ücretsiz" },
+      { title: "Başla", desc: "WhatsApp grubuna katıl" },
     ],
     proof: {
       eyebrow: "Sektör 1 · Kanıt",
       title: "Telemetri açık. Her rakamın kaynağı belli.",
-      lead: "Masanın ekstresi gün gün yayında. Komisyon ve swap düşülmüş, en büyük düşüş dahil.",
+      lead: "NUUK AI Trading'in ekstresi gün gün yayında. Komisyon ve swap düşülmüş, en büyük düşüş dahil.",
       board: "GANN NUUK Trader AI",
-      desk: "XAUUSD & XAGUSD masası",
+      desk: "XAUUSD & XAGUSD",
       pill: "Model portföy",
       kpis: [
         { label: "Dönem getirisi", note: "zaman ağırlıklı · {days} işlem günü" },
@@ -1903,25 +1486,23 @@ export const tr: ContentOverride = {
       curveLabel: "Model portföyün gün gün birikimli getirisi",
       daysLabel: "{days} işlem günü: {green} yeşil, {red} kırmızı",
       daysMid: "Yeşil / kırmızı gün: {green} / {red}",
-      signals: "{since} tarihinden bu yana {published} ücretsiz sinyal: {tp} hedef, {sl} stop; {cancelled} sinyal girişe gelmedi. Kaçanları da yayınlıyoruz.",
-      journal: { label: "Masa günlüğünü aç" },
-      fine: "Model portföy. Eğri masa günlüğünün günlük kapanışlarından çizilir. Geçmiş performans gelecekteki sonuçların göstergesi değildir.",
+      journal: { label: "NUUK AI Trading günlüğünü aç" },
+      fine: "Model portföy. Eğri, NUUK AI Trading günlüğündeki günlük kapanışlardan çizilir. Geçmiş performans gelecekteki sonuçların göstergesi değildir.",
     },
     free: {
-      eyebrow: "Sektör 2 · Ücretsiz izle",
+      eyebrow: "Sektör 2 · Önce izle",
       title: "Karar vermeden önce pit duvarından izleyin",
-      lead: "Grupta her işlem günü şunlar paylaşılır. Üyelik, kart, form yok.",
+      lead: "Grupta her işlem günü şunlar paylaşılır. Kart yok, form yok.",
       cards: [
         { tag: "Her sabah · 16:00", title: "Piyasa nabzı", body: "Altın, gümüş, majör pariteler ve DXY canlı fiyatla." },
         { tag: "Her sabah", title: "Ekonomik takvim", body: "Günün verileri, saatleri ve beklentileri tek kartta." },
-        { tag: "Gün sonu", title: "Masanın günü", body: "Model portföyün sonucu, kârda da zararda da." },
-        { tag: "Seans kapanışı", title: "Seans notları", body: "Her seans kapanırken masadan kısa bir not." },
+        { tag: "Gün sonu", title: "NUUK AI Trading'in günü", body: "Model portföyün sonucu, kârda da zararda da." },
+        { tag: "Seans kapanışı", title: "Seans notları", body: "Her seans kapanırken NUUK AI Trading'den kısa bir not." },
       ],
       group: "NUUK. | Groups (TR)",
-      groupNote: "Ücretsiz · istediğiniz an çıkarsınız",
-      groupCta: "Gruba katıl",
+      groupNote: "İstediğiniz zaman ayrılabilirsiniz",
+      groupCta: "WhatsApp grubumuza katılın",
       extras: [
-        { tag: "Açık kayıt", title: "Ücretsiz sinyaller", body: "Hedefler, stoplar ve girişe gelmeyenler" },
         { tag: "Tüm geçmiş", title: "Performans kaydı", body: "Her rakam kaynağı ve yöntemiyle" },
         { tag: "TradingView", title: "NUUK Göstergeler", body: "10 gösterge · tek seferlik lisans", href: "https://www.nuukquant.com/indicators/" },
       ],
@@ -1929,10 +1510,9 @@ export const tr: ContentOverride = {
     plans: {
       eyebrow: "Sektör 3 · Planını seç",
       title: "Hazır olduğunuzda bir vites yukarı",
-      lead: "Üç yol var, göstergeden portföy yönetimine. Hangisini seçerseniz seçin, sermayeniz sizin hesabınızda kalır.",
+      lead: "İki yol var: göstergeler ya da portföy yönetimi. Hangisini seçerseniz seçin, sermayeniz sizin hesabınızda kalır.",
       items: [
         { name: "NUUK Göstergeler", for: "TradingView için 10 gösterge · tek seferlik lisans", price: "59–199 $", note: "10'lu paket 449 $", cta: "İncele", href: "https://www.nuukquant.com/indicators/" },
-        { name: "Premium", for: "Gerekçeli işlem fikirleri ve haftalık rapor", price: `${prices.premium.monthlyUsd} $`, note: "aylık · USDT", cta: "Başvur" },
         { name: "Portföy yönetimi", for: "Kendi aracı kurum hesabınızda · yazılı risk mandası", price: "Görüşmeyle", note: "HWM üzeri %25", cta: "WhatsApp'tan bize yazın" },
       ],
     },
@@ -1941,20 +1521,19 @@ export const tr: ContentOverride = {
       title: "Akla gelen ilk sorular",
       items: [
         { q: "Param nerede durur?", a: "Her zaman kendi adınıza açtığınız aracı kurum hesabında. NUUK yalnızca işlem yetkisi alır; para hiçbir aşamada el değiştirmez." },
-        { q: "Zararlı günler de paylaşılıyor mu?", a: "Evet. Masa günlüğü her işlem gününü sonucuyla yayınlar; stop olan ücretsiz sinyaller de kayıtta." },
-        { q: "Nasıl ödeme yaparım?", a: "Şimdilik USDT ile. Başvurudan sonra ödeme bilgisi size ayrıca iletilir." },
+        { q: "Zararlı günler de paylaşılıyor mu?", a: "Evet. NUUK AI Trading günlüğü her işlem gününü sonucuyla yayınlar." },
         { q: "Bu bir yatırım tavsiyesi mi?", a: "Hayır. Paylaşılan her şey bilgilendirme amaçlıdır; kararı kendi kurallarınızla siz verirsiniz." },
       ],
     },
     finish: {
       eyebrow: "Sektör 5 · Başla",
-      title: "İlk tur ücretsiz",
-      body: "Gruba katılın, masayı birkaç hafta izleyin, sonra karar verin.",
-      cta: "WhatsApp grubuna katıl",
+      title: "İlk turu atın",
+      body: "Gruba katılın, NUUK AI Trading'i birkaç hafta izleyin, sonra karar verin.",
+      cta: "WhatsApp grubumuza katılın",
       sub: "Büyük portföy mü?",
       subCta: { label: "WhatsApp'tan bize yazın" },
       carAlt: "NUUK Formula 1 aracı, yandan",
     },
-    sticky: "Ücretsiz gruba katıl",
+    sticky: "WhatsApp grubumuza katılın",
   },
 };

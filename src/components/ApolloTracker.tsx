@@ -4,7 +4,7 @@ import Script from "next/script";
  * Apollo.io website tracker and form enrichment.
  *
  * The tracker records visits and, for business IP addresses, identifies the
- * visiting company so the desk can follow up on inbound interest. Form
+ * visiting company so NUUK can follow up on inbound interest. Form
  * enrichment fills company details behind the scenes when a visitor types a
  * business email into the contact or application form.
  *

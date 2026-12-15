@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && ./scripts/ai-home.sh",
     "start": "next start",
     "lint": "eslint",
     "deploy": "node scripts/check-facts.mjs && pnpm build && ./scripts/deploy-gh-pages.sh",

@@ -97,7 +97,6 @@ export const tr: ContentOverride = {
     { label: "Göstergeler", href: "https://www.nuukquant.com/indicators/" },
     { label: "Premium" },
     { label: "Sorular" },
-    { label: "NUUK AI", href: "https://www.nuukquant.com/ai/tr/" },
   ],
   legalLinks: [
     {

@@ -243,3 +243,17 @@ p { color: var(--color-ink-2); }
 .kicker { font-size: var(--text-sm); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-text); }
 #gold .two { align-items: start; margin-bottom: 0; }
 #gold .head, #gold .text { display: grid; gap: var(--space-md); }
+
+/* pricing: Tickmill vs monthly */
+.offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg); align-items: stretch; }
+.offer { background: var(--color-paper); border: 2px solid var(--color-rule); border-radius: var(--radius-card); padding: var(--space-xl); display: flex; flex-direction: column; gap: var(--space-md); }
+.offer.lead-offer { border-color: var(--color-accent); background: var(--color-paper-3); }
+.offer .tag { align-self: flex-start; padding: var(--space-2xs) var(--space-md); border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); font-size: var(--text-sm); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+.offer .tag.alt { background: color-mix(in oklab, var(--color-ink) 12%, transparent); color: var(--color-ink); }
+.offer .price { font-size: clamp(3rem, 3vw + 1.5rem, 4.5rem); font-weight: 600; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+.offer .price small { font-size: var(--text-md); font-weight: 500; letter-spacing: 0; color: var(--color-muted); margin-left: var(--space-xs); }
+.ticks { list-style: none; margin: var(--space-xs) 0 0; padding: 0; display: grid; gap: var(--space-sm); flex: 1; align-content: start; }
+.ticks li { position: relative; padding-left: 28px; color: var(--color-ink-2); }
+.ticks li::before { content: "\2713"; position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--color-up); color: var(--color-up); font-size: 12px; line-height: 18px; text-align: center; }
+.offer .btn { margin-top: var(--space-md); }
+@media (max-width: 60rem) { .offers { grid-template-columns: minmax(0, 1fr); } .offer { padding: var(--space-lg); } }

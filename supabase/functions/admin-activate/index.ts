@@ -6,10 +6,13 @@ import { createClient } from "npm:@supabase/supabase-js@2";
 const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type" };
 const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { ...CORS, "Content-Type": "application/json" } });
 
+/** ilike without wildcards: "a_b@x.com" must not match "axb@x.com". */
+export const likeLiteral = (s: string) => s.replace(/[\\%_]/g, (c) => `\\${c}`);
+
 export async function activate(admin: ReturnType<typeof createClient>, appId: string, until: string | null, redirect: string) {
   const { data: app } = await admin.from("applications").select("*").eq("id", appId).single();
   if (!app) return { error: "application not found", status: 404 };
-  let { data: profile } = await admin.from("profiles").select("id").ilike("email", app.email).maybeSingle();
+  let { data: profile } = await admin.from("profiles").select("id").ilike("email", likeLiteral(app.email)).maybeSingle();
   let invited = false;
   if (!profile) {
     const { data: inv, error } = await admin.auth.admin.inviteUserByEmail(app.email, { data: { full_name: app.full_name }, redirectTo: redirect });
@@ -35,6 +38,9 @@ Deno.serve(async (req) => {
   if (!user) return json({ error: "unauthorized" }, 401);
   const { data: prof } = await admin.from("profiles").select("role").eq("id", user.id).single();
   if (prof?.role !== "admin") return json({ error: "forbidden" }, 403);
+  // Same rule as is_admin(): admin actions need a TOTP-verified session. getUser() verified the token above.
+  const aal = JSON.parse(atob(token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).aal;
+  if (aal !== "aal2") return json({ error: "totp required" }, 403);
   const { app_id, until, redirect } = await req.json();
   if (!app_id) return json({ error: "app_id required" }, 400);
   const result = await activate(admin, app_id, until ?? null, redirect ?? "https://www.nuukquant.com/tr/portal/");

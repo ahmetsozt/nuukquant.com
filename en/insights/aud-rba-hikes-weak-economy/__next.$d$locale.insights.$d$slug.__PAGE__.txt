@@ -1,0 +1,30 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/08wntstbertr5.js"
+5:"/_next/static/chunks/3tv4hil06rjb0.js"
+6:"/_next/static/chunks/33v2vzb6eqmvf.js"
+7:I[62346,["$4","$5","$6"],"default"]
+8:I[92628,["$4","$5","$6"],"default"]
+f:I[6358,["$4","$5","$6"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[6358,["$4","$5","$6"],"$13"]
+15:"MetadataBoundary"
+16:I[6358,["$4","$5","$6"],"$15"]
+17:I[34297,["$4","$5","$6"],"IconMark"]
+a:X
+a:C
+b:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","section",null,{"className":"section-pad bg-white","children":[["$","meta",null,{"httpEquiv":"refresh","content":"0; url=/"}],["$","div",null,{"className":"container-x","children":[["$","h1",null,{"className":"text-[28px] font-semibold text-ink","children":"This page has moved"}],["$","p",null,{"className":"mt-6","children":["$","a",null,{"href":"/","className":"font-semibold text-primary underline","children":["Continue"," →"]}]}]]}]]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"aud-rba-hikes-weak-economy","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$a","s":"$b"},"c":"$Qe"}]]
+2:[["children",{"s":"insights","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["antrenman","game","llms-full.txt","llms.txt"]},"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0a0a0a"}],["$","meta","3",{"name":"color-scheme","content":"light dark"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"This page has moved | NUUK"}],["$","meta","1",{"name":"description","content":"NUUK is an AI-engineered trading company in DIFC, Dubai: algorithmic trading systems, managed accounts, research, signals and investor education."}],["$","meta","2",{"name":"application-name","content":"NUUK"}],["$","link","3",{"rel":"author","href":"https://www.nuukquant.com/"}],["$","meta","4",{"name":"author","content":"NUUK"}],["$","link","5",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","6",{"name":"keywords","content":"algorithmic trading,AI trading systems,portfolio management,managed accounts,MAM PAMM,forex broker comparison,trading signals,investor education,DIFC Dubai,NUUK Quant"}],["$","meta","7",{"name":"creator","content":"NUUK"}],["$","meta","8",{"name":"publisher","content":"NUUK Quant"}],["$","meta","9",{"name":"robots","content":"index, follow"}],["$","meta","10",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","11",{"name":"category","content":"finance"}],["$","meta","12",{"name":"geo.region","content":"AE-DU"}],["$","meta","13",{"name":"geo.placename","content":"Dubai International Financial Centre"}],["$","meta","14",{"name":"geo.position","content":"25.2110;55.2796"}],["$","meta","15",{"name":"ICBM","content":"25.2110, 55.2796"}],["$","link","16",{"rel":"canonical","href":"https://www.nuukquant.com/"}],["$","meta","17",{"name":"format-detection","content":"address=no, email=no"}],["$","meta","18",{"property":"og:title","content":"This page has moved | NUUK"}],["$","meta","19",{"property":"og:description","content":"NUUK is an AI-engineered trading company in DIFC, Dubai: algorithmic trading systems, managed accounts, research, signals and investor education."}],["$","meta","20",{"property":"og:locale","content":"en"}],["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","22",{"name":"twitter:title","content":"This page has moved | NUUK"}],["$","meta","23",{"name":"twitter:description","content":"NUUK is an AI-engineered trading company in DIFC, Dubai: algorithmic trading systems, managed accounts, research, signals and investor education."}],["$","meta","24",{"name":"twitter:image","content":"https://www.nuukquant.com/og.png"}],["$","link","25",{"rel":"icon","href":"/favicon.ico?favicon.0xb1u8iwhqh8k.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","26",{"rel":"icon","href":"/icon.png?icon.0fieb8k_p1bor.png","sizes":"512x512","type":"image/png"}],["$","link","27",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.37bab2_c9rl_5.png","sizes":"180x180","type":"image/png"}],["$","$L17","28",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$b"}},"a":"$@19","u":"$@1a","b":"sUPgxA1nwYkaSjoSrTUBn"}
+11:null
+1a:true
+b:300
+b:C
+19:0
+d:"$undefined"
+9:"$undefined"
+18:"$undefined"
+12:"$undefined"

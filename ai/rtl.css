@@ -1,0 +1,23 @@
+/* Right-to-left overrides for the Arabic home page (public/ai/ar/). site.css is written left-to-right;
+   only the rules that use physical sides are mirrored here. Charts stay left-to-right: time runs that way. */
+[dir="rtl"] .scene .car { right: auto; left: -6%; -webkit-mask-image: linear-gradient(to left, transparent 0, var(--color-black) 24%); mask-image: linear-gradient(to left, transparent 0, var(--color-black) 24%); animation-name: car-in-rtl; }
+@keyframes car-in-rtl { from { opacity: 0; transform: translateX(-7%); } to { opacity: 1; transform: none; } }
+[dir="rtl"] .scene::after { transform-origin: right center; }
+
+[dir="rtl"] .telemetry dl > div { padding: var(--space-lg) 0 var(--space-lg) var(--space-lg); border-right: 0; border-left: var(--rule-hair) solid var(--color-rule); }
+[dir="rtl"] .telemetry dl > div + div { padding-left: var(--space-lg); padding-right: var(--space-lg); }
+[dir="rtl"] .telemetry dl > div:last-child { border-left: 0; }
+
+[dir="rtl"] .ticks li { padding-left: 0; padding-right: 28px; }
+[dir="rtl"] .ticks li::before { left: auto; right: 0; }
+
+/* figures and charts read left to right */
+[dir="rtl"] .plot, [dir="rtl"] .big, [dir="rtl"] .offer .price { direction: ltr; }
+[dir="rtl"] .big, [dir="rtl"] .offer .price { text-align: right; }
+[dir="rtl"] .telemetry dd, [dir="rtl"] .figs dd, [dir="rtl"] .stats dd, [dir="rtl"] .cal li b, [dir="rtl"] .syms em { unicode-bidi: plaintext; }
+
+@media (max-width: 60rem) {
+  [dir="rtl"] .scene .car { left: -14%; right: auto; }
+  [dir="rtl"] .telemetry dl > div { border-left: 0; padding-right: 0; padding-left: 0; }
+  [dir="rtl"] .telemetry dl > div + div { padding-right: 0; }
+}
